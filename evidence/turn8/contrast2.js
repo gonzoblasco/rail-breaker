@@ -1,0 +1,10 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+const p=await b.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));await p.goto('file://'+(process.argv[2]||'/home/user/rail-breaker/index.html'));await p.waitForTimeout(400);
+const rows=await p.evaluate(()=>{const out=[];ZONES.forEach((Z,zi)=>['L','R','S'].forEach(t=>{const base=t==='S'?OCOL.S:[t==='L'?'#ff8a00':'#8a96ad'];const P=obsPalette(zi,t);
+ const mk=c=>{const a=crH(c,Z.g1),b=crH(c,Z.g2);return{c,min:Math.min(a,b),d:Math.min(Math.abs(_lum(c)-_lum(Z.g1)),Math.abs(_lum(c)-_lum(Z.g2)))};};
+ const bb=base.map(mk),aa=P.cols.map(mk);const wb=bb.reduce((m,x)=>x.min<m.min?x:m),wa=aa.reduce((m,x)=>x.min<m.min?x:m);
+ out.push({z:'Z'+(zi+1)+' '+Z.name,t,before:wb.c,rb:+wb.min.toFixed(2),db:+wb.d.toFixed(2),after:aa.map(x=>x.c).join(' '),ra:+wa.min.toFixed(2),da:+wa.d.toFixed(2),stripe:P.fixed});}));return out;});
+console.log('zona'.padEnd(20),'tipo','color antes'.padEnd(9),'ratio','difL ','| color despues'.padEnd(30),'ratio','difL ','franjas');
+for(const r of rows)console.log(r.z.padEnd(20),r.t.padEnd(4),r.before.padEnd(9),String(r.rb).padEnd(5),String(r.db).padEnd(5),'|',r.after.padEnd(28),String(r.ra).padEnd(5),String(r.da).padEnd(5),r.stripe?'si':'-');
+console.log('errs',errs.join('|'));require('fs').writeFileSync('contrast_after.json',JSON.stringify(rows));await b.close();})();

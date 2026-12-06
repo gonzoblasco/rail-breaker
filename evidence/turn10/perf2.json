@@ -1,0 +1,212 @@
+{
+ "800": {
+  "gl": {
+   "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+   "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+   "exts": [
+    "WEBGL_depth_texture:si",
+    "OES_texture_float:si",
+    "OES_texture_half_float:si",
+    "EXT_color_buffer_half_float:si",
+    "OES_standard_derivatives:si",
+    "ANGLE_instanced_arrays:si",
+    "WEBGL_draw_buffers:si"
+   ],
+   "webgl2": true,
+   "maxTex": 8192
+  },
+  "profile": {
+   "drawsPerFrame": 816,
+   "outlineDraws": 145,
+   "shadowCasterDraws": 671,
+   "triangles": 86124
+  },
+  "ms": {
+   "base": {
+    "med": 16.5,
+    "p25": 15.7,
+    "p75": 17.2
+   },
+   "fbo_copy": {
+    "med": 14.9,
+    "p25": 14.3,
+    "p75": 15.5
+   },
+   "grade": {
+    "med": 16.8,
+    "p25": 16.1,
+    "p75": 17.5
+   },
+   "bloom": {
+    "med": 20.8,
+    "p25": 20.4,
+    "p75": 21.5
+   },
+   "ssao": {
+    "med": 27.6,
+    "p25": 27.1,
+    "p75": 28.5
+   },
+   "motionblur": {
+    "med": 28.7,
+    "p25": 27.8,
+    "p75": 29.6
+   },
+   "speedlines": {
+    "med": 17.2,
+    "p25": 16.7,
+    "p75": 18.4
+   },
+   "cinematic": {
+    "med": 43.4,
+    "p25": 42.3,
+    "p75": 44.7
+   },
+   "cinematic_ssao": {
+    "med": 59.8,
+    "p25": 59,
+    "p75": 61.1
+   },
+   "ibl": {
+    "med": 21.6,
+    "p25": 20.9,
+    "p75": 22.5
+   },
+   "shadow_sample_only": {
+    "med": 25,
+    "p25": 23.7,
+    "p75": 26.2
+   },
+   "shadow_pass_only": {
+    "med": 11.2,
+    "p25": 10.7,
+    "p75": 11.5
+   },
+   "shadow_total": {
+    "med": 36.7,
+    "p25": 35.5,
+    "p75": 37.3
+   },
+   "fov50": {
+    "med": 16.2,
+    "p25": 15.6,
+    "p75": 16.8
+   },
+   "fov57": {
+    "med": 16.5,
+    "p25": 15.7,
+    "p75": 17.2
+   },
+   "fov70": {
+    "med": 17.3,
+    "p25": 16.5,
+    "p75": 18.6
+   }
+  }
+ },
+ "1366": {
+  "gl": {
+   "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+   "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+   "exts": [
+    "WEBGL_depth_texture:si",
+    "OES_texture_float:si",
+    "OES_texture_half_float:si",
+    "EXT_color_buffer_half_float:si",
+    "OES_standard_derivatives:si",
+    "ANGLE_instanced_arrays:si",
+    "WEBGL_draw_buffers:si"
+   ],
+   "webgl2": true,
+   "maxTex": 8192
+  },
+  "profile": {
+   "drawsPerFrame": 817,
+   "outlineDraws": 145,
+   "shadowCasterDraws": 672,
+   "triangles": 86136
+  },
+  "ms": {
+   "base": {
+    "med": 31.2,
+    "p25": 30.2,
+    "p75": 34.8
+   },
+   "fbo_copy": {
+    "med": 28.7,
+    "p25": 28.3,
+    "p75": 29.5
+   },
+   "grade": {
+    "med": 34.6,
+    "p25": 34.1,
+    "p75": 35.2
+   },
+   "bloom": {
+    "med": 46.4,
+    "p25": 45.7,
+    "p75": 47.4
+   },
+   "ssao": {
+    "med": 68.6,
+    "p25": 67.8,
+    "p75": 69.9
+   },
+   "motionblur": {
+    "med": 68.5,
+    "p25": 67.5,
+    "p75": 71.9
+   },
+   "speedlines": {
+    "med": 35.3,
+    "p25": 34.4,
+    "p75": 36.2
+   },
+   "cinematic": {
+    "med": 111.2,
+    "p25": 109.6,
+    "p75": 112.4
+   },
+   "cinematic_ssao": {
+    "med": 160.3,
+    "p25": 158.2,
+    "p75": 161.4
+   },
+   "ibl": {
+    "med": 46.4,
+    "p25": 45.2,
+    "p75": 47.5
+   },
+   "shadow_sample_only": {
+    "med": 54.8,
+    "p25": 53.4,
+    "p75": 55.6
+   },
+   "shadow_pass_only": {
+    "med": 11.2,
+    "p25": 11,
+    "p75": 11.4
+   },
+   "shadow_total": {
+    "med": 66.6,
+    "p25": 64.1,
+    "p75": 67.8
+   },
+   "fov50": {
+    "med": 31.3,
+    "p25": 30,
+    "p75": 32.3
+   },
+   "fov57": {
+    "med": 30.9,
+    "p25": 30.4,
+    "p75": 31.5
+   },
+   "fov70": {
+    "med": 32.1,
+    "p25": 31.1,
+    "p75": 33
+   }
+  }
+ }
+}

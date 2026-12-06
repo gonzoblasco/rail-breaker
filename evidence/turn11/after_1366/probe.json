@@ -1,0 +1,615 @@
+{
+ "rows": [
+  {
+   "t": 0,
+   "scene": "intro",
+   "trainFront": 34,
+   "loco": {
+    "x": -510,
+    "y": 450,
+    "on": false
+   },
+   "tail": {
+    "x": -2763,
+    "y": 800,
+    "on": false
+   },
+   "hero": null,
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 0.5,
+   "scene": "intro",
+   "trainFront": 34,
+   "loco": {
+    "x": -510,
+    "y": 450,
+    "on": false
+   },
+   "tail": {
+    "x": -2765,
+    "y": 800,
+    "on": false
+   },
+   "hero": null,
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 1,
+   "scene": "intro",
+   "trainFront": 34.13,
+   "loco": {
+    "x": -508,
+    "y": 449,
+    "on": false
+   },
+   "tail": {
+    "x": -2761,
+    "y": 798,
+    "on": false
+   },
+   "hero": null,
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 1.5,
+   "scene": "intro",
+   "trainFront": 34.59,
+   "loco": {
+    "x": -498,
+    "y": 447,
+    "on": false
+   },
+   "tail": {
+    "x": -2726,
+    "y": 789,
+    "on": false
+   },
+   "hero": null,
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 2,
+   "scene": "intro",
+   "trainFront": 35.55,
+   "loco": {
+    "x": -467,
+    "y": 441,
+    "on": false
+   },
+   "tail": {
+    "x": -2631,
+    "y": 770,
+    "on": false
+   },
+   "hero": null,
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 2.5,
+   "scene": "intro",
+   "trainFront": 37.09,
+   "loco": {
+    "x": -410,
+    "y": 431,
+    "on": false
+   },
+   "tail": {
+    "x": -2441,
+    "y": 731,
+    "on": false
+   },
+   "hero": null,
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 3,
+   "scene": "intro",
+   "trainFront": 39.22,
+   "loco": {
+    "x": -337,
+    "y": 420,
+    "on": false
+   },
+   "tail": {
+    "x": -2230,
+    "y": 693,
+    "on": false
+   },
+   "hero": null,
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 3.5,
+   "scene": "intro",
+   "trainFront": 41.86,
+   "loco": {
+    "x": -151,
+    "y": 359,
+    "on": false
+   },
+   "tail": {
+    "x": -1363,
+    "y": 469,
+    "on": false
+   },
+   "hero": null,
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 4,
+   "scene": "intro",
+   "trainFront": 44.89,
+   "loco": {
+    "x": -72,
+    "y": 356,
+    "on": false
+   },
+   "tail": {
+    "x": -1214,
+    "y": 449,
+    "on": false
+   },
+   "hero": {
+    "x": -1756,
+    "y": 1435,
+    "on": false
+   },
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 4.5,
+   "scene": "intro",
+   "trainFront": 48.08,
+   "loco": {
+    "x": 7,
+    "y": 355,
+    "on": true
+   },
+   "tail": {
+    "x": -1068,
+    "y": 429,
+    "on": false
+   },
+   "hero": {
+    "x": -299,
+    "y": 805,
+    "on": false
+   },
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 5,
+   "scene": "intro",
+   "trainFront": 51.28,
+   "loco": {
+    "x": 83,
+    "y": 355,
+    "on": true
+   },
+   "tail": {
+    "x": -931,
+    "y": 411,
+    "on": false
+   },
+   "hero": {
+    "x": 310,
+    "y": 541,
+    "on": true
+   },
+   "alive": "113",
+   "clamped": 0
+  },
+  {
+   "t": 5.5,
+   "scene": "intro",
+   "trainFront": 54.48,
+   "loco": {
+    "x": 157,
+    "y": 358,
+    "on": true
+   },
+   "tail": {
+    "x": -808,
+    "y": 396,
+    "on": false
+   },
+   "hero": {
+    "x": 594,
+    "y": 423,
+    "on": true
+   },
+   "alive": "013",
+   "clamped": 0
+  },
+  {
+   "t": 6,
+   "scene": "intro",
+   "trainFront": 57.68,
+   "loco": {
+    "x": 227,
+    "y": 365,
+    "on": true
+   },
+   "tail": {
+    "x": -693,
+    "y": 382,
+    "on": false
+   },
+   "hero": {
+    "x": 669,
+    "y": 416,
+    "on": true
+   },
+   "alive": "013",
+   "clamped": 0
+  },
+  {
+   "t": 6.5,
+   "scene": "intro",
+   "trainFront": 60.88,
+   "loco": {
+    "x": 323,
+    "y": 353,
+    "on": true
+   },
+   "tail": {
+    "x": -398,
+    "y": 308,
+    "on": false
+   },
+   "hero": {
+    "x": 760,
+    "y": 425,
+    "on": true
+   },
+   "alive": "013",
+   "clamped": 0
+  },
+  {
+   "t": 7,
+   "scene": "intro",
+   "trainFront": 64.08,
+   "loco": {
+    "x": 385,
+    "y": 369,
+    "on": true
+   },
+   "tail": {
+    "x": -330,
+    "y": 307,
+    "on": false
+   },
+   "hero": {
+    "x": 750,
+    "y": 424,
+    "on": true
+   },
+   "alive": "003",
+   "clamped": 0
+  },
+  {
+   "t": 7.5,
+   "scene": "intro",
+   "trainFront": 67.28,
+   "loco": {
+    "x": 458,
+    "y": 382,
+    "on": true
+   },
+   "tail": {
+    "x": -263,
+    "y": 306,
+    "on": false
+   },
+   "hero": {
+    "x": 992,
+    "y": 398,
+    "on": true
+   },
+   "alive": "003",
+   "clamped": 0
+  },
+  {
+   "t": 8,
+   "scene": "intro",
+   "trainFront": 70.48,
+   "loco": {
+    "x": 542,
+    "y": 391,
+    "on": true
+   },
+   "tail": {
+    "x": -201,
+    "y": 308,
+    "on": false
+   },
+   "hero": {
+    "x": 1019,
+    "y": 394,
+    "on": true
+   },
+   "alive": "002",
+   "clamped": 0
+  },
+  {
+   "t": 8.5,
+   "scene": "intro",
+   "trainFront": 73.68,
+   "loco": {
+    "x": 632,
+    "y": 393,
+    "on": true
+   },
+   "tail": {
+    "x": -126,
+    "y": 306,
+    "on": false
+   },
+   "hero": {
+    "x": 998,
+    "y": 395,
+    "on": true
+   },
+   "alive": "001",
+   "clamped": 0
+  },
+  {
+   "t": 9,
+   "scene": "intro",
+   "trainFront": 76.88,
+   "loco": {
+    "x": 726,
+    "y": 392,
+    "on": true
+   },
+   "tail": {
+    "x": -72,
+    "y": 313,
+    "on": false
+   },
+   "hero": {
+    "x": 979,
+    "y": 396,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 9.5,
+   "scene": "intro",
+   "trainFront": 80.08,
+   "loco": {
+    "x": 823,
+    "y": 393,
+    "on": true
+   },
+   "tail": {
+    "x": 60,
+    "y": 291,
+    "on": true
+   },
+   "hero": {
+    "x": 1191,
+    "y": 489,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 10,
+   "scene": "intro",
+   "trainFront": 83.28,
+   "loco": {
+    "x": 917,
+    "y": 385,
+    "on": true
+   },
+   "tail": {
+    "x": 105,
+    "y": 304,
+    "on": true
+   },
+   "hero": {
+    "x": 1178,
+    "y": 493,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 10.5,
+   "scene": "intro",
+   "trainFront": 86.48,
+   "loco": {
+    "x": 1005,
+    "y": 372,
+    "on": true
+   },
+   "tail": {
+    "x": 150,
+    "y": 321,
+    "on": true
+   },
+   "hero": {
+    "x": 1156,
+    "y": 493,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 11,
+   "scene": "intro",
+   "trainFront": 89.68,
+   "loco": {
+    "x": 1083,
+    "y": 355,
+    "on": true
+   },
+   "tail": {
+    "x": 197,
+    "y": 341,
+    "on": true
+   },
+   "hero": {
+    "x": 1137,
+    "y": 494,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 11.5,
+   "scene": "intro",
+   "trainFront": 92.88,
+   "loco": {
+    "x": 1151,
+    "y": 335,
+    "on": true
+   },
+   "tail": {
+    "x": 263,
+    "y": 360,
+    "on": true
+   },
+   "hero": {
+    "x": 1119,
+    "y": 494,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 12,
+   "scene": "intro",
+   "trainFront": 96.08,
+   "loco": {
+    "x": 1221,
+    "y": 321,
+    "on": true
+   },
+   "tail": {
+    "x": 349,
+    "y": 371,
+    "on": true
+   },
+   "hero": {
+    "x": 1105,
+    "y": 502,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 12.5,
+   "scene": "intro",
+   "trainFront": 99.28,
+   "loco": {
+    "x": 1286,
+    "y": 305,
+    "on": true
+   },
+   "tail": {
+    "x": 445,
+    "y": 384,
+    "on": true
+   },
+   "hero": {
+    "x": 1091,
+    "y": 503,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 13,
+   "scene": "intro",
+   "trainFront": 102.48,
+   "loco": {
+    "x": 1353,
+    "y": 293,
+    "on": true
+   },
+   "tail": {
+    "x": 555,
+    "y": 392,
+    "on": true
+   },
+   "hero": {
+    "x": 1081,
+    "y": 503,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 13.5,
+   "scene": "intro",
+   "trainFront": 105.68,
+   "loco": {
+    "x": 1423,
+    "y": 283,
+    "on": false
+   },
+   "tail": {
+    "x": 674,
+    "y": 394,
+    "on": true
+   },
+   "hero": {
+    "x": 1073,
+    "y": 503,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 14,
+   "scene": "intro",
+   "trainFront": 108.88,
+   "loco": {
+    "x": 1499,
+    "y": 276,
+    "on": false
+   },
+   "tail": {
+    "x": 797,
+    "y": 388,
+    "on": true
+   },
+   "hero": {
+    "x": 1070,
+    "y": 504,
+    "on": true
+   },
+   "alive": "000",
+   "clamped": 0
+  },
+  {
+   "t": 14.22,
+   "scene": "menu"
+  }
+ ],
+ "errs": []
+}

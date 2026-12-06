@@ -1,0 +1,257 @@
+[
+ {
+  "check": "[800x450] train completely off-screen at t=0",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "[800x450] train enters from the left edge (first visible frame, leftmost pixel <= 40 px)",
+  "ok": true,
+  "detail": "{\"t\":3.77,\"minXpx\":1,\"front\":43.44,\"v\":6.08}"
+ },
+ {
+  "check": "[800x450] train starts from rest and accelerates smoothly (v0=0, max accel < 3 u/s^2)",
+  "ok": true,
+  "detail": "v0=0 maxAcc=2.40"
+ },
+ {
+  "check": "[800x450] hero's first drawn frame is off-screen, enters from an edge",
+  "ok": true,
+  "detail": "[{\"t\":3.9,\"onScreen\":false,\"x\":-1365,\"y\":986},{\"t\":4.72,\"x\":10,\"y\":391}]"
+ },
+ {
+  "check": "[800x450] train never closer than 1.0 u to a standing barricade (min gap)",
+  "ok": true,
+  "detail": "min gap 5.73 at t=8.97"
+ },
+ {
+  "check": "[800x450] safety clamp never had to act",
+  "ok": true,
+  "detail": "clamped=0"
+ },
+ {
+  "check": "[800x450] all 3 barricades cleared by the hero, then intro ends by itself",
+  "ok": true,
+  "detail": "[{\"type\":\"L\",\"t\":5.3},{\"type\":\"R\",\"t\":6.53},{\"type\":\"S\",\"t\":8.98}] end 14.22"
+ },
+ {
+  "check": "[800x450] hero never overlaps the train body (distance >= 2.0)",
+  "ok": true,
+  "detail": "min 3.6 at t=9.05"
+ },
+ {
+  "check": "[1366x768] train completely off-screen at t=0",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "[1366x768] train enters from the left edge (first visible frame, leftmost pixel <= 40 px)",
+  "ok": true,
+  "detail": "{\"t\":3.75,\"minXpx\":0,\"front\":43.34,\"v\":6.06}"
+ },
+ {
+  "check": "[1366x768] train starts from rest and accelerates smoothly (v0=0, max accel < 3 u/s^2)",
+  "ok": true,
+  "detail": "v0=0 maxAcc=2.40"
+ },
+ {
+  "check": "[1366x768] hero's first drawn frame is off-screen, enters from an edge",
+  "ok": true,
+  "detail": "[{\"t\":3.9,\"onScreen\":false,\"x\":-2329,\"y\":1683},{\"t\":4.72,\"x\":17,\"y\":668}]"
+ },
+ {
+  "check": "[1366x768] train never closer than 1.0 u to a standing barricade (min gap)",
+  "ok": true,
+  "detail": "min gap 5.73 at t=8.97"
+ },
+ {
+  "check": "[1366x768] safety clamp never had to act",
+  "ok": true,
+  "detail": "clamped=0"
+ },
+ {
+  "check": "[1366x768] all 3 barricades cleared by the hero, then intro ends by itself",
+  "ok": true,
+  "detail": "[{\"type\":\"L\",\"t\":5.3},{\"type\":\"R\",\"t\":6.53},{\"type\":\"S\",\"t\":8.98}] end 14.22"
+ },
+ {
+  "check": "[1366x768] hero never overlaps the train body (distance >= 2.0)",
+  "ok": true,
+  "detail": "min 3.6 at t=9.05"
+ },
+ {
+  "check": "[1280x720] train completely off-screen at t=0",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "[1280x720] train enters from the left edge (first visible frame, leftmost pixel <= 40 px)",
+  "ok": true,
+  "detail": "{\"t\":3.77,\"minXpx\":2,\"front\":43.44,\"v\":6.08}"
+ },
+ {
+  "check": "[1280x720] train starts from rest and accelerates smoothly (v0=0, max accel < 3 u/s^2)",
+  "ok": true,
+  "detail": "v0=0 maxAcc=2.40"
+ },
+ {
+  "check": "[1280x720] hero's first drawn frame is off-screen, enters from an edge",
+  "ok": true,
+  "detail": "[{\"t\":3.9,\"onScreen\":false,\"x\":-2184,\"y\":1578},{\"t\":4.72,\"x\":16,\"y\":626}]"
+ },
+ {
+  "check": "[1280x720] train never closer than 1.0 u to a standing barricade (min gap)",
+  "ok": true,
+  "detail": "min gap 5.73 at t=8.97"
+ },
+ {
+  "check": "[1280x720] safety clamp never had to act",
+  "ok": true,
+  "detail": "clamped=0"
+ },
+ {
+  "check": "[1280x720] all 3 barricades cleared by the hero, then intro ends by itself",
+  "ok": true,
+  "detail": "[{\"type\":\"L\",\"t\":5.3},{\"type\":\"R\",\"t\":6.53},{\"type\":\"S\",\"t\":8.98}] end 14.22"
+ },
+ {
+  "check": "[1280x720] hero never overlaps the train body (distance >= 2.0)",
+  "ok": true,
+  "detail": "min 3.6 at t=9.05"
+ },
+ {
+  "check": "[1024x768] train completely off-screen at t=0",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "[1024x768] train enters from the left edge (first visible frame, leftmost pixel <= 40 px)",
+  "ok": true,
+  "detail": "{\"t\":4.92,\"minXpx\":1,\"front\":50.75,\"v\":6.4}"
+ },
+ {
+  "check": "[1024x768] train starts from rest and accelerates smoothly (v0=0, max accel < 3 u/s^2)",
+  "ok": true,
+  "detail": "v0=0 maxAcc=2.40"
+ },
+ {
+  "check": "[1024x768] hero's first drawn frame is off-screen, enters from an edge",
+  "ok": true,
+  "detail": "[{\"t\":3.9,\"onScreen\":false,\"x\":-2500,\"y\":1683},{\"t\":4.87,\"x\":14,\"y\":595}]"
+ },
+ {
+  "check": "[1024x768] train never closer than 1.0 u to a standing barricade (min gap)",
+  "ok": true,
+  "detail": "min gap 5.73 at t=8.97"
+ },
+ {
+  "check": "[1024x768] safety clamp never had to act",
+  "ok": true,
+  "detail": "clamped=0"
+ },
+ {
+  "check": "[1024x768] all 3 barricades cleared by the hero, then intro ends by itself",
+  "ok": true,
+  "detail": "[{\"type\":\"L\",\"t\":5.3},{\"type\":\"R\",\"t\":6.53},{\"type\":\"S\",\"t\":8.98}] end 14.22"
+ },
+ {
+  "check": "[1024x768] hero never overlaps the train body (distance >= 2.0)",
+  "ok": true,
+  "detail": "min 3.6 at t=9.05"
+ },
+ {
+  "check": "[2560x1080] train completely off-screen at t=0",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "[2560x1080] train enters from the left edge (first visible frame, leftmost pixel <= 40 px)",
+  "ok": true,
+  "detail": "{\"t\":2.12,\"minXpx\":1,\"front\":35.85,\"v\":2.74}"
+ },
+ {
+  "check": "[2560x1080] train starts from rest and accelerates smoothly (v0=0, max accel < 3 u/s^2)",
+  "ok": true,
+  "detail": "v0=0 maxAcc=2.40"
+ },
+ {
+  "check": "[2560x1080] hero's first drawn frame is off-screen, enters from an edge",
+  "ok": true,
+  "detail": "[{\"t\":3.9,\"onScreen\":false,\"x\":-2290,\"y\":1573},{\"t\":4.62,\"x\":24,\"y\":891}]"
+ },
+ {
+  "check": "[2560x1080] train never closer than 1.0 u to a standing barricade (min gap)",
+  "ok": true,
+  "detail": "min gap 5.73 at t=8.97"
+ },
+ {
+  "check": "[2560x1080] safety clamp never had to act",
+  "ok": true,
+  "detail": "clamped=0"
+ },
+ {
+  "check": "[2560x1080] all 3 barricades cleared by the hero, then intro ends by itself",
+  "ok": true,
+  "detail": "[{\"type\":\"L\",\"t\":5.3},{\"type\":\"R\",\"t\":6.53},{\"type\":\"S\",\"t\":8.98}] end 14.22"
+ },
+ {
+  "check": "[2560x1080] hero never overlaps the train body (distance >= 2.0)",
+  "ok": true,
+  "detail": "min 3.6 at t=9.05"
+ },
+ {
+  "check": "[390x844] train completely off-screen at t=0",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "[390x844] train enters from the left edge (first visible frame, leftmost pixel <= 40 px)",
+  "ok": true,
+  "detail": "{\"t\":7.23,\"minXpx\":2,\"front\":65.57,\"v\":6.4}"
+ },
+ {
+  "check": "[390x844] train starts from rest and accelerates smoothly (v0=0, max accel < 3 u/s^2)",
+  "ok": true,
+  "detail": "v0=0 maxAcc=2.40"
+ },
+ {
+  "check": "[390x844] hero's first drawn frame is off-screen, enters from an edge",
+  "ok": true,
+  "detail": "[{\"t\":3.9,\"onScreen\":false,\"x\":-3115,\"y\":1850},{\"t\":5.27,\"x\":3,\"y\":500}]"
+ },
+ {
+  "check": "[390x844] train never closer than 1.0 u to a standing barricade (min gap)",
+  "ok": true,
+  "detail": "min gap 5.73 at t=8.97"
+ },
+ {
+  "check": "[390x844] safety clamp never had to act",
+  "ok": true,
+  "detail": "clamped=0"
+ },
+ {
+  "check": "[390x844] all 3 barricades cleared by the hero, then intro ends by itself",
+  "ok": true,
+  "detail": "[{\"type\":\"L\",\"t\":5.3},{\"type\":\"R\",\"t\":6.53},{\"type\":\"S\",\"t\":8.98}] end 14.22"
+ },
+ {
+  "check": "[390x844] hero never overlaps the train body (distance >= 2.0)",
+  "ok": true,
+  "detail": "min 3.6 at t=9.05"
+ },
+ {
+  "check": "skip at 20 moments x 5 input paths leaves nothing behind (menu, IS null, no particles/popups/shake/flash/boost sound/caption/skip button, play works)",
+  "ok": true,
+  "detail": "20/20 ok, errs 0"
+ },
+ {
+  "check": "reduce-motion: media query active, shake=0 and flash=0 for the whole intro",
+  "ok": true,
+  "detail": "{\"matches\":true,\"maxShake\":0,\"maxFlash\":0,\"flashOn\":[],\"flashCol\":{},\"errs\":[]}"
+ },
+ {
+  "check": "normal motion: flashes only white, >= 1.0 s apart, 3 in total",
+  "ok": true,
+  "detail": "{\"matches\":false,\"maxShake\":0.6600000000000014,\"maxFlash\":0.21333333333333465,\"flashOn\":[5.3,6.53,8.98],\"flashCol\":{\"#fff\":1},\"errs\":[]}"
+ }
+]

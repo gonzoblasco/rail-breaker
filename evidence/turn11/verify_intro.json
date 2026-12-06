@@ -1,0 +1,987 @@
+{
+ "viewports": {
+  "800x450": {
+   "frames": 851,
+   "minGap": 5.73,
+   "minGapT": 8.97,
+   "minHeroTrain": 3.6,
+   "maxAcc": 2.3999722222356734,
+   "v0": 0,
+   "trainFirstVis": {
+    "t": 3.77,
+    "minXpx": 1,
+    "front": 43.44,
+    "v": 6.08
+   },
+   "heroFirstDrawn": {
+    "t": 3.9,
+    "onScreen": false,
+    "x": -1365,
+    "y": 986
+   },
+   "heroFirstVis": {
+    "t": 4.72,
+    "x": 10,
+    "y": 391
+   },
+   "cleared": [
+    {
+     "type": "L",
+     "t": 5.3
+    },
+    {
+     "type": "R",
+     "t": 6.53
+    },
+    {
+     "type": "S",
+     "t": 8.98
+    }
+   ],
+   "clamped": 0,
+   "endT": 14.22,
+   "maxShake": 0.6600000000000014,
+   "maxFlash": 0.21333333333333465,
+   "flashOn": [
+    5.3,
+    6.53,
+    8.98
+   ],
+   "flashCol": {
+    "#fff": 1
+   },
+   "events": [],
+   "sceneAtEnd": "menu",
+   "trainVisAtT0": false,
+   "minHeroTrainT": 9.05,
+   "errs": []
+  },
+  "1366x768": {
+   "frames": 851,
+   "minGap": 5.73,
+   "minGapT": 8.97,
+   "minHeroTrain": 3.6,
+   "maxAcc": 2.3999722222356734,
+   "v0": 0,
+   "trainFirstVis": {
+    "t": 3.75,
+    "minXpx": 0,
+    "front": 43.34,
+    "v": 6.06
+   },
+   "heroFirstDrawn": {
+    "t": 3.9,
+    "onScreen": false,
+    "x": -2329,
+    "y": 1683
+   },
+   "heroFirstVis": {
+    "t": 4.72,
+    "x": 17,
+    "y": 668
+   },
+   "cleared": [
+    {
+     "type": "L",
+     "t": 5.3
+    },
+    {
+     "type": "R",
+     "t": 6.53
+    },
+    {
+     "type": "S",
+     "t": 8.98
+    }
+   ],
+   "clamped": 0,
+   "endT": 14.22,
+   "maxShake": 0.6600000000000014,
+   "maxFlash": 0.21333333333333465,
+   "flashOn": [
+    5.3,
+    6.53,
+    8.98
+   ],
+   "flashCol": {
+    "#fff": 1
+   },
+   "events": [],
+   "sceneAtEnd": "menu",
+   "trainVisAtT0": false,
+   "minHeroTrainT": 9.05,
+   "errs": []
+  },
+  "1280x720": {
+   "frames": 851,
+   "minGap": 5.73,
+   "minGapT": 8.97,
+   "minHeroTrain": 3.6,
+   "maxAcc": 2.3999722222356734,
+   "v0": 0,
+   "trainFirstVis": {
+    "t": 3.77,
+    "minXpx": 2,
+    "front": 43.44,
+    "v": 6.08
+   },
+   "heroFirstDrawn": {
+    "t": 3.9,
+    "onScreen": false,
+    "x": -2184,
+    "y": 1578
+   },
+   "heroFirstVis": {
+    "t": 4.72,
+    "x": 16,
+    "y": 626
+   },
+   "cleared": [
+    {
+     "type": "L",
+     "t": 5.3
+    },
+    {
+     "type": "R",
+     "t": 6.53
+    },
+    {
+     "type": "S",
+     "t": 8.98
+    }
+   ],
+   "clamped": 0,
+   "endT": 14.22,
+   "maxShake": 0.6600000000000014,
+   "maxFlash": 0.21333333333333465,
+   "flashOn": [
+    5.3,
+    6.53,
+    8.98
+   ],
+   "flashCol": {
+    "#fff": 1
+   },
+   "events": [],
+   "sceneAtEnd": "menu",
+   "trainVisAtT0": false,
+   "minHeroTrainT": 9.05,
+   "errs": []
+  },
+  "1024x768": {
+   "frames": 851,
+   "minGap": 5.73,
+   "minGapT": 8.97,
+   "minHeroTrain": 3.6,
+   "maxAcc": 2.3999722222356734,
+   "v0": 0,
+   "trainFirstVis": {
+    "t": 4.92,
+    "minXpx": 1,
+    "front": 50.75,
+    "v": 6.4
+   },
+   "heroFirstDrawn": {
+    "t": 3.9,
+    "onScreen": false,
+    "x": -2500,
+    "y": 1683
+   },
+   "heroFirstVis": {
+    "t": 4.87,
+    "x": 14,
+    "y": 595
+   },
+   "cleared": [
+    {
+     "type": "L",
+     "t": 5.3
+    },
+    {
+     "type": "R",
+     "t": 6.53
+    },
+    {
+     "type": "S",
+     "t": 8.98
+    }
+   ],
+   "clamped": 0,
+   "endT": 14.22,
+   "maxShake": 0.6600000000000014,
+   "maxFlash": 0.21333333333333465,
+   "flashOn": [
+    5.3,
+    6.53,
+    8.98
+   ],
+   "flashCol": {
+    "#fff": 1
+   },
+   "events": [],
+   "sceneAtEnd": "menu",
+   "trainVisAtT0": false,
+   "minHeroTrainT": 9.05,
+   "errs": []
+  },
+  "2560x1080": {
+   "frames": 851,
+   "minGap": 5.73,
+   "minGapT": 8.97,
+   "minHeroTrain": 3.6,
+   "maxAcc": 2.3999722222356734,
+   "v0": 0,
+   "trainFirstVis": {
+    "t": 2.12,
+    "minXpx": 1,
+    "front": 35.85,
+    "v": 2.74
+   },
+   "heroFirstDrawn": {
+    "t": 3.9,
+    "onScreen": false,
+    "x": -2290,
+    "y": 1573
+   },
+   "heroFirstVis": {
+    "t": 4.62,
+    "x": 24,
+    "y": 891
+   },
+   "cleared": [
+    {
+     "type": "L",
+     "t": 5.3
+    },
+    {
+     "type": "R",
+     "t": 6.53
+    },
+    {
+     "type": "S",
+     "t": 8.98
+    }
+   ],
+   "clamped": 0,
+   "endT": 14.22,
+   "maxShake": 0.6600000000000014,
+   "maxFlash": 0.21333333333333465,
+   "flashOn": [
+    5.3,
+    6.53,
+    8.98
+   ],
+   "flashCol": {
+    "#fff": 1
+   },
+   "events": [],
+   "sceneAtEnd": "menu",
+   "trainVisAtT0": false,
+   "minHeroTrainT": 9.05,
+   "errs": []
+  },
+  "390x844": {
+   "frames": 851,
+   "minGap": 5.73,
+   "minGapT": 8.97,
+   "minHeroTrain": 3.6,
+   "maxAcc": 2.3999722222356734,
+   "v0": 0,
+   "trainFirstVis": {
+    "t": 7.23,
+    "minXpx": 2,
+    "front": 65.57,
+    "v": 6.4
+   },
+   "heroFirstDrawn": {
+    "t": 3.9,
+    "onScreen": false,
+    "x": -3115,
+    "y": 1850
+   },
+   "heroFirstVis": {
+    "t": 5.27,
+    "x": 3,
+    "y": 500
+   },
+   "cleared": [
+    {
+     "type": "L",
+     "t": 5.3
+    },
+    {
+     "type": "R",
+     "t": 6.53
+    },
+    {
+     "type": "S",
+     "t": 8.98
+    }
+   ],
+   "clamped": 0,
+   "endT": 14.22,
+   "maxShake": 0.6600000000000014,
+   "maxFlash": 0.21333333333333465,
+   "flashOn": [
+    5.3,
+    6.53,
+    8.98
+   ],
+   "flashCol": {
+    "#fff": 1
+   },
+   "events": [],
+   "sceneAtEnd": "menu",
+   "trainVisAtT0": false,
+   "minHeroTrainT": 9.05,
+   "errs": []
+  }
+ },
+ "skip": [
+  {
+   "at": 0,
+   "how": "click",
+   "before": {
+    "t": 0.02,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 15,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 0.1,
+   "how": "esc",
+   "before": {
+    "t": 0.12,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 19,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 0.5,
+   "how": "space",
+   "before": {
+    "t": 0.52,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 10,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 1,
+   "how": "enter",
+   "before": {
+    "t": 1.02,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 16,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 2,
+   "how": "act",
+   "before": {
+    "t": 2.02,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 8,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 2.9,
+   "how": "click",
+   "before": {
+    "t": 2.92,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 15,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 3.9,
+   "how": "esc",
+   "before": {
+    "t": 3.92,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 15,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 4.5,
+   "how": "space",
+   "before": {
+    "t": 4.52,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 18,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 5.3,
+   "how": "enter",
+   "before": {
+    "t": 5.32,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 19,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 5.5,
+   "how": "act",
+   "before": {
+    "t": 5.52,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 15,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 6.4,
+   "how": "click",
+   "before": {
+    "t": 6.42,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 16,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 7,
+   "how": "esc",
+   "before": {
+    "t": 7.02,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 18,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 7.8,
+   "how": "space",
+   "before": {
+    "t": 7.82,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 21,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 8.9,
+   "how": "enter",
+   "before": {
+    "t": 8.92,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 11,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 9.5,
+   "how": "act",
+   "before": {
+    "t": 9.52,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 11,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 10.3,
+   "how": "click",
+   "before": {
+    "t": 10.32,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 13,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 11,
+   "how": "esc",
+   "before": {
+    "t": 11.02,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 15,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 12,
+   "how": "space",
+   "before": {
+    "t": 12.02,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 13,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 13,
+   "how": "enter",
+   "before": {
+    "t": 13.02,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 11,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  },
+  {
+   "at": 14.1,
+   "how": "act",
+   "before": {
+    "t": 14.12,
+    "hasIS": true
+   },
+   "after": {
+    "scene": "menu",
+    "IS": true,
+    "parts": 21,
+    "pops": 0,
+    "shake": 0,
+    "flashA": 0,
+    "boost": true,
+    "menuPanel": true,
+    "introCap": false,
+    "skipBtn": false,
+    "obs": 5,
+    "alive": 5,
+    "hudHidden": true
+   },
+   "play": {
+    "scene": "play",
+    "parts": 0,
+    "pops": 0,
+    "G": true,
+    "t": 0.48
+   },
+   "ok": true
+  }
+ ],
+ "rm": {
+  "reduce": {
+   "matches": true,
+   "maxShake": 0,
+   "maxFlash": 0,
+   "flashOn": [],
+   "flashCol": {},
+   "errs": []
+  },
+  "no-preference": {
+   "matches": false,
+   "maxShake": 0.6600000000000014,
+   "maxFlash": 0.21333333333333465,
+   "flashOn": [
+    5.3,
+    6.53,
+    8.98
+   ],
+   "flashCol": {
+    "#fff": 1
+   },
+   "errs": []
+  }
+ },
+ "skipErrs": []
+}

@@ -1,0 +1,328 @@
+REGISTRO DE EVENTOS DE AUDIO (corrida real, 800x450, version despues de los arreglos)
+Cada linea = llamada real a sfx()/music()/boostSnd()/setSound() + estado del motor de audio
+
+ sfx(back)                scene=intro t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=intro t=null
+ music(menu)              scene=menu t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=menu t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ setSound(false)          scene=settings t=null | musica=menu duck=false gain_master=0 ctx=running
+ sfx(ui)                  scene=settings t=null | musica=menu duck=false gain_master=0 ctx=running
+ sfx(hit)                 scene=settings t=null | musica=menu duck=false gain_master=0 ctx=running
+ sfx(ui)                  scene=settings t=null | musica=menu duck=false gain_master=0 ctx=running
+ setSound(true)           scene=settings t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=settings t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=settings t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ sfx(back)                scene=settings t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ music(menu)              scene=menu t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=menu t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=levels t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=play t=4.63 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=play t=4.63 | musica=play duck=true gain_master=0.7 ctx=running
+ sfx(ui)                  scene=play t=4.91 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=play t=4.91 | musica=play duck=true gain_master=0.7 ctx=running
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=play t=0.38 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(back)                scene=play t=0.38 | musica=play duck=true gain_master=0.7 ctx=running
+ music(menu)              scene=menu t=null | musica=menu duck=false gain_master=0.7 ctx=running
+
+--- idle-run ---
+ sfx(ui)                  scene=menu t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=levels t=null | musica=menu duck=false gain_master=0.7 ctx=running
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=6.01 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=7 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=8.01 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(horn)                scene=play t=9 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(warn)                scene=play t=15.39 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(warn)                scene=play t=15.9 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(warn)                scene=play t=16.41 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(warn)                scene=play t=16.92 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(warn)                scene=play t=17.43 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(warn)                scene=play t=17.95 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(warn)                scene=play t=18.46 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(warn)                scene=play t=18.97 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(warn)                scene=play t=19.48 | musica=play duck=false gain_master=0.7 ctx=running
+ music(off)               scene=play t=19.53 | musica=off duck=false gain_master=0.7 ctx=running
+ sfx(fail)                scene=play t=19.53 | musica=off duck=false gain_master=0.7 ctx=running
+ sfx(ui)                  scene=fail t=20.59 | musica=off duck=false gain_master=0.7 ctx=running
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+
+--- thunk-test ---
+ sfx(thunk)               scene=play t=0.3 | musica=play duck=false gain_master=0.7 ctx=running
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+
+--- fizzle-test ---
+ sfx(fizzle)              scene=play t=0.1 | musica=play duck=false gain_master=0.7 ctx=running
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+
+--- fix-test ---
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=0.02 | musica=play duck=false gain_master=0.7 ctx=running
+
+--- stall-test ---
+ sfx(stall)               scene=play t=0.1 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(clang)               scene=play t=0.1 | musica=play duck=false gain_master=0.7 ctx=running
+
+--- bot-z4-competent+mistake ---
+ sfx(ui)                  scene=play t=0.69 | musica=play duck=false gain_master=0.7 ctx=running
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=0.02 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=0.42 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=0.7 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=0.97 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=1.02 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=1.7 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=1.82 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=2.01 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(gem)                 scene=play t=2.29 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=2.81 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=2.87 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(horn)                scene=play t=3.01 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=3.12 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ram)                 scene=play t=4.17 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=4.41 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=4.41 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=4.41 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=4.41 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=5.16 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(miss)                scene=play t=5.28 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=6.11 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=6.23 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=6.65 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=6.77 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=7.19 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=7.31 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=7.31 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=8.63 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=8.68 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=8.75 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=9.18 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=9.86 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=9.98 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=9.98 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=11.1 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=11.2 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=12 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=12 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=12 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=12 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(charge)              scene=play t=12 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=12.26 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=12.26 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=12.26 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=15.09 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=15.21 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=15.63 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=15.75 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=16.17 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=16.29 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=16.29 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=17.33 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=18.74 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=18.86 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=18.86 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=19.18 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=19.18 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=19.28 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=19.8 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=20.05 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ram)                 scene=play t=20.22 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=20.22 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=20.46 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=20.46 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,5)              scene=play t=20.46 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,6)              scene=play t=20.77 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,7)              scene=play t=20.97 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,5)              scene=play t=21.22 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=22.37 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=22.49 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=22.91 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=23.03 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=23.45 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=23.57 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=23.57 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=23.93 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=23.93 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=23.94 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(fix)                 scene=play t=24.23 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=24.56 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=25.46 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=25.58 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=25.58 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=26.38 | musica=play duck=false gain_master=0.7 ctx=running
+ music(win)               scene=play t=40.08 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(win)                 scene=play t=40.08 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=40.35 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=40.55 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=41.37 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=42.03 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=42.63 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=42.93 | musica=win duck=false gain_master=0.7 ctx=running
+
+--- bot-z6-expert ---
+ sfx(ui)                  scene=result t=43.28 | musica=win duck=false gain_master=0.7 ctx=running
+ music(play)              scene=play t=0 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=0.02 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=0.42 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=0.52 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=0.7 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=0.97 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(tick)                scene=play t=1.52 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=1.9 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=2.02 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=2.22
+ sfx(ring,1)              scene=play t=2.31 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=2.32 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=2.32 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(horn)                scene=play t=2.51 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=2.74
+ sfx(ring,4)              scene=play t=2.74 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=2.76
+ boostSnd(false)          scene=play t=2.84
+ sfx(ring,5)              scene=play t=2.87 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=4.02 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=4.14 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=4.46 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=4.58 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=4.9 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=5.02 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=5.02 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=5.22
+ sfx(ring,1)              scene=play t=5.31 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=5.32 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=5.39 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ram)                 scene=play t=5.84 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=5.84 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=5.84
+ sfx(ring,1)              scene=play t=6.08 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=6.08 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=6.08 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=6.1
+ boostSnd(false)          scene=play t=6.43
+ sfx(ring,4)              scene=play t=6.55 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,5)              scene=play t=6.66 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,6)              scene=play t=6.76 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,7)              scene=play t=7 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,5)              scene=play t=7.08 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=7.6 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=7.71 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=7.71 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=7.92
+ boostSnd(false)          scene=play t=8.14
+ sfx(ring,3)              scene=play t=8.37 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=8.39 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,5)              scene=play t=8.5 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=9.32 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=9.44 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=9.76 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=9.88 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=10.2 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=10.31 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=10.31 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=11.32 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=11.44 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=11.44 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=11.64
+ sfx(gem)                 scene=play t=11.83 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=11.88 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=11.96 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=12.11 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=12.53
+ sfx(ring,2)              scene=play t=12.73 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=12.74
+ sfx(ram)                 scene=play t=12.98 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=12.98 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=13.15
+ sfx(ring,1)              scene=play t=13.22 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=13.22 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=13.23
+ sfx(ring,3)              scene=play t=13.45 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=13.58
+ sfx(ring,4)              scene=play t=13.65 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=14.73 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=14.85 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=15.17 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=15.29 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=15.61 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=15.73 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=15.73 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,1)              scene=play t=16.24 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=16.47 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=16.79 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=16.9 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=16.9 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=17.11
+ sfx(ring,1)              scene=play t=17.23 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=17.33 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=17.48 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=17.61 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=18.03
+ sfx(ring,2)              scene=play t=18.18 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=18.19
+ sfx(ram)                 scene=play t=18.33 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=18.33 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=18.57 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=18.57 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,5)              scene=play t=18.57 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=18.95
+ sfx(ring,6)              scene=play t=18.97 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=19.12 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,5)              scene=play t=19.35 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,6)              scene=play t=19.47 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,7)              scene=play t=19.65 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=20.12 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=20.23 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=20.55 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=20.67 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=20.99 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=21.11 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=21.11 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=21.62 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=22.38 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=22.5 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=22.5 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=22.71
+ sfx(ring,1)              scene=play t=22.86 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=22.86 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=23.27
+ sfx(ring,1)              scene=play t=23.51 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=23.54 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=23.76 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=23.89 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,5)              scene=play t=23.99 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=24.66 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=24.77 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=24.77 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=24.98
+ sfx(ring,1)              scene=play t=25.11 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=25.15 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=25.2 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=25.46 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,5)              scene=play t=25.56 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=25.63
+ sfx(swing)               scene=play t=26.83 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=26.95 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=27.27 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=27.38 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(swing)               scene=play t=27.71 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(hit)                 scene=play t=27.82 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=27.82 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(true)           scene=play t=28.03
+ sfx(ram)                 scene=play t=28.73 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=28.73 | musica=play duck=false gain_master=0.7 ctx=running
+ boostSnd(false)          scene=play t=28.73
+ sfx(ring,1)              scene=play t=28.97 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,2)              scene=play t=28.97 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,3)              scene=play t=28.97 | musica=play duck=false gain_master=0.7 ctx=running
+ sfx(ring,4)              scene=play t=28.97 | musica=play duck=false gain_master=0.7 ctx=running
+ music(win)               scene=play t=51.52 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(win)                 scene=play t=51.52 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=51.55 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=52.12 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=52.32 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=53.27 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=54.15 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=54.19 | musica=win duck=false gain_master=0.7 ctx=running
+ sfx(pop)                 scene=play t=54.64 | musica=win duck=false gain_master=0.7 ctx=running
