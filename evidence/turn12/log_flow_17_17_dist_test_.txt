@@ -1,0 +1,20 @@
+PASS intro skipped -> menu
+PASS level started
+PASS pause freezes time, convoy and player
+PASS resume runs again
+PASS restart level resets the clock
+PASS pause -> main menu
+PASS idle convoy crash -> fail screen
+PASS fail Retry restarts level
+PASS bot wins zone 1
+PASS result Retry restarts
+PASS Next level -> zone 2 (Coral Coast)
+PASS zone 2 unlocked + best kept
+PASS ending scene starts
+PASS ending -> main menu
+PASS bot wins zone 6
+PASS Finale -> ending scene
+PASS Esc in ending -> main menu
+errs (none)
+requests outside the page itself: none
+FLOW 17/17 on dist-test

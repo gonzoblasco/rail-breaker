@@ -1,0 +1,15 @@
+PASS typecheck (tsc, sim fully typed)
+PASS no missing names/imports in legacy modules
+PASS build
+PASS build test
+PASS build single-file
+PASS build single-file (test hooks)
+PASS bots in Node == turn-11 JSON (byte-identical)
+PASS bots in browser (dist-test) == turn-11 JSON
+PASS bots in browser (single-test) == turn-11 JSON
+PASS flow 17/17 (dist-test)
+PASS flow 17/17 (single-test)
+PASS pixels: intro vs turn-11 captures + frozen original-vs-new
+PASS pixels: scripted session original vs dist/single/dist-test
+
+13/13 gates passed

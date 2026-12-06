@@ -4,7 +4,7 @@ const bot=fs.readFileSync('bot.js','utf8');
 const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const p=await b.newPage({viewport:{width:960,height:540}});
 const errs=[];p.on('pageerror',e=>errs.push(e.message));
-await p.goto('file:///home/user/rail-breaker/index.html');await p.waitForTimeout(400);await p.evaluate(bot);
+await p.goto('file:///home/user/rail-breaker/reference/rail-breaker.single-file.html');await p.waitForTimeout(400);await p.evaluate(bot);
 const MN=['-','BRONCE','PLATA','ORO'];
 const profiles={
  'experto (boost+anillos+gema)':{reaction:.12,boostSlack:99,useGem:true,detour:true},

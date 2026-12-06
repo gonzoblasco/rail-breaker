@@ -1,0 +1,10 @@
+[800x450] literal run 1: 27/30 byte-identical to evidence/turn11/after  (differ: f_00_0.0s.png f_01_0.5s.png f_07_3.5s.png)
+[800x450] literal run 2: 26/30 byte-identical to evidence/turn11/after  (differ: f_01_0.5s.png f_07_3.5s.png f_11_5.5s.png f_29_14.2s.png)
+[800x450] literal run 3: 27/30 byte-identical to evidence/turn11/after  (differ: f_00_0.0s.png f_01_0.5s.png f_07_3.5s.png)
+[800x450] literal run 4: 30/30 byte-identical to evidence/turn11/after
+[800x450] literal coverage over the runs: 30/30 archived frames reproduced exactly by the new build
+[800x450] frozen gate (original vs new, same procedure): 30/30 frames byte-identical; errors original/new: none/none
+[800x450] baseline: original vs original (frozen): 30/30 identical
+[1366x768] literal run 1: 30/30 byte-identical to evidence/turn11/after_1366
+[1366x768] literal coverage over the runs: 30/30 archived frames reproduced exactly by the new build
+[1366x768] frozen gate (original vs new, same procedure): 30/30 frames byte-identical; errors original/new: none/none

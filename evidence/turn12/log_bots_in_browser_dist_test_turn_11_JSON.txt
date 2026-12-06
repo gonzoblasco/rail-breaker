@@ -1,0 +1,5 @@
+Z2 casual 40/40 {} | comp+1err 14/14 worst margin 10.4 mean margin 21.2857 | clean min margin 11.9 score 2431
+Z4 casual 40/40 {} | comp+1err 22/22 worst margin 5.3 mean margin 9.9083 | clean min margin 6.3 score 6214
+Z5 casual 33/40 {"11":6,"12":1} | comp+1err 26/26 worst margin 3.4 mean margin 7.2198 | clean min margin 5.4 score 7395
+Z6 casual 23/40 {"13":3,"14":14} | comp+1err 30/30 worst margin 4.6 mean margin 8.1413 | clean min margin 5.9 score 10238
+page errors: none | wrote /home/user/rail-breaker/evidence/turn12/bots_browser_dist-test.json in 6.6s

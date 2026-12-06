@@ -1,0 +1,13 @@
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 26 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-single/index.html                11.05 kB │ gzip:  3.34 kB
+dist-single/assets/index-Box74ISI.js  65.85 kB │ gzip: 26.67 kB
+
+✓ built in 61ms
+single file: dist-single/rail-breaker.html  75.0 KB  external references: none
+
+ WARN  inlineDynamicImports option is ignored because codeSplitting: false is set.
+

@@ -1,0 +1,14 @@
+session on reference
+session on reference#2
+session on dist
+session on single
+session on dist-test
+reference vs reference#2: 33/35 frames byte-identical, 2 more within tolerance (<=36px, delta<=32) -> OK; page errors: none (baseline none)
+   MISMATCH: z1_pause {"differingPixels":20,"maxChannelDelta":22,"total":360000}
+   MISMATCH: z1_convoy_near {"differingPixels":2,"maxChannelDelta":3,"total":360000}
+reference vs dist: 34/35 frames byte-identical, 1 more within tolerance (<=36px, delta<=32) -> OK; page errors: none (baseline none)
+   MISMATCH: win_clear {"differingPixels":2,"maxChannelDelta":1,"total":360000}
+reference vs single: 34/35 frames byte-identical, 1 more within tolerance (<=36px, delta<=32) -> OK; page errors: none (baseline none)
+   MISMATCH: win_clear {"differingPixels":2,"maxChannelDelta":1,"total":360000}
+reference vs dist-test: 35/35 frames byte-identical, 0 more within tolerance (<=36px, delta<=32) -> OK; page errors: none (baseline none)
+GATE old-vs-new pixels: PASS

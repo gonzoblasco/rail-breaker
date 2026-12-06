@@ -4,7 +4,7 @@ const bot=fs.readFileSync('bot.js','utf8');
 const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const p=await b.newPage({viewport:{width:800,height:450}});
 const errs=[];p.on('pageerror',e=>errs.push(e.message));
-await p.goto('file:///home/user/rail-breaker/index.html');await p.waitForTimeout(500);await p.evaluate(bot);
+await p.goto('file:///home/user/rail-breaker/reference/rail-breaker.single-file.html');await p.waitForTimeout(500);await p.evaluate(bot);
 const cases={
  'r3_bronze_z3_800':[2,{reaction:.22,boostSlack:6,detour:true,detourR:18,detourSlack:2.5,ringHunt:true,useGem:true}],
  'r3_silver_z5_800':[4,{reaction:.22,boostSlack:6,detour:true,useGem:true}],

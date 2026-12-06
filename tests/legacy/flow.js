@@ -4,7 +4,7 @@ const bot=fs.readFileSync('bot.js','utf8');
 const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const p=await b.newPage({viewport:{width:800,height:450}});
 const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
-await p.goto('file:///home/user/rail-breaker/index.html');await p.waitForTimeout(500);await p.evaluate(bot);
+await p.goto('file:///home/user/rail-breaker/reference/rail-breaker.single-file.html');await p.waitForTimeout(500);await p.evaluate(bot);
 const st=()=>p.evaluate(()=>({scene,paused,t:G?+G.t.toFixed(2):null,cs:G?+G.conv.s.toFixed(2):null,px:G?+G.P.x.toFixed(2):null}));
 const ok=(n,c)=>console.log((c?'PASS ':'FAIL ')+n);
 await p.keyboard.press('Space');await p.waitForTimeout(300);

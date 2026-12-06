@@ -5,7 +5,7 @@ const bot=fs.readFileSync('bot.js','utf8');const L=+process.argv[2];const tag='r
 const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const p=await b.newPage({viewport:{width:800,height:450}});
 const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
-await p.goto('file:///home/user/rail-breaker/index.html');await p.waitForTimeout(500);
+await p.goto('file:///home/user/rail-breaker/reference/rail-breaker.single-file.html');await p.waitForTimeout(500);
 await p.evaluate(bot);await p.evaluate(()=>__seed(1));
 await p.keyboard.press('Space');await p.waitForTimeout(300);          // skip intro (real key)
 await p.click('text=Start');await p.waitForTimeout(300);              // real menu clicks

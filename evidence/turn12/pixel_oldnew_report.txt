@@ -1,0 +1,9 @@
+frames: intro_00 intro_01 intro_02 intro_03 intro_04 intro_05 intro_06 intro_07 intro_08 intro_09 intro_10 intro_11 intro_12 intro_13 intro_14 menu levels z1_grace z1_run_right z1_swing z1_after_swing z1_pause z1_convoy_near z1_convoy_closer fail_screen win_clear win_late result ending_0 ending_1 ending_2 ending_3 ending_4 ending_5 ending_6
+reference vs reference#2: 33/35 frames byte-identical, 2 more within tolerance (<=36px, delta<=32) -> OK; page errors: none (baseline none)
+   MISMATCH: z1_pause {"differingPixels":20,"maxChannelDelta":22,"total":360000}
+   MISMATCH: z1_convoy_near {"differingPixels":2,"maxChannelDelta":3,"total":360000}
+reference vs dist: 34/35 frames byte-identical, 1 more within tolerance (<=36px, delta<=32) -> OK; page errors: none (baseline none)
+   MISMATCH: win_clear {"differingPixels":2,"maxChannelDelta":1,"total":360000}
+reference vs single: 34/35 frames byte-identical, 1 more within tolerance (<=36px, delta<=32) -> OK; page errors: none (baseline none)
+   MISMATCH: win_clear {"differingPixels":2,"maxChannelDelta":1,"total":360000}
+reference vs dist-test: 35/35 frames byte-identical, 0 more within tolerance (<=36px, delta<=32) -> OK; page errors: none (baseline none)

@@ -4,7 +4,7 @@ const bot=fs.readFileSync('bot.js','utf8');
 const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const p=await b.newPage({viewport:{width:800,height:450}});
 const errs=[];p.on('pageerror',e=>errs.push(e.message));
-await p.goto('file:///home/user/rail-breaker/index.html');await p.waitForTimeout(500);await p.evaluate(bot);
+await p.goto('file:///home/user/rail-breaker/reference/rail-breaker.single-file.html');await p.waitForTimeout(500);await p.evaluate(bot);
 async function find(L,key,want,max){for(let id=0;id<max;id++){const o={reaction:.22,boostSlack:6};o[key]=id;if(key==='dawdleId')o.dawdleSec=5;const r=await p.evaluate(([L,o])=>{const r=runBot(L,o,1);return{win:r.win,medal:r.res&&r.res.medal,score:r.score};},[L,o]);if(r.win&&r.medal===want)return {id,score:r.score};}return null;}
 async function capture(name,L,opts,want){
  const f=await find(L,opts,want,15);if(!f){console.log(name,'no case');return;}

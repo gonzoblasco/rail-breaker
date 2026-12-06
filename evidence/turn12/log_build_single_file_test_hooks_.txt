@@ -1,0 +1,49 @@
+vite v8.4.1 building client environment for test...
+transforming...
+✓ 28 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-single-test/index.html                11.05 kB │ gzip:  3.34 kB
+dist-single-test/assets/index-Qix8i9mb.js  72.93 kB │ gzip: 29.64 kB
+
+✓ built in 68ms
+single file: dist-single-test/rail-breaker.html  81.9 KB  external references: none
+
+ WARN  inlineDynamicImports option is ignored because codeSplitting: false is set.
+
+[EMPTY_IMPORT_META] `import.meta` may not be a valid syntax with the `iife` output format.
+   ╭─[ src/main.ts:1:1 ]
+   │
+ 1 │ import { viewport } from "./sim/state.ts";
+   │ │ 
+   │ ╰─ This `import.meta` will be replaced with an empty object (`{}`) automatically. If this is desired, you can suppress this warning by adding `transform.define: { 'import.meta': {} }`. If `import.meta` needs to be kept as-is, you need to set the output format to `esm`.
+   │ 
+   │ Help: If you want to polyfill `import.meta.url` like Rollup does, check out the Document: https://rolldown.rs/in-depth/non-esm-output-formats#well-known-import-meta-properties
+───╯
+
+[EMPTY_IMPORT_META] `import.meta` may not be a valid syntax with the `iife` output format.
+    ╭─[ \0vite/preload-helper.js:37:8 ]
+    │
+ 37 │          if (import.meta.resolve) return new URL(import.meta.resolve(specifier));
+    │              ─────┬─────  
+    │                   ╰─────── This `import.meta` will be replaced with an empty object (`{}`) automatically. If this is desired, you can suppress this warning by adding `transform.define: { 'import.meta': {} }`. If `import.meta` needs to be kept as-is, you need to set the output format to `esm`.
+────╯
+
+[EMPTY_IMPORT_META] `import.meta` may not be a valid syntax with the `iife` output format.
+    ╭─[ \0vite/preload-helper.js:37:44 ]
+    │
+ 37 │          if (import.meta.resolve) return new URL(import.meta.resolve(specifier));
+    │                                                  ─────┬─────  
+    │                                                       ╰─────── This `import.meta` will be replaced with an empty object (`{}`) automatically. If this is desired, you can suppress this warning by adding `transform.define: { 'import.meta': {} }`. If `import.meta` needs to be kept as-is, you need to set the output format to `esm`.
+────╯
+
+[EMPTY_IMPORT_META] `import.meta` may not be a valid syntax with the `iife` output format.
+    ╭─[ \0vite/preload-helper.js:41:5 ]
+    │
+ 41 │           import.meta.url
+    │           ─────┬─────  
+    │                ╰─────── This `import.meta` will be replaced with an empty object (`{}`) automatically. If this is desired, you can suppress this warning by adding `transform.define: { 'import.meta': {} }`. If `import.meta` needs to be kept as-is, you need to set the output format to `esm`.
+    │ 
+    │ Help: If you want to polyfill `import.meta.url` like Rollup does, check out the Document: https://rolldown.rs/in-depth/non-esm-output-formats#well-known-import-meta-properties
+────╯
+

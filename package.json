@@ -1,0 +1,21 @@
+{
+  "name": "rail-breaker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Rail Breaker: Zone Rush - migration step 0 (Vite + TypeScript, same renderer)",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit -p .",
+    "build": "vite build",
+    "build:test": "vite build --mode test",
+    "build:single": "node tools/build-single.mjs",
+    "build:single-test": "node tools/build-single.mjs --test",
+    "test:bots": "node tests/bots-node.mjs",
+    "test:gates": "node tests/run-gates.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
