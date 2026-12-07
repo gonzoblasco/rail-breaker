@@ -5,3 +5,5 @@ dist-single/
 dist-single-test/
 *.log
 .DS_Store
+dist-spike-three/
+dist-spike-single/

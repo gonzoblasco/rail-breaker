@@ -1,0 +1,116 @@
+{
+ "cost": {
+  "800": {
+   "ms": {
+    "current_full": {
+     "med": 20.4,
+     "p25": 19.7,
+     "p75": 22.4
+    },
+    "current_reduced": {
+     "med": 11.1,
+     "p25": 10.9,
+     "p75": 11.2
+    },
+    "three_base": {
+     "med": 9.8,
+     "p25": 9.4,
+     "p75": 11.4
+    },
+    "three_lights": {
+     "med": 16.2,
+     "p25": 15.3,
+     "p75": 17.5
+    },
+    "three_tone": {
+     "med": 17.1,
+     "p25": 16.5,
+     "p75": 17.7
+    }
+   },
+   "stats": {
+    "three_base": {
+     "drawCalls": 227,
+     "triangles": 10224
+    },
+    "three_lights": {
+     "drawCalls": 227,
+     "triangles": 10224
+    },
+    "three_tone": {
+     "drawCalls": 227,
+     "triangles": 10224
+    }
+   },
+   "shader": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+   "pageErrors": []
+  },
+  "1366": {
+   "ms": {
+    "current_full": {
+     "med": 40.2,
+     "p25": 38.6,
+     "p75": 42
+    },
+    "current_reduced": {
+     "med": 25.3,
+     "p25": 24.3,
+     "p75": 25.9
+    },
+    "three_base": {
+     "med": 23.2,
+     "p25": 22.4,
+     "p75": 25
+    },
+    "three_lights": {
+     "med": 41.6,
+     "p25": 40.4,
+     "p75": 44.1
+    },
+    "three_tone": {
+     "med": 44,
+     "p25": 43,
+     "p75": 46.6
+    }
+   },
+   "stats": {
+    "three_base": {
+     "drawCalls": 227,
+     "triangles": 10224
+    },
+    "three_lights": {
+     "drawCalls": 227,
+     "triangles": 10224
+    },
+    "three_tone": {
+     "drawCalls": 227,
+     "triangles": 10224
+    }
+   },
+   "shader": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+   "pageErrors": []
+  }
+ },
+ "drawStats": {
+  "800": {
+   "current_full": {
+    "drawCalls": 673,
+    "triangles": 96196
+   },
+   "current_reduced": {
+    "drawCalls": 424,
+    "triangles": 17332
+   }
+  },
+  "1366": {
+   "current_full": {
+    "drawCalls": 673,
+    "triangles": 96196
+   },
+   "current_reduced": {
+    "drawCalls": 424,
+    "triangles": 17332
+   }
+  }
+ }
+}
