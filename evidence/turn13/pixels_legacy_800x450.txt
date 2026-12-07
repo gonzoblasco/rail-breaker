@@ -1,0 +1,4 @@
+session before reference 
+session before2 reference 
+session legacy dist-test ?legacy=1
+legacy switch ON vs original, 800x450: 35/35 byte-identical, 0 more within tolerance (<=36px, delta<=32); page errors none

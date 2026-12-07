@@ -3,9 +3,10 @@
 import { host } from './host.ts';
 import { gs, seen } from './state.ts';
 import { TAU } from './util.ts';
+import { fxRand } from './rng.ts';
 
 export function P(x,y,z,vx,vy,vz,life,size,col,o?){if(gs.parts.length>900)gs.parts.splice(0,200);gs.parts.push(Object.assign({x,y,z,vx,vy,vz,life,max:life,size,col,g:9,e:0,rx:0,ry:0,sp:0},o||{}));}
-export function burst(x,y,z,n,col,spd,size,life,o?){for(let i=0;i<n;i++){const a=Math.random()*TAU,u=Math.random()*2-.6,s=spd*(.4+Math.random()*.8);P(x,y,z,Math.cos(a)*s,Math.abs(u)*s*.8+2,Math.sin(a)*s,life*(.6+Math.random()*.6),size*(.5+Math.random()),col,o);}}
+export function burst(x,y,z,n,col,spd,size,life,o?){for(let i=0;i<n;i++){const a=fxRand()*TAU,u=fxRand()*2-.6,s=spd*(.4+fxRand()*.8);P(x,y,z,Math.cos(a)*s,Math.abs(u)*s*.8+2,Math.sin(a)*s,life*(.6+fxRand()*.6),size*(.5+fxRand()),col,o);}}
 export function popText(x,y,z,s,col?,size?){if(gs.pops.length>40)gs.pops.splice(0,20);gs.pops.push({x,y,z,s,col:col||'#fff',t:0,size:size||26});}
 export function doShake(a){gs.shake=Math.max(gs.shake,a);}
 export function doFlash(c,a){gs.flashC=c;gs.flashA=Math.max(gs.flashA,a);}

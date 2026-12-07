@@ -1,0 +1,9 @@
+PASS Z2 casual wins >= 38/40  -> 40
+PASS Z4 casual wins >= 38/40  -> 40
+PASS Z5 casual wins in 29..37/40  -> 33
+PASS Z6 casual wins in 19..27/40  -> 23
+PASS Z2 competent+1 error wins all  -> 14/14
+PASS Z4 competent+1 error wins all  -> 22/22
+PASS Z5 competent+1 error wins all  -> 26/26
+PASS Z6 competent+1 error wins all  -> 30/30
+GATE C: all inside the bands

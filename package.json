@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Rail Breaker: Zone Rush - migration step 0 (Vite + TypeScript, same renderer)",
+  "description": "Rail Breaker: Zone Rush - Vite + TypeScript, simulation separated from rendering, three independent random streams",
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit -p .",
@@ -12,7 +12,9 @@
     "build:single": "node tools/build-single.mjs",
     "build:single-test": "node tools/build-single.mjs --test",
     "test:bots": "node tests/bots-node.mjs",
-    "test:gates": "node tests/run-gates.mjs"
+    "test:gates": "node tests/run-gates.mjs",
+    "test:gates13": "node tests/run-gates13.mjs",
+    "test:determinism": "node tests/determinism.mjs"
   },
   "devDependencies": {
     "typescript": "^7.0.2",

@@ -103,6 +103,8 @@ phase), and the 2-px scripted-session differences are the same size as the origi
    The gate therefore has three parts (see `tests/pixel-gate.mjs`): literal comparison with the archived PNGs, the same with the CSS clock removed on both sides, and an original-vs-original baseline.
 4. **`"type": "module"` broke the ~22 old CommonJS scripts** (`require`). They now live in `tests/legacy/` (own `package.json`, pointed at the reference copy), and `evidence/` got a CommonJS `package.json` too.
 
+> Findings 1 and 2 were fixed in turn 13 (`docs/RNG_SEPARATION.md`); finding 3 is written up in `docs/PIXEL_NOISE.md`.
+
 ## Undo
 
 `git tag`: `baseline-before-move` = the single-file game exactly as it ended turn 11; `step0-after-move` = this state. `git checkout baseline-before-move` restores the old project; no remote exists.

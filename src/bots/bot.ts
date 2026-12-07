@@ -6,6 +6,7 @@
 import { gs } from '../sim/state.ts';
 import { nextObs } from '../sim/gameplay.ts';
 import { proj } from '../sim/camera.ts';
+import { seedSim, setLegacyRng } from '../sim/rng.ts';
 
 export interface BotIO {
   key(code: string, on: boolean): void;
@@ -19,11 +20,13 @@ export interface BotEnv extends BotIO {
   step(dt: number): void;
 }
 
-/** deterministic Math.random so loot drops are reproducible per seed (same generator as bot.js) */
+/** legacy mode only: deterministic global Math.random (same generator as bot.js). In the new RNG mode the simulation has its own seeded stream and Math.random is never read. */
 let _s = 1;
 function mul() { _s |= 0; _s = _s + 0x6D2B79F5 | 0; let t = Math.imul(_s ^ _s >>> 15, 1 | _s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }
-export function installSeededRandom() { Math.random = mul; }
-export function seed(n: number) { _s = n * 7919 + 13; }
+/** the legacy compat switch: patches the global Math.random AND routes all three streams (sim, effects, audio) to it, call for call, in the old order */
+export function installSeededRandom() { Math.random = mul; setLegacyRng(true); }
+/** seeds the run: the simulation stream (new RNG) and, for legacy mode, the patched global Math.random. Effects and audio streams are not touched. */
+export function seed(n: number) { _s = n * 7919 + 13; seedSim(n * 7919 + 13); }
 
 function mk(sd: number) { let a = (sd * 2654435761) >>> 0; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 

@@ -1,0 +1,5 @@
+Z2 casual 40/40 {} | comp+1err 14/14 worst margin 10.4 mean margin 21.2857 | clean min margin 11.9 score 2481
+Z4 casual 40/40 {} | comp+1err 22/22 worst margin 5.3 mean margin 10.0174 | clean min margin 6.3 score 6154
+Z5 casual 33/40 {"11":6,"12":1} | comp+1err 26/26 worst margin 3.4 mean margin 7.1127 | clean min margin 5.4 score 7495
+Z6 casual 23/40 {"13":3,"14":14} | comp+1err 30/30 worst margin 4.6 mean margin 7.7616 | clean min margin 6 score 9257
+wrote /home/user/rail-breaker/evidence/turn13/bots_new_node.json in 4.0s

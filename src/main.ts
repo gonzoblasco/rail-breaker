@@ -1,5 +1,6 @@
 // Browser entry. Order matters only for the viewport getters and the host hooks being installed before the first frame.
 import { viewport } from './sim/state.ts';
+import { pinRandom, setLegacyRng, seedAll, seedAudio, seedFx, seedSim } from './sim/rng.ts';
 import { glc } from './render/gl.ts';
 import './ui/host-browser.ts';
 import './debug.ts';
@@ -15,5 +16,11 @@ Object.defineProperties(viewport, {
 // test hooks exist only in `--mode test` builds; the constant folds away in the normal build
 if (import.meta.env.MODE === 'test') import('./test-hooks.ts');
 
+// each session gets its own seeds (crypto, so the global Math.random sequence is untouched); tests re-seed explicitly (seedAll)
+// `?seed=N` (tests only, e.g. pixel captures) fixes all three streams instead
+const qs = new URLSearchParams(location.search).get('seed');
+const pin = new URLSearchParams(location.search).get('pin'); if (pin !== null) pinRandom(+pin);   // `?pin=0.5` (tests only): every random draw returns that constant
+if (new URLSearchParams(location.search).get('legacy') === '1') setLegacyRng(true);   // `?legacy=1` (tests only): the old shared Math.random sequence, see sim/rng.ts
+if (qs !== null) seedAll(+qs); else { const sd = crypto.getRandomValues(new Uint32Array(3)); seedSim(sd[0]); seedFx(sd[1]); seedAudio(sd[2]); }
 startIntro();
 requestAnimationFrame(frame);

@@ -1,5 +1,5 @@
 // The 17 end-to-end flow checks of turn 11 (tests/flow.js), against the NEW structure.
-//   node tests/flow.mjs <dist-test|single-test>      (needs a build with the test hooks: npm run build:test / build:single-test)
+//   node tests/flow.mjs <dist-test|single-test> [outDir] [--new-rng]   (default: legacy compat RNG as in turns 11-12; --new-rng: separated streams)
 import { chromium, LAUNCH, target } from './lib.mjs';
 import fs from 'node:fs';
 const which = process.argv[2] || 'dist-test';
@@ -11,7 +11,7 @@ const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m
 const reqs = []; p.on('request', r => { if (!r.url().startsWith('data:')) reqs.push(r.url()); });
 await p.goto(T.url + (T.url.startsWith('http') ? 'index.html' : '')); await p.waitForTimeout(500);
 await p.waitForFunction(() => window.__test, null, { timeout: 5000 });
-await p.evaluate(() => window.__test.installSeededRandom());   // the old flow script injected bot.js here, which did the same
+if (!process.argv.includes('--new-rng')) await p.evaluate(() => window.__test.installSeededRandom());   // the old flow script injected bot.js here, which did the same
 const st = () => p.evaluate(() => { const { gs } = window.__test; return { scene: gs.scene, paused: gs.paused, t: gs.G ? +gs.G.t.toFixed(2) : null, cs: gs.G ? +gs.G.conv.s.toFixed(2) : null, px: gs.G ? +gs.G.P.x.toFixed(2) : null }; });
 let pass = 0, total = 0; const ok = (n, c) => { total++; if (c) pass++; console.log((c ? 'PASS ' : 'FAIL ') + n); };
 await p.keyboard.press('Space'); await p.waitForTimeout(300);

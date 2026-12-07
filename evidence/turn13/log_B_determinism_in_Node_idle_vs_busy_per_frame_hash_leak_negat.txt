@@ -1,0 +1,14 @@
+PASS Z2 competent+error     {"name":"Z2 competent+error","frames":3475,"distinctHashes":3475,"simDraws":79,"fxDrawsInRecord":6318,"busyFxDraws":31287760,"idle_vs_idle":-1,"idle_vs_busy":-1,"record_vs_idle":-1,"mathRandomCalls":0}
+PASS Z4 casual seed 4       {"name":"Z4 casual seed 4","frames":2665,"distinctHashes":2665,"simDraws":113,"fxDrawsInRecord":6610,"busyFxDraws":23996178,"idle_vs_idle":-1,"idle_vs_busy":-1,"record_vs_idle":-1,"mathRandomCalls":0}
+PASS Z5 casual seed 7       {"name":"Z5 casual seed 7","frames":2771,"distinctHashes":2771,"simDraws":151,"fxDrawsInRecord":7413,"busyFxDraws":24951701,"idle_vs_idle":-1,"idle_vs_busy":-1,"record_vs_idle":-1,"mathRandomCalls":0}
+PASS Z5 casual seed 12      {"name":"Z5 casual seed 12","frames":2771,"distinctHashes":2771,"simDraws":149,"fxDrawsInRecord":7111,"busyFxDraws":24952161,"idle_vs_idle":-1,"idle_vs_busy":-1,"record_vs_idle":-1,"mathRandomCalls":0}
+PASS Z6 casual seed 2       {"name":"Z6 casual seed 2","frames":3095,"distinctHashes":3095,"simDraws":158,"fxDrawsInRecord":6540,"busyFxDraws":27867730,"idle_vs_idle":-1,"idle_vs_busy":-1,"record_vs_idle":-1,"mathRandomCalls":0}
+PASS Z6 competent+error     {"name":"Z6 competent+error","frames":3385,"distinctHashes":3385,"simDraws":171,"fxDrawsInRecord":8340,"busyFxDraws":30480618,"idle_vs_idle":-1,"idle_vs_busy":-1,"record_vs_idle":-1,"mathRandomCalls":0}
+DIVERGES (as the control should) Z2 competent+error     first differing frame: 73
+DIVERGES (as the control should) Z4 casual seed 4       first differing frame: 151
+DIVERGES (as the control should) Z5 casual seed 7       first differing frame: 108
+DIVERGES (as the control should) Z5 casual seed 12      first differing frame: 107
+DIVERGES (as the control should) Z6 casual seed 2       first differing frame: 165
+DIVERGES (as the control should) Z6 competent+error     first differing frame: 127
+PASS negative control: legacy mode diverges in 6/6 scenarios
+GATE B (Node): PASS

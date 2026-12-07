@@ -10,6 +10,11 @@ import { updateView } from './sim/camera.ts';
 import { act } from './ui/ui.ts';
 import * as scenes from './scenes/scenes.ts';
 import { createBot, installSeededRandom, runBot, zoneBattery, seed } from './bots/bot.ts';
+import { audioRand, fxRand, isLegacyRng, rngDraws, seedAll, setLegacyRng } from './sim/rng.ts';
+import { simHash, simState } from './sim/hash.ts';
+import { replay, tsAt, type Recording } from './bots/replay.ts';
+import { frame } from './render/frame.ts';
+import { initAudio } from './audio/audio.ts';
 
 // Browser input path = real DOM events on window, exactly what tests/bot.js dispatched (so the listeners, initAudio() etc. run).
 let mx = 0, my = 0;
@@ -36,7 +41,24 @@ function probe() {
   return o;
 }
 
+/** Determinism gate, browser side. mode 'idle': simulation only (no rendering, no audio). mode 'busy': the REAL frame() for every step (WebGL + 2D overlay + particles),
+ *  audio initialised (44100 audio draws) and `draws` extra numbers pulled from the effects AND audio streams at three points of every frame. Returns the per-frame sim hashes
+ *  and how many times the global Math.random was called during the run (must be 0 in the new RNG mode). */
+function replayBrowser(rec: Recording, mode: 'idle' | 'busy', draws: number) {
+  const orig = Math.random; let calls = 0; Math.random = () => { calls++; return orig(); };
+  const raf = window.requestAnimationFrame; let hooks: any = {}, frames = 0; const d0 = rngDraws();
+  if (mode === 'busy') {
+    window.requestAnimationFrame = (() => 0) as any;                       // frame() re-arms itself; the live loop must not multiply
+    if (!initAudio) throw new Error('no initAudio'); initAudio();
+    const burn = () => { let a = 0; for (let i = 0; i < draws; i++) a += fxRand() + audioRand(); return a; };
+    hooks = { frame: (ts: number, k: number) => { burn(); (frame as any).last = tsAt(k - 1); frame(ts); frames++; burn(); }, busy: (ph: string) => { if (ph === 'before') burn(); } };
+  }
+  try { const hashes = replay(rec, hooks); const d1 = rngDraws(); return { hashes, mathRandomCalls: calls, realFrames: frames, fxDraws: d1.fx - d0.fx, audioDraws: d1.audio - d0.audio, simDraws: d1.sim - d0.sim }; }
+  finally { Math.random = orig; window.requestAnimationFrame = raf; }
+}
+
 (window as any).__test = {
+  setLegacyRng, isLegacyRng, seedAll, simHash, simState, replayBrowser, rngDraws,
   gs, SAVE, LV, buildLevel, nextObs, proj, keys, mouse, seed, installSeededRandom, probe,
   startIntro: scenes.startIntro,
   get sceneT() { return scenes.sceneT; },

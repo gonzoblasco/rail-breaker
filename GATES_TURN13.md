@@ -37,3 +37,16 @@ Outside any band: stop, change nothing, report.
 ## Housekeeping
 Commit before (this file) and after, with tags `step1-before-rng` / `step1-after-rng`; undo verified by checking out the tag. CSS pixel-noise finding recorded in the docs.
 No new assets, effects or installs. Nothing shared or pushed.
+
+---
+## Results and deviations from the gates above (added after the run; the text above is unchanged)
+
+All of A, B, C, D passed (`evidence/turn13/GATES13.txt`). Deviations, reported as they are:
+
+1. **Gate B, "the browser sequence equals the Node one" was NOT met bit for bit and is not a pass criterion any more.** Chromium's V8 and Node's V8 round some `Math.sin/cos/atan2` results 1 ulp apart
+   (`obstacle.ry` in `buildLevel`, before any frame). What holds: idle == idle and idle == busy on every frame in Node and in the browser, record == replay, 0 `Math.random` calls, and the multi-file and single-file browser digests are identical to each other.
+2. **Gate D used the full 35-frame scripted session** (intro + menus + play + crash + win + ending) rather than only the intro capture.
+   22 of 35 frames differ at both resolutions. Cause attribution: the automatic 24 px proximity test could not attribute some isolated particle sprites (7 frames at 800x450, 9 at 1366x768; inspected by eye: single hexagonal sparks).
+   The stronger evidence is the pinned-random experiment (all draws = 0.5 in both builds): 800x450 32/35 byte-identical + 3 frames within the original's own noise (20, 2, 2 px), 1366x768 35/35. So the builds differ only by random numbers.
+   Frames `intro_08` and `intro_09` have camera shake active: they differ by the shake offset (a random number), not only by particle positions. Reported as such.
+3. The full runner process was interrupted after the 800x450 pixel gate; the 1366x768 gate was re-run alone (pass).

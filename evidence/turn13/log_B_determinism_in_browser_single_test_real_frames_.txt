@@ -1,0 +1,8 @@
+PASS Z2 competent+error     {"name":"Z2 competent+error","frames":3475,"realFramesRendered":3475,"busyFxDraws":31292503,"busyAudioDraws":31319100,"idle_vs_idle":-1,"idle_vs_busy":-1,"browser_vs_node_informational":53,"digest":"4863ade792cd","mathRandomCalls":0}
+PASS Z4 casual seed 4       {"name":"Z4 casual seed 4","frames":2665,"realFramesRendered":2665,"busyFxDraws":24000223,"busyAudioDraws":23985000,"idle_vs_idle":-1,"idle_vs_busy":-1,"browser_vs_node_informational":1,"digest":"cea0060a2e25","mathRandomCalls":0}
+PASS Z5 casual seed 7       {"name":"Z5 casual seed 7","frames":2771,"realFramesRendered":2771,"busyFxDraws":24956366,"busyAudioDraws":24939000,"idle_vs_idle":-1,"idle_vs_busy":-1,"browser_vs_node_informational":1,"digest":"d267fc9e6c23","mathRandomCalls":0}
+PASS Z5 casual seed 12      {"name":"Z5 casual seed 12","frames":2771,"realFramesRendered":2771,"busyFxDraws":24956694,"busyAudioDraws":24939000,"idle_vs_idle":-1,"idle_vs_busy":-1,"browser_vs_node_informational":1,"digest":"6dab5d8e3fc1","mathRandomCalls":0}
+PASS Z6 casual seed 2       {"name":"Z6 casual seed 2","frames":3095,"realFramesRendered":3095,"busyFxDraws":27872431,"busyAudioDraws":27855000,"idle_vs_idle":-1,"idle_vs_busy":-1,"browser_vs_node_informational":1,"digest":"63b1273caf2c","mathRandomCalls":0}
+PASS Z6 competent+error     {"name":"Z6 competent+error","frames":3385,"realFramesRendered":3385,"busyFxDraws":30486205,"busyAudioDraws":30465000,"idle_vs_idle":-1,"idle_vs_busy":-1,"browser_vs_node_informational":1,"digest":"a350c310ea53","mathRandomCalls":0}
+page errors: none
+GATE B (browser single-test): PASS

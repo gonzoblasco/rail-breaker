@@ -7,27 +7,28 @@ import { BASEV, LV } from './levels.ts';
 import { SAVE, save } from './save.ts';
 import { gs, keys, mouse } from './state.ts';
 import { TAU, clamp } from './util.ts';
+import { fxRand, rand } from './rng.ts';
 
 export const RING_PTS=10,BOOST_BREAK_PTS=150;   // flat bonuses (not chain-multiplied): rings are picked up, boost breaks are chosen
 export function addBonus(kind,pts,x,y,z,text,col?,size?){const g=gs.G;g.score+=pts;g.sc[kind]+=pts;g.cnt[kind]++;popText(x,y,z,text,col,size);}
 export function addScore(base,x,z,yoff?){const g=gs.G;g.chain++;g.chainT=4;g.maxChain=Math.max(g.maxChain,g.chain);const mult=1+.3*Math.min(g.chain-1,12);const gain=Math.round(base*mult);g.score+=gain;g.sc.smash+=gain;
  popText(x,2.8+(yoff||0),z,'+'+gain+(g.chain>1?'  x'+mult.toFixed(1):''),g.chain>3?'#ffd31a':'#fff',g.chain>3?32:26);}
-export function dropLoot(o){const g=gs.G;const n=3+Math.floor(Math.random()*3);
- for(let i=0;i<n;i++){const a=Math.random()*TAU;g.pick.push({t:'ring',x:o.x,z:o.z,y:1.2,vx:Math.cos(a)*4,vz:Math.sin(a)*4,vy:7+Math.random()*3,age:0,land:false});}
- if((o.gem||Math.random()<.2)&&!g.gem&&!g.pick.some(p=>p.t==='gem'))g.pick.push({t:'gem',x:o.x,z:o.z,y:1.4,vx:0,vz:0,vy:10,age:0,land:false});
- if(Math.random()<(g.strain>25?.5:.18))g.pick.push({t:'fix',x:o.x,z:o.z,y:1.4,vx:2,vz:-2,vy:9,age:0,land:false});}
+export function dropLoot(o){const g=gs.G;const n=3+Math.floor(rand()*3);
+ for(let i=0;i<n;i++){const a=rand()*TAU;g.pick.push({t:'ring',x:o.x,z:o.z,y:1.2,vx:Math.cos(a)*4,vz:Math.sin(a)*4,vy:7+rand()*3,age:0,land:false});}
+ if((o.gem||rand()<.2)&&!g.gem&&!g.pick.some(p=>p.t==='gem'))g.pick.push({t:'gem',x:o.x,z:o.z,y:1.4,vx:0,vz:0,vy:10,age:0,land:false});
+ if(rand()<(g.strain>25?.5:.18))g.pick.push({t:'fix',x:o.x,z:o.z,y:1.4,vx:2,vz:-2,vy:9,age:0,land:false});}
 export const OCOL={L:['#ff8a00','#ffb347'],R:['#8a96ad','#c9d1e6'],S:['#ff4d6d','#ffb703','#4cc9f0']};
 export function demolish(o,how){ // how: ram/hammer/charge
  const g=gs.G;o.hit=.25;const layers=o.hp;
  if(how==='charge')o.hp=0;else o.hp--;
  const cols=OCOL[o.type];
- burst(o.x,1.2,o.z,o.type==='S'?16:22,cols[Math.floor(Math.random()*cols.length)],10,.5,1.1,{rx:Math.random()*3,sp:6});
+ burst(o.x,1.2,o.z,o.type==='S'?16:22,cols[Math.floor(fxRand()*cols.length)],10,.5,1.1,{rx:fxRand()*3,sp:6});
  if(o.hp>0){addScore(BASEV.S,o.x,o.z);host.sfx('hit');doShake(.4);gs.hitstop=.05;popText(o.x,4.2,o.z,'LAYER '+(3-o.hp)+'/3','#ffb703',22);return;}
  o.alive=false;o.tc=g.t;
  const nPay=(how==='charge'&&o.type==='S')?layers:1;   // a charge pays each remaining layer, so it never scores less than swinging
  for(let i=0;i<nPay;i++)addScore(o.type==='S'?BASEV.S:BASEV[o.type],o.x,o.z,i*1.2);
  if(how==='ram'&&g.P.boosting)addBonus('boost',BOOST_BREAK_PTS,o.x,5.9,o.z,'BOOST BREAK +'+BOOST_BREAK_PTS,'#7df3ff',30);
- g.rub.push({x:o.x,z:o.z,r:o.type==='S'?3.4:2.4,ch:Array.from({length:6},()=>[Math.random()*2-1,Math.random()*2-1,Math.random()*TAU,.3+Math.random()*.4]),col:cols[0]});
+ g.rub.push({x:o.x,z:o.z,r:o.type==='S'?3.4:2.4,ch:Array.from({length:6},()=>[fxRand()*2-1,fxRand()*2-1,fxRand()*TAU,.3+fxRand()*.4]),col:cols[0]});
  burst(o.x,1.5,o.z,26,'#ffffff',9,.4,.9,{e:1});burst(o.x,.8,o.z,14,'#aaa',4,1.1,1.2,{g:-1,e:0});
  host.sfx(how==='ram'?'ram':'hit');doShake(how==='charge'?.5:.7);gs.hitstop=.07;doFlash('#fff',.25);dropLoot(o);
  if(g.chain>=3)host.sfx('pop');}
@@ -77,8 +78,8 @@ export function updatePlay(dt){
  p.x=clamp(p.x,gs.W.bb.x0+10,gs.W.bb.x1-10);p.z=clamp(p.z,gs.W.bb.z0+10,gs.W.bb.z1-10);
  const spd=Math.hypot(p.vx,p.vz);if(spd>1)p.face=Math.atan2(p.vx,p.vz);
  p.anim+=dt*(spd*1.1);p.sq=Math.max(0,p.sq-dt*4);p.bump=Math.max(0,p.bump-dt);
- if(p.boosting&&Math.random()<.9){P(p.x-Math.sin(p.face)*.6,.5,p.z-Math.cos(p.face)*.6,(Math.random()-.5)*2,Math.random()*1.5,(Math.random()-.5)*2,.35,.45,Math.random()<.5?'#7df3ff':'#ffffff',{g:0,e:1});}
- else if(spd>11&&Math.random()<.4)P(p.x,.2,p.z,0,.5,0,.3,.3,'#ffffff',{g:0,e:1});
+ if(p.boosting&&fxRand()<.9){P(p.x-Math.sin(p.face)*.6,.5,p.z-Math.cos(p.face)*.6,(fxRand()-.5)*2,fxRand()*1.5,(fxRand()-.5)*2,.35,.45,fxRand()<.5?'#7df3ff':'#ffffff',{g:0,e:1});}
+ else if(spd>11&&fxRand()<.4)P(p.x,.2,p.z,0,.5,0,.3,.3,'#ffffff',{g:0,e:1});
  /* mouse aim & hammer */
  const ray=screenRay(mouse.x,mouse.y);if(ray){mouse.wx=ray.x;mouse.wz=ray.z;}
  p.aim=aimAngle();
@@ -89,7 +90,7 @@ export function updatePlay(dt){
   if(p.swing>=.32)p.swing=-1;}
  mouse.pressed=false;
  /* stall */
- if(p.stall>0){p.stall-=dt;if(Math.random()<.5)P(p.x+(Math.random()-.5),1.8,p.z+(Math.random()-.5),0,2,0,.8,.7,'#888888',{g:-1});if(p.stall<=0){g.strain=0;}}
+ if(p.stall>0){p.stall-=dt;if(fxRand()<.5)P(p.x+(fxRand()-.5),1.8,p.z+(fxRand()-.5),0,2,0,.8,.7,'#888888',{g:-1});if(p.stall<=0){g.strain=0;}}
  /* collisions: pillars */
  for(const q of gs.W.pillars){const dx=p.x-q.x,dz=p.z-q.z,d=Math.hypot(dx,dz),rr=q.r+.75;if(d<rr&&d>0){const nx=dx/d,nz=dz/d;p.x=q.x+nx*rr;p.z=q.z+nz*rr;
   if(spd>5&&p.bump<=0){p.bump=.3;p.vx=nx*6;p.vz=nz*6;addStrain(14);host.sfx('clang');doShake(.5);burst(p.x-nx*.8,1,p.z-nz*.8,8,'#ffe08a',7,.3,.4,{e:1});popText(p.x,2.5,p.z,'CLANG!','#ffb347');}
@@ -158,8 +159,8 @@ export function failLevel(o){const g=gs.G;g.advice=failAdvice(o);logAttempt(fals
  burst(o.x,1.5,o.z,60,'#ff8a00',16,.8,1.4,{e:1});burst(o.x,1,o.z,40,'#ffffff',12,.5,1,{e:1});o.alive=false;host.warn(false);
  host.center('CRASH!','#ff3b30');}
 export function winLevel(){const g=gs.G;logAttempt(true,null);g.phase='win';g.endT=0;host.music('win');host.boostSnd(false);host.sfx('win');doFlash('#ffffff',.7);host.warn(false);host.center('ZONE CLEAR!','#ffd31a');
- for(let i=0;i<4;i++)host.later(()=>{if(gs.G===g&&gs.scene==='play')fireworks(g.P.x+(Math.random()-.5)*30,g.P.z+(Math.random()-.5)*20);},i*350);}
-export function fireworks(x,z){const cs=['#ffd31a','#ff5ae0','#7df3ff','#ff3b30','#46e06a'];const c=cs[Math.floor(Math.random()*cs.length)];host.sfx('pop');burst(x,18+Math.random()*8,z,50,c,13,.6,1.4,{e:1,g:5});}
+ for(let i=0;i<4;i++)host.later(()=>{if(gs.G===g&&gs.scene==='play')fireworks(g.P.x+(fxRand()-.5)*30,g.P.z+(fxRand()-.5)*20);},i*350);}
+export function fireworks(x,z){const cs=['#ffd31a','#ff5ae0','#7df3ff','#ff3b30','#46e06a'];const c=cs[Math.floor(fxRand()*cs.length)];host.sfx('pop');burst(x,18+fxRand()*8,z,50,c,13,.6,1.4,{e:1,g:5});}
 export function goldOK(i,s,chain,bonus){const L=LV[i];return{score:s>=L.medals[2],chain:chain>=L.goldChain,bonus:bonus>=L.goldBonus};}
 export function medalIdx(i,s,chain,bonus){const m=LV[i].medals,g=goldOK(i,s,chain,bonus);return g.score&&g.chain&&g.bonus?3:s>=m[1]?2:1;}
 export const MN=['NO MEDAL','BRONZE','SILVER','GOLD'];

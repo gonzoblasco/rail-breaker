@@ -1,0 +1,1 @@
+single: scene=play test-hooks=undefined Math.random calls by the game=0 page errors=none external requests=none screenshot 160668 bytes -> PASS

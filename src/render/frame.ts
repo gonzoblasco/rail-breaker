@@ -6,7 +6,7 @@ import { D, U, fx, fxc, gl, glc, resetMesh } from './gl.ts';
 import { drawOverlay } from './overlay.ts';
 import { drawHammerSwing, drawHero, drawObstacle, drawParts, drawPick, drawRubble, drawTrain, drawWorld } from './world.ts';
 import { drawSceneExtras, endingTick, introTick } from '../scenes/scenes.ts';
-import { updateView } from '../sim/camera.ts';
+import { applyShake, rview, updateView } from '../sim/camera.ts';
 import { nextObs } from '../sim/gameplay.ts';
 import { cam, gs, view } from '../sim/state.ts';
 import { simStep } from '../sim/step.ts';
@@ -24,7 +24,7 @@ export function frame(ts){
 export function render(sdt,dt){
  const w=glc.width,h=glc.height;gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
  if(!gs.W){fx.clearRect(0,0,w,h);return;}
- updateView(dt);const vp=view.vp,T=gs.now/1000;
+ updateView(dt);applyShake();const vp=rview.vp,T=gs.now/1000;
  const Z=gs.W.Z;gl.uniformMatrix4fv(U.uVP,false,vp);gl.uniform3fv(U.uL,new Float32Array([.4,.85,.35]));gl.uniform3fv(U.uFog,hx(Z.hor));gl.uniform2f(U.uFr,70,210);gl.uniform3f(U.uCam,cam.ex,cam.ey,cam.ez);gl.uniform1f(U.uOl,0);gl.uniform3fv(U.uC2,hx('#000000'));
  resetMesh();
  drawWorld(cam.tx,cam.tz);

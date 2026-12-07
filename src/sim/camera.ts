@@ -3,6 +3,7 @@
 import { pathAt } from './levels.ts';
 import { M4 } from './math3d.ts';
 import { cam, gs, view, viewport } from './state.ts';
+import { fxRand, isLegacyRng } from './rng.ts';
 import { lerp } from './util.ts';
 
 export function screenRay(mx,my){const a=view.aspect,nx=mx/viewport.vw*2-1,ny=1-my/viewport.vh*2;
@@ -17,10 +18,25 @@ export function updateView(dt){
   if(gs.G.phase==='fail'&&gs.G.crash){tx=gs.G.crash.x;tz=gs.G.crash.z;h0=18;dz=13;}
   const k=1-Math.exp(-(gs.G.phase==='run'?6:3)*Math.max(dt,.001));cam.tx+=(tx-cam.tx)*k;cam.tz+=(tz-cam.tz)*k;cam.ex=cam.tx;cam.ey=h0;cam.ez=cam.tz+dz;cam.fov+=(fov-cam.fov)*.15;cam.ty=0;
  }else if(gs.scene==='menu'||gs.scene==='levels'||gs.scene==='howto'||gs.scene==='settings'){menuCam(T);}
- const sh=gs.shake*.9,ox=(Math.random()-.5)*sh,oy=(Math.random()-.5)*sh;
+ // Camera shake is a render effect, so in the new RNG mode this (simulation) camera has NO jitter: aiming depends on simulation state only.
+ // Legacy mode keeps the old behaviour: the jitter is drawn here (two draws per call) and is baked into the matrices aiming uses.
+ const sh=gs.shake*.9,ox=isLegacyRng()?(fxRand()-.5)*sh:0,oy=isLegacyRng()?(fxRand()-.5)*sh:0;
+ const {vp,lk,asp}=matrices(w,h,ox,oy);
+ view.vp=vp;view.m=lk.m;view.x=lk.x;view.y=lk.y;view.z=lk.z;view.ex=cam.ex;view.ey=cam.ey;view.ez=cam.ez;view.tanH=Math.tan(cam.fov*Math.PI/360);view.aspect=asp;
+ rview.vp=vp;
+}
+function matrices(w,h,ox,oy){
  const asp=w/h,pr=M4.persp(cam.fov*Math.PI/180,asp,.5,420);
  const lk=M4.look([cam.ex+ox,cam.ey+oy,cam.ez],[cam.tx+ox,cam.ty,cam.tz],[0,1,0]);
- const vp=M4.mul(pr,lk.m);view.vp=vp;view.m=lk.m;view.x=lk.x;view.y=lk.y;view.z=lk.z;view.ex=cam.ex;view.ey=cam.ey;view.ez=cam.ez;view.tanH=Math.tan(cam.fov*Math.PI/360);view.aspect=asp;
-}
+ return{vp:M4.mul(pr,lk.m),lk,asp};}
+/** what the renderer and the 2D overlay draw with. = view.vp, plus the shake jitter (effects RNG) in the new mode. Never read by the simulation. */
+export const rview:any={vp:null};
+/** render only: call once per frame right after updateView(). Draws two numbers from the EFFECTS stream. */
+export function applyShake(){
+ if(isLegacyRng()){rview.vp=view.vp;return;}
+ const sh=gs.shake*.9,ox=(fxRand()-.5)*sh,oy=(fxRand()-.5)*sh;
+ rview.vp=matrices(viewport.cw,viewport.ch,ox,oy).vp;}
 export function menuCam(T){const a=T*.18,R=22;let cx=gs.W.start.x,cz=gs.W.start.z;cam.tx+=(cx-cam.tx)*.1;cam.tz+=(cz+0-cam.tz)*.1;cam.ex=cx+Math.sin(a)*R;cam.ez=cz+Math.cos(a)*R+4;cam.ey=11;cam.ty=2;cam.fov=48;}
 export function proj(x,y,z){const m=view.vp;const cx=m[0]*x+m[4]*y+m[8]*z+m[12],cy=m[1]*x+m[5]*y+m[9]*z+m[13],cw=m[3]*x+m[7]*y+m[11]*z+m[15];if(cw<=0)return null;return{x:(cx/cw*.5+.5)*viewport.vw,y:(.5-cy/cw*.5)*viewport.vh,w:cw};}
+/** projection with the RENDER matrix (shaken): used by the 2D overlay so floating texts and markers shake with the scene. */
+export function projR(x,y,z){const m=rview.vp;const cx=m[0]*x+m[4]*y+m[8]*z+m[12],cy=m[1]*x+m[5]*y+m[9]*z+m[13],cw=m[3]*x+m[7]*y+m[11]*z+m[15];if(cw<=0)return null;return{x:(cx/cw*.5+.5)*viewport.vw,y:(.5-cy/cw*.5)*viewport.vh,w:cw};}

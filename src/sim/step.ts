@@ -3,6 +3,7 @@
 import { finishWin, fireworks, updatePlay } from './gameplay.ts';
 import { host } from './host.ts';
 import { gs } from './state.ts';
+import { fxRand } from './rng.ts';
 
 export function simStep(dt){
  let sdt=dt;
@@ -11,7 +12,7 @@ export function simStep(dt){
   if(gs.slowmo>0){gs.slowmo-=dt;sdt=dt*.35;}
   updatePlay(sdt);
   if(gs.G&&(gs.G.phase==='fail'||gs.G.phase==='win')){gs.G.endT+=dt;
-   if(gs.G.phase==='win'&&Math.random()<.04)fireworks(gs.G.P.x+(Math.random()-.5)*34,gs.G.P.z+(Math.random()-.5)*24);
+   if(gs.G.phase==='win'&&fxRand()<.04)fireworks(gs.G.P.x+(fxRand()-.5)*34,gs.G.P.z+(fxRand()-.5)*24);
    if(gs.G.phase==='fail'&&gs.G.endT>2.1&&gs.scene==='play'){gs.scene='fail';host.hud(false);host.center('');host.screen('fail');}
    if(gs.G.phase==='win'&&gs.G.endT>3.2&&gs.scene==='play')finishWin();}
  }else if(gs.paused)sdt=0;

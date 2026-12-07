@@ -1,0 +1,517 @@
+{
+ "pinned": {
+  "rule": "every random draw = 0.5 in both builds; frame must be byte-identical or <= 36 px off by <= 32/255",
+  "identical": 34,
+  "ofFrames": 35,
+  "offFrames": [
+   {
+    "frame": "z1_convoy_near",
+    "px": 22,
+    "maxDelta": 22,
+    "baselineNoisePx": 22,
+    "ok": true
+   }
+  ],
+  "failing": 0
+ },
+ "resolution": "800x450",
+ "frames": 35,
+ "identical": 13,
+ "differing": 22,
+ "framesWithUnexplainedDifferences": 7,
+ "pageErrors": {
+  "before": 0,
+  "before2": 0,
+  "after1": 0,
+  "after2": 0,
+  "after3": 0,
+  "pinBefore": 0,
+  "pinAfter": 0,
+  "pinBefore2": 0
+ },
+ "rows": [
+  {
+   "frame": "intro_00",
+   "status": "identical"
+  },
+  {
+   "frame": "intro_01",
+   "status": "identical"
+  },
+  {
+   "frame": "intro_02",
+   "status": "identical"
+  },
+  {
+   "frame": "intro_03",
+   "status": "identical"
+  },
+  {
+   "frame": "intro_04",
+   "status": "identical"
+  },
+  {
+   "frame": "intro_05",
+   "status": "random/noise only",
+   "differingPixels": 2146,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.596,
+   "originalNoisePx": 0,
+   "randomDependentPx": 3131,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0,
+    "parts": 71,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "intro_06",
+   "status": "UNEXPLAINED",
+   "differingPixels": 8974,
+   "ofTotal": 360000,
+   "pctOfFrame": 2.493,
+   "originalNoisePx": 0,
+   "randomDependentPx": 13670,
+   "unexplainedPx": 118,
+   "unexplainedBBox": [
+    169,
+    60,
+    410,
+    278
+   ],
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0,
+    "parts": 107,
+    "pops": 1,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "intro_07",
+   "status": "UNEXPLAINED",
+   "differingPixels": 13161,
+   "ofTotal": 360000,
+   "pctOfFrame": 3.656,
+   "originalNoisePx": 0,
+   "randomDependentPx": 17686,
+   "unexplainedPx": 99,
+   "unexplainedBBox": [
+    426,
+    99,
+    439,
+    110
+   ],
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0,
+    "parts": 112,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "intro_08",
+   "status": "random/noise only",
+   "differingPixels": 50446,
+   "ofTotal": 360000,
+   "pctOfFrame": 14.013,
+   "originalNoisePx": 0,
+   "randomDependentPx": 74294,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0.08,
+    "parts": 81,
+    "pops": 1,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "intro_09",
+   "status": "random/noise only",
+   "differingPixels": 123980,
+   "ofTotal": 360000,
+   "pctOfFrame": 34.439,
+   "originalNoisePx": 0,
+   "randomDependentPx": 158890,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0.62,
+    "parts": 141,
+    "pops": 2,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "intro_10",
+   "status": "UNEXPLAINED",
+   "differingPixels": 5865,
+   "ofTotal": 360000,
+   "pctOfFrame": 1.629,
+   "originalNoisePx": 0,
+   "randomDependentPx": 8243,
+   "unexplainedPx": 102,
+   "unexplainedBBox": [
+    702,
+    116,
+    799,
+    243
+   ],
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0,
+    "parts": 82,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "intro_11",
+   "status": "UNEXPLAINED",
+   "differingPixels": 2506,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.696,
+   "originalNoisePx": 0,
+   "randomDependentPx": 4516,
+   "unexplainedPx": 40,
+   "unexplainedBBox": [
+    134,
+    257,
+    138,
+    269
+   ],
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0,
+    "parts": 64,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "intro_12",
+   "status": "UNEXPLAINED",
+   "differingPixels": 4942,
+   "ofTotal": 360000,
+   "pctOfFrame": 1.373,
+   "originalNoisePx": 0,
+   "randomDependentPx": 6417,
+   "unexplainedPx": 7,
+   "unexplainedBBox": [
+    552,
+    267,
+    553,
+    272
+   ],
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0,
+    "parts": 48,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "intro_13",
+   "status": "random/noise only",
+   "differingPixels": 5434,
+   "ofTotal": 360000,
+   "pctOfFrame": 1.509,
+   "originalNoisePx": 0,
+   "randomDependentPx": 7761,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0,
+    "parts": 41,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "intro_14",
+   "status": "random/noise only",
+   "differingPixels": 5449,
+   "ofTotal": 360000,
+   "pctOfFrame": 1.514,
+   "originalNoisePx": 0,
+   "randomDependentPx": 7773,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "intro",
+    "shake": 0,
+    "parts": 50,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "menu",
+   "status": "identical"
+  },
+  {
+   "frame": "levels",
+   "status": "identical"
+  },
+  {
+   "frame": "z1_grace",
+   "status": "identical"
+  },
+  {
+   "frame": "z1_run_right",
+   "status": "random/noise only",
+   "differingPixels": 87,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.024,
+   "originalNoisePx": 0,
+   "randomDependentPx": 68,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "play",
+    "shake": 0,
+    "parts": 28,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "z1_swing",
+   "status": "random/noise only",
+   "differingPixels": 52,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.014,
+   "originalNoisePx": 0,
+   "randomDependentPx": 66,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "play",
+    "shake": 0,
+    "parts": 27,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "z1_after_swing",
+   "status": "identical"
+  },
+  {
+   "frame": "z1_pause",
+   "status": "identical"
+  },
+  {
+   "frame": "z1_convoy_near",
+   "status": "identical"
+  },
+  {
+   "frame": "z1_convoy_closer",
+   "status": "UNEXPLAINED",
+   "differingPixels": 36974,
+   "ofTotal": 360000,
+   "pctOfFrame": 10.271,
+   "originalNoisePx": 0,
+   "randomDependentPx": 51841,
+   "unexplainedPx": 345,
+   "unexplainedBBox": [
+    167,
+    97,
+    219,
+    237
+   ],
+   "newBuildState": {
+    "scene": "play",
+    "shake": 0,
+    "parts": 127,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "fail_screen",
+   "status": "UNEXPLAINED",
+   "differingPixels": 2847,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.791,
+   "originalNoisePx": 0,
+   "randomDependentPx": 3181,
+   "unexplainedPx": 351,
+   "unexplainedBBox": [
+    0,
+    2,
+    734,
+    446
+   ],
+   "newBuildState": {
+    "scene": "fail",
+    "shake": 0,
+    "parts": 61,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "win_clear",
+   "status": "random/noise only",
+   "differingPixels": 1395,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.388,
+   "originalNoisePx": 2,
+   "randomDependentPx": 1644,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "play",
+    "shake": 0,
+    "parts": 221,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "win_late",
+   "status": "random/noise only",
+   "differingPixels": 47,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.013,
+   "originalNoisePx": 0,
+   "randomDependentPx": 72,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "result",
+    "shake": 0,
+    "parts": 105,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "result",
+   "status": "random/noise only",
+   "differingPixels": 81,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.022,
+   "originalNoisePx": 0,
+   "randomDependentPx": 98,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "result",
+    "shake": 0,
+    "parts": 95,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "ending_0",
+   "status": "identical"
+  },
+  {
+   "frame": "ending_1",
+   "status": "identical"
+  },
+  {
+   "frame": "ending_2",
+   "status": "random/noise only",
+   "differingPixels": 497,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.138,
+   "originalNoisePx": 0,
+   "randomDependentPx": 663,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "ending",
+    "shake": 0,
+    "parts": 51,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "ending_3",
+   "status": "random/noise only",
+   "differingPixels": 1570,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.436,
+   "originalNoisePx": 0,
+   "randomDependentPx": 2499,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "ending",
+    "shake": 0,
+    "parts": 50,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "ending_4",
+   "status": "random/noise only",
+   "differingPixels": 490,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.136,
+   "originalNoisePx": 0,
+   "randomDependentPx": 654,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "ending",
+    "shake": 0,
+    "parts": 48,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "ending_5",
+   "status": "random/noise only",
+   "differingPixels": 407,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.113,
+   "originalNoisePx": 0,
+   "randomDependentPx": 537,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "ending",
+    "shake": 0,
+    "parts": 97,
+    "pops": 0,
+    "rubble": 0
+   }
+  },
+  {
+   "frame": "ending_6",
+   "status": "random/noise only",
+   "differingPixels": 479,
+   "ofTotal": 360000,
+   "pctOfFrame": 0.133,
+   "originalNoisePx": 0,
+   "randomDependentPx": 563,
+   "unexplainedPx": 0,
+   "unexplainedBBox": null,
+   "newBuildState": {
+    "scene": "ending",
+    "shake": 0,
+    "parts": 264,
+    "pops": 0,
+    "rubble": 0
+   }
+  }
+ ]
+}

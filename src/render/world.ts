@@ -7,6 +7,7 @@ import { OCOL } from '../sim/gameplay.ts';
 import { ZONES, pathAt } from '../sim/levels.ts';
 import { gs } from '../sim/state.ts';
 import { clamp, lerp } from '../sim/util.ts';
+import { fxRand } from '../sim/rng.ts';
 
 export function pcol(){return gs.W.Z;}
 export function drawWorld(fx0,fz0){
@@ -102,7 +103,7 @@ export function drawTrain(s,tilt){
   if(kind==='loco'){H('box',0,1.4,0,2.5,1.7,4.8,'#e83a30');H('box',0,2.6,-1.4,2.3,1.4,2,'#1f6bff');H('box',0,1.5,2.7,1.8,1.1,1.1,'#ffd31a');H('cyl',0,2.5,1.7,.9,1.3,.9,'#222a44');
    H('cone',0,3.35,1.7,.8,.5,.8,'#ffd31a',{ol:false});H('sph',0,1.8,3.35,.7,.7,.4,'#fff7a0',{e:1,ol:false});H('cone',0,.5,3.3,2.4,.9,.9,'#ffd31a',{rx:1.57,ol:false});
    for(const sx of[-1,1])for(const z of[-1.5,.3,1.9])H('cyl',sx*1.3,.55,z,1.1,.3,1.1,'#222a44',{rz:1.57});
-   H('box',0,3.4,-1.4,2.5,.3,2.2,'#ffd31a',{ol:false});if(Math.random()<.25)P(p.x+sn*1.7,4.2,p.z+c*1.7,(Math.random()-.5),2.5,(Math.random()-.5),1.1,1,'#ffffff',{g:-.5});}
+   H('box',0,3.4,-1.4,2.5,.3,2.2,'#ffd31a',{ol:false});if(fxRand()<.25)P(p.x+sn*1.7,4.2,p.z+c*1.7,(fxRand()-.5),2.5,(fxRand()-.5),1.1,1,'#ffffff',{g:-.5});}
   else{const col=i%2?'#ffd31a':'#2ec4b6';H('box',0,1.4,0,2.5,1.7,4.2,col);H('box',0,2.4,0,2.6,.3,4.4,'#e83a30',{ol:false});
    for(const sx of[-1,1])for(const z of[-1.1,0,1.1])H('box',sx*1.27,1.7,z,.1,.6,.7,'#bff3ff',{e:.8,ol:false});
    for(const sx of[-1,1])for(const z of[-1.4,1.4])H('cyl',sx*1.3,.55,z,1.1,.3,1.1,'#222a44',{rz:1.57});

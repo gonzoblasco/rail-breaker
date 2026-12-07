@@ -1,0 +1,13 @@
+# raw screenshots of every session (hundreds of PNGs); the contact sheets, diff masks and report.json are kept
+pixels_*/before/
+pixels_*/before2/
+pixels_*/after1/
+pixels_*/after2/
+pixels_*/after3/
+pixels_*/pinBefore/
+pixels_*/pinBefore2/
+pixels_*/pinAfter/
+flow_*/
+.px*done
+.detdone
+.gatesdone

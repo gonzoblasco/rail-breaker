@@ -11,6 +11,7 @@ import { buildLevel, pathAt } from '../sim/levels.ts';
 import { cam, gs } from '../sim/state.ts';
 import { TAU, clamp, lerp } from '../sim/util.ts';
 import { act, setTheme, showUI } from '../ui/ui.ts';
+import { fxRand } from '../sim/rng.ts';
 
 export let sceneT=0,heroX={x:0,z:0,face:0},crit=[];
 export function drawSceneExtras(dt){
@@ -38,9 +39,9 @@ export function trainFront(t){const x=clamp((t-IN.t0)/IN.tA,0,1);let s=IN.s0+IN.
 export function introW2(u,v){const q=pathAt(gs.W,u),k=Math.hypot(q.dx,q.dz);return{x:q.x-q.dz/k*v,z:q.z+q.dx/k*v};}
 export function introDemolish(o,how){ // same visual/audio reactions as demolish() in gameplay (no score, no loot)
  o.hit=.25;const layers=o.hp;o.hp--;const cols=OCOL[o.type];
- burst(o.x,1.2,o.z,o.type==='S'?16:22,cols[Math.floor(Math.random()*cols.length)],10,.5,1.1,{rx:Math.random()*3,sp:6});
+ burst(o.x,1.2,o.z,o.type==='S'?16:22,cols[Math.floor(fxRand()*cols.length)],10,.5,1.1,{rx:fxRand()*3,sp:6});
  if(o.hp>0){sfx('hit');introShake(.4);popText(o.x,4.2,o.z,'LAYER '+(3-o.hp)+'/3','#ffb703',22);return;}
- o.alive=false;o.tc=sceneT;IS.rub.push({x:o.x,z:o.z,r:o.type==='S'?3.4:2.4,ch:Array.from({length:6},()=>[Math.random()*2-1,Math.random()*2-1,Math.random()*TAU,.3+Math.random()*.4]),col:cols[0]});
+ o.alive=false;o.tc=sceneT;IS.rub.push({x:o.x,z:o.z,r:o.type==='S'?3.4:2.4,ch:Array.from({length:6},()=>[fxRand()*2-1,fxRand()*2-1,fxRand()*TAU,.3+fxRand()*.4]),col:cols[0]});
  burst(o.x,1.5,o.z,26,'#ffffff',9,.4,.9,{e:1});burst(o.x,.8,o.z,14,'#aaa',4,1.1,1.2,{g:-1,e:0});
  sfx(how==='ram'?'ram':'hit');introShake(.7);introFlash('#fff',.25);
  if(how==='ram')popText(o.x,5.9,o.z,'BOOST BREAK','#7df3ff',30);
@@ -53,7 +54,7 @@ export function introTick(dt){if(!IS)return;sceneT+=dt;const t=sceneT;
  let f=trainFront(t);for(const o of IS.obs)if(o.alive){const lim=o.s-o.r-.5-3.9-.4;if(f>lim){f=lim;IS.clamped=1;}}
  IS.v=(f-IS.front)/Math.max(dt,1e-4);IS.front=Math.max(IS.front,f);
  if(!IS.ev.horn&&t>=IN.hornT){IS.ev.horn=1;sfx('horn');}
- if(Math.random()<.5){const ph=pathAt(gs.W,IS.front+1.7);P(ph.x,4.4,ph.z,0,2,0,1.2,1,'#ffffff',{g:-.5});}
+ if(fxRand()<.5){const ph=pathAt(gs.W,IS.front+1.7);P(ph.x,4.4,ph.z,0,2,0,1.2,1,'#ffffff',{g:-.5});}
  /* hero: closed-form legs in world space (no integration drift) */
  const H=IS.H,h=heroX,px0=h.x,pz0=h.z;let leg=null;
  for(const L of H.legs)if(t>=L.a)leg=L;
@@ -70,7 +71,7 @@ export function introTick(dt){if(!IS)return;sceneT+=dt;const t=sceneT;
   const wantB=(mode==='dash'||mode==='slide');
   if(wantB&&!h.boosting){boostSnd(true);}if(!wantB&&h.boosting){boostSnd(false);}
   h.boosting=wantB;
-  if(h.boosting&&Math.random()<.9)P(h.x-Math.sin(h.face)*.6,.5,h.z-Math.cos(h.face)*.6,(Math.random()-.5)*2,Math.random()*1.5,(Math.random()-.5)*2,.35,.45,Math.random()<.5?'#7df3ff':'#ffffff',{g:0,e:1});
+  if(h.boosting&&fxRand()<.9)P(h.x-Math.sin(h.face)*.6,.5,h.z-Math.cos(h.face)*.6,(fxRand()-.5)*2,fxRand()*1.5,(fxRand()-.5)*2,.35,.45,fxRand()<.5?'#7df3ff':'#ffffff',{g:0,e:1});
   h.anim+=dt*(spd*1.1);h.sq=Math.max(0,h.sq-dt*4);
   if(!IS.ev.ram&&t>=IN.ramT){IS.ev.ram=1;introDemolish(IS.obs[0],'ram');h.sq=.8;}
   for(let i=0;i<IN.swingT.length;i++){const[ts,oi]=IN.swingT[i],e=IS.sw[i];
@@ -106,11 +107,11 @@ export function startEnding(){gs.W=buildLevel(5);gs.G=null;{const e0=pathAt(gs.W
  music('win');showUI('endcap');$('hud').style.display='none';}
 export function endingTick(dt){sceneT+=dt;const t=sceneT;const e=pathAt(gs.W,gs.W.len+4),k=Math.hypot(e.dx,e.dz),px=-e.dz/k,pz=e.dx/k;
  const stopS=gs.W.len-3;const v=Math.max(0,Math.min(14,(stopS-endS)*.9));endS=Math.min(stopS,endS+Math.max(v,0)*dt+.0);
- if(endS<stopS-.2&&Math.random()<.5){const ph=pathAt(gs.W,endS+1.7);P(ph.x,4.4,ph.z,0,2,0,1.2,1,'#ffffff',{g:-.5});}
+ if(endS<stopS-.2&&fxRand()<.5){const ph=pathAt(gs.W,endS+1.7);P(ph.x,4.4,ph.z,0,2,0,1.2,1,'#ffffff',{g:-.5});}
  if(!endingTick.horn&&endS>stopS-12){endingTick.horn=1;sfx('horn');}
  const arrived=endS>=stopS-.3;
  if(arrived){endingTick.at=endingTick.at||t;crit.forEach(c=>{c.act=Math.min(1,c.act+dt);c.ph+=0;});}
- if(arrived&&Math.random()<.04)fireworks(e.x+(Math.random()-.5)*40,e.z+(Math.random()-.5)*20);
+ if(arrived&&fxRand()<.04)fireworks(e.x+(fxRand()-.5)*40,e.z+(fxRand()-.5)*20);
  heroX.vx=0;heroX.vz=0;heroX.anim=0;
  const q=pathAt(gs.W,endS);
  cam.tx=lerp(e.x,q.x,.5);cam.tz=lerp(e.z,q.z,.5);cam.ty=2;cam.ex=cam.tx+Math.sin(t*.15)*16+px*14;cam.ez=cam.tz+Math.cos(t*.15)*10+pz*14;cam.ey=8+Math.sin(t*.2)*2;cam.fov=52;

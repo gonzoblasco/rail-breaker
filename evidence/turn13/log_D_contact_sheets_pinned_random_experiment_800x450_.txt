@@ -1,0 +1,32 @@
+session before reference 
+session before2 reference 
+session after1 dist-test ?seed=1
+session after2 dist-test ?seed=2
+session after3 dist-test ?seed=3
+session pinBefore reference 
+session pinAfter dist-test ?pin=0.5
+session pinBefore2 reference 
+800x450: 13/35 frames byte-identical before vs after; 22 differ; 7 with unexplained pixels
+  intro_05         random/noise only  2146px (0.596%) noise 0 random 3131 unexplained 0 {"scene":"intro","shake":0,"parts":71,"pops":0,"rubble":0}
+  intro_06         UNEXPLAINED        8974px (2.493%) noise 0 random 13670 unexplained 118 {"scene":"intro","shake":0,"parts":107,"pops":1,"rubble":0}
+  intro_07         UNEXPLAINED        13161px (3.656%) noise 0 random 17686 unexplained 99 {"scene":"intro","shake":0,"parts":112,"pops":0,"rubble":0}
+  intro_08         random/noise only  50446px (14.013%) noise 0 random 74294 unexplained 0 {"scene":"intro","shake":0.08,"parts":81,"pops":1,"rubble":0}
+  intro_09         random/noise only  123980px (34.439%) noise 0 random 158890 unexplained 0 {"scene":"intro","shake":0.62,"parts":141,"pops":2,"rubble":0}
+  intro_10         UNEXPLAINED        5865px (1.629%) noise 0 random 8243 unexplained 102 {"scene":"intro","shake":0,"parts":82,"pops":0,"rubble":0}
+  intro_11         UNEXPLAINED        2506px (0.696%) noise 0 random 4516 unexplained 40 {"scene":"intro","shake":0,"parts":64,"pops":0,"rubble":0}
+  intro_12         UNEXPLAINED        4942px (1.373%) noise 0 random 6417 unexplained 7 {"scene":"intro","shake":0,"parts":48,"pops":0,"rubble":0}
+  intro_13         random/noise only  5434px (1.509%) noise 0 random 7761 unexplained 0 {"scene":"intro","shake":0,"parts":41,"pops":0,"rubble":0}
+  intro_14         random/noise only  5449px (1.514%) noise 0 random 7773 unexplained 0 {"scene":"intro","shake":0,"parts":50,"pops":0,"rubble":0}
+  z1_run_right     random/noise only  87px (0.024%) noise 0 random 68 unexplained 0 {"scene":"play","shake":0,"parts":28,"pops":0,"rubble":0}
+  z1_swing         random/noise only  52px (0.014%) noise 0 random 66 unexplained 0 {"scene":"play","shake":0,"parts":27,"pops":0,"rubble":0}
+  z1_convoy_closer UNEXPLAINED        36974px (10.271%) noise 0 random 51841 unexplained 345 {"scene":"play","shake":0,"parts":127,"pops":0,"rubble":0}
+  fail_screen      UNEXPLAINED        2847px (0.791%) noise 0 random 3181 unexplained 351 {"scene":"fail","shake":0,"parts":61,"pops":0,"rubble":0}
+  win_clear        random/noise only  1395px (0.388%) noise 2 random 1644 unexplained 0 {"scene":"play","shake":0,"parts":221,"pops":0,"rubble":0}
+  win_late         random/noise only  47px (0.013%) noise 0 random 72 unexplained 0 {"scene":"result","shake":0,"parts":105,"pops":0,"rubble":0}
+  result           random/noise only  81px (0.022%) noise 0 random 98 unexplained 0 {"scene":"result","shake":0,"parts":95,"pops":0,"rubble":0}
+  ending_2         random/noise only  497px (0.138%) noise 0 random 663 unexplained 0 {"scene":"ending","shake":0,"parts":51,"pops":0,"rubble":0}
+  ending_3         random/noise only  1570px (0.436%) noise 0 random 2499 unexplained 0 {"scene":"ending","shake":0,"parts":50,"pops":0,"rubble":0}
+  ending_4         random/noise only  490px (0.136%) noise 0 random 654 unexplained 0 {"scene":"ending","shake":0,"parts":48,"pops":0,"rubble":0}
+  ending_5         random/noise only  407px (0.113%) noise 0 random 537 unexplained 0 {"scene":"ending","shake":0,"parts":97,"pops":0,"rubble":0}
+  ending_6         random/noise only  479px (0.133%) noise 0 random 563 unexplained 0 {"scene":"ending","shake":0,"parts":264,"pops":0,"rubble":0}
+pinned experiment (all random draws = 0.5, both builds): 34/35 byte-identical; off: z1_convoy_near 22px d22 (original-vs-original noise 22px)  => PASS
