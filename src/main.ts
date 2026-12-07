@@ -6,6 +6,7 @@ import './ui/host-browser.ts';
 import './debug.ts';
 import { frame } from './render/frame.ts';
 import { startIntro } from './scenes/scenes.ts';
+import { quality } from './render/shadows.ts';
 
 // the simulation reads screen size through `viewport`; in the browser these are the same live reads the old code did
 Object.defineProperties(viewport, {
@@ -22,5 +23,7 @@ const qs = new URLSearchParams(location.search).get('seed');
 const pin = new URLSearchParams(location.search).get('pin'); if (pin !== null) pinRandom(+pin);   // `?pin=0.5` (tests only): every random draw returns that constant
 if (new URLSearchParams(location.search).get('legacy') === '1') setLegacyRng(true);   // `?legacy=1` (tests only): the old shared Math.random sequence, see sim/rng.ts
 if (qs !== null) seedAll(+qs); else { const sd = crypto.getRandomValues(new Uint32Array(3)); seedSim(sd[0]); seedFx(sd[1]); seedAudio(sd[2]); }
+// quality flag (default OFF): `?shadows=1` turns the planar shadows on
+if (new URLSearchParams(location.search).get('shadows') === '1') quality.shadows = true;
 startIntro();
 requestAnimationFrame(frame);

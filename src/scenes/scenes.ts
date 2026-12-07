@@ -4,6 +4,7 @@
 import { boostSnd, music, sfx } from '../audio/audio.ts';
 import { $ } from '../dom.ts';
 import { D } from '../render/gl.ts';
+import { drawShadows, quality } from '../render/shadows.ts';
 import { drawHammerSwing, drawHero, drawObstacle, drawParts, drawRubble, drawTrain } from '../render/world.ts';
 import { P, burst, doFlash, doShake, popText } from '../sim/fx.ts';
 import { OCOL, fireworks } from '../sim/gameplay.ts';
@@ -16,7 +17,7 @@ import { fxRand } from '../sim/rng.ts';
 export let sceneT=0,heroX={x:0,z:0,face:0},crit=[];
 export function drawSceneExtras(dt){
  if(gs.scene==='intro'){
-  if(IS){drawTrain(IS.front,0);for(const r of IS.rub)drawRubble(r);for(const o of IS.obs)if(o.alive)drawObstacle(o,o.x,o.z);
+  if(IS){if(quality.shadows)drawShadows(IS.obs.filter(o=>o.alive),IS.front,IS.heroOn?heroX:null);drawTrain(IS.front,0);for(const r of IS.rub)drawRubble(r);for(const o of IS.obs)if(o.alive)drawObstacle(o,o.x,o.z);
    if(IS.heroOn){drawHero(heroX,gs.now/1000,{y:heroX.hop||0});if(heroX.swing>=0)drawHammerSwing(heroX);}}
   drawParts(dt);
  }else if(gs.scene==='ending'){

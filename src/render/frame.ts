@@ -4,6 +4,7 @@
 import { $ } from '../dom.ts';
 import { D, U, fx, fxc, gl, glc, resetMesh } from './gl.ts';
 import { drawOverlay } from './overlay.ts';
+import { LIGHT, drawShadows, quality } from './shadows.ts';
 import { drawHammerSwing, drawHero, drawObstacle, drawParts, drawPick, drawRubble, drawTrain, drawWorld } from './world.ts';
 import { drawSceneExtras, endingTick, introTick } from '../scenes/scenes.ts';
 import { applyShake, rview, updateView } from '../sim/camera.ts';
@@ -25,10 +26,11 @@ export function render(sdt,dt){
  const w=glc.width,h=glc.height;gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
  if(!gs.W){fx.clearRect(0,0,w,h);return;}
  updateView(dt);applyShake();const vp=rview.vp,T=gs.now/1000;
- const Z=gs.W.Z;gl.uniformMatrix4fv(U.uVP,false,vp);gl.uniform3fv(U.uL,new Float32Array([.4,.85,.35]));gl.uniform3fv(U.uFog,hx(Z.hor));gl.uniform2f(U.uFr,70,210);gl.uniform3f(U.uCam,cam.ex,cam.ey,cam.ez);gl.uniform1f(U.uOl,0);gl.uniform3fv(U.uC2,hx('#000000'));
+ const Z=gs.W.Z;gl.uniformMatrix4fv(U.uVP,false,vp);gl.uniform3fv(U.uL,new Float32Array(LIGHT));gl.uniform3fv(U.uFog,hx(Z.hor));gl.uniform2f(U.uFr,70,210);gl.uniform3f(U.uCam,cam.ex,cam.ey,cam.ez);gl.uniform1f(U.uOl,0);gl.uniform3fv(U.uC2,hx('#000000'));
  resetMesh();
  drawWorld(cam.tx,cam.tz);
  if(gs.scene==='play'&&gs.G){const g=gs.G;
+  if(quality.shadows)drawShadows(gs.W.obs.filter(o=>o.alive&&Math.abs(o.x-cam.tx)<80&&Math.abs(o.z-cam.tz)<70),g.conv.s,g.P);
   for(const r of g.rub)if(Math.abs(r.x-cam.tx)<60)drawRubble(r);
   for(const o of gs.W.obs)if(o.alive&&Math.abs(o.x-cam.tx)<80&&Math.abs(o.z-cam.tz)<70)drawObstacle(o,o.x,o.z);
   const nx=nextObs();if(nx&&g.phase==='run'){D('cyl',nx.x,7,nx.z,.5,14,.5,'#ffd31a',{a:.3,e:1});D('cone',nx.x,5.2+Math.abs(Math.sin(T*5))*.8,nx.z,1.4,1.6,1.4,'#ffd31a',{rx:3.14,e:1,ol:true});}
@@ -39,7 +41,9 @@ export function render(sdt,dt){
   if(sdt>0)drawParts(sdt);else drawParts(0);
  }else if(gs.scene!=='intro'&&gs.scene!=='ending'){
   // attract backdrop
-  const s=((T*5)%(gs.W.len-20))+8;drawTrain(s,0);
+  const s=((T*5)%(gs.W.len-20))+8;
+  if(quality.shadows)drawShadows(gs.W.obs,s,{x:gs.W.start.x,z:gs.W.start.z,face:Math.sin(T*.7)*.6+.5});
+  drawTrain(s,0);
   for(const o of gs.W.obs)drawObstacle(o,o.x,o.z);
   const hp={x:gs.W.start.x,z:gs.W.start.z,vx:0,vz:0,face:Math.sin(T*.7)*.6+.5,anim:0,sq:0,boosting:false,stall:0,swing:-1};drawHero(hp,T);
   drawParts(dt);

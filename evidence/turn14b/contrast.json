@@ -1,0 +1,116 @@
+[
+ {
+  "zone": "Z1 Sunny Meadow",
+  "shadow": "#226354",
+  "L": {
+   "floorOnly": 3.13,
+   "withShadow": 1.14,
+   "vsShadowOnly": 1.14
+  },
+  "R": {
+   "floorOnly": 3.2,
+   "withShadow": 1.17,
+   "vsShadowOnly": 1.17
+  },
+  "S": {
+   "floorOnly": 3.09,
+   "withShadow": 1.13,
+   "vsShadowOnly": 1.13
+  }
+ },
+ {
+  "zone": "Z2 Coral Coast",
+  "shadow": "#706a65",
+  "L": {
+   "floorOnly": 3.3,
+   "withShadow": 1,
+   "vsShadowOnly": 1
+  },
+  "R": {
+   "floorOnly": 3.27,
+   "withShadow": 1.01,
+   "vsShadowOnly": 1.01
+  },
+  "S": {
+   "floorOnly": 3.1,
+   "withShadow": 1.03,
+   "vsShadowOnly": 1.03
+  }
+ },
+ {
+  "zone": "Z3 Neon Speedway",
+  "shadow": "#1e296c",
+  "L": {
+   "floorOnly": 4.45,
+   "withShadow": 4.45,
+   "vsShadowOnly": 5.59
+  },
+  "R": {
+   "floorOnly": 3.53,
+   "withShadow": 3.53,
+   "vsShadowOnly": 4.43
+  },
+  "S": {
+   "floorOnly": 3.27,
+   "withShadow": 3.27,
+   "vsShadowOnly": 4.11
+  }
+ },
+ {
+  "zone": "Z4 Crystal Caverns",
+  "shadow": "#274473",
+  "L": {
+   "floorOnly": 3.07,
+   "withShadow": 3.07,
+   "vsShadowOnly": 5.91
+  },
+  "R": {
+   "floorOnly": 3.14,
+   "withShadow": 3.14,
+   "vsShadowOnly": 6.03
+  },
+  "S": {
+   "floorOnly": 3.09,
+   "withShadow": 3.09,
+   "vsShadowOnly": 5.93
+  }
+ },
+ {
+  "zone": "Z5 Cloud Citadel",
+  "shadow": "#6878a5",
+  "L": {
+   "floorOnly": 3.14,
+   "withShadow": 1.1,
+   "vsShadowOnly": 1.1
+  },
+  "R": {
+   "floorOnly": 3.16,
+   "withShadow": 1.1,
+   "vsShadowOnly": 1.1
+  },
+  "S": {
+   "floorOnly": 3.08,
+   "withShadow": 1.09,
+   "vsShadowOnly": 1.09
+  }
+ },
+ {
+  "zone": "Z6 Scrap Foundry",
+  "shadow": "#272b4a",
+  "L": {
+   "floorOnly": 3.49,
+   "withShadow": 3.49,
+   "vsShadowOnly": 5.81
+  },
+  "R": {
+   "floorOnly": 3.16,
+   "withShadow": 3.16,
+   "vsShadowOnly": 5.27
+  },
+  "S": {
+   "floorOnly": 3.23,
+   "withShadow": 3.23,
+   "vsShadowOnly": 5.38
+  }
+ }
+]

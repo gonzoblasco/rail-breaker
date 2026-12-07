@@ -13,7 +13,11 @@ import { createBot, installSeededRandom, runBot, zoneBattery, seed } from './bot
 import { audioRand, fxRand, isLegacyRng, rngDraws, seedAll, setLegacyRng } from './sim/rng.ts';
 import { simHash, simState } from './sim/hash.ts';
 import { replay, tsAt, type Recording } from './bots/replay.ts';
-import { frame } from './render/frame.ts';
+import { frame, render } from './render/frame.ts';
+import { gl } from './render/gl.ts';
+import { quality, shadowHex } from './render/shadows.ts';
+import { obsPalette } from './render/world.ts';
+import { ZONES } from './sim/levels.ts';
 import { initAudio } from './audio/audio.ts';
 
 // Browser input path = real DOM events on window, exactly what tests/bot.js dispatched (so the listeners, initAudio() etc. run).
@@ -58,6 +62,7 @@ function replayBrowser(rec: Recording, mode: 'idle' | 'busy', draws: number) {
 }
 
 (window as any).__test = {
+  quality, shadowHex, render, gl, obsPalette, ZONES, scenes,
   setLegacyRng, isLegacyRng, seedAll, simHash, simState, replayBrowser, rngDraws,
   gs, SAVE, LV, buildLevel, nextObs, proj, keys, mouse, seed, installSeededRandom, probe,
   startIntro: scenes.startIntro,
