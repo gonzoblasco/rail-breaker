@@ -1,0 +1,52 @@
+# HANDOFF · Rail Breaker: Zone Rush
+
+Última actualización: 09/12/2026, 14:10 (Argentina)
+
+Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión de Claude Code "Convoy Breaker Sonic Edition" (ejecuta el código) y la conversación de La Fábrica en claude.ai (decide y envía los prompts). Quien arranca una sesión lee este archivo primero. La historia completa vive en CHANGELOG.md y no se lee entera.
+
+## Estado actual
+
+- Proyecto personal de Gonzalo, no es una entrega de Revelo. Vite 8.4.1 + TypeScript 7.0.2; la simulación está separada en `src/sim` (pura, corre en Node); git solo local.
+- `main` está en el tag `step1-after-rng` (bbd4b7f). Las ramas `spike-three` (turno 14a) y `spike-shadows` (turno 14b) son experimentos medidos que no se integraron.
+- Turno 13 cerrado: tres generadores aleatorios independientes (`rand`, `fxRand`, `audioRand`). Línea base de bots: Z2 40/40, Z4 40/40, Z5 33/40, Z6 23/40; el competente con un error gana todo.
+- Turno 14a: three.js NO-GO por ahora (1,5 a 1,75 veces el costo por frame, build de 75,6 KB a 605,5 KB, pierde contornos y bandas). Turno 14b: sombras planas NO-GO como opción por defecto (costo 1,01 a 1,04 veces, pero ganancia visual mínima con esta luz).
+- Capacidad: la sesión del juego avisa que está cerca del límite semanal; se restablece el lunes 14/12 a las 3:00. Hasta entonces no se envía nada a esa sesión.
+- QA de entrega en modo barato (09/12): lógica y determinismo con confianza alta (autoinformada por la sesión), visual media, sensación de juego y audio sin probar. No está listo para entrega.
+
+## Pendientes abiertos
+
+1. **Paneo de la intro no fluido** (observación de Gonzalo, sin medir). Próximo paso: turno 14c de solo diagnóstico, midiendo tiempos entre frames y movimiento de cámara, sin arreglar nada y sin tocar `src/sim`. Esfuerzo Medio; Bajo es viable si solo lee y mide.
+2. **Gonzalo juega 10 minutos de punta a punta con audio** y anota fricciones. Es lo único que nadie más puede hacer y no gasta cuota.
+3. **Prueba de oído del audio** (Gonzalo). Sin ella la mezcla no se puede declarar aprobada.
+4. **Resumen de intentos de las zonas 4 a 6** con partidas humanas (Gonzalo).
+5. **Parámetros de URL de test** `?seed`, `?pin`, `?legacy=1` dentro del build del juego: decidir si se quedan o se sacan.
+6. **Hash de reconstrucción limpia** del build de un archivo (`dist-single/rail-breaker.html`): no hay uno registrado.
+7. **Prioridad entre proyectos:** decidir si Rail Breaker sigue o pasa a segundo plano frente a Rescue Express (repo aparte). Cambia cuánta cuota se gasta aquí.
+8. **Propuesto, sin decidir:** arreglar la legibilidad del héroe y del aro, y seguir la hoja de ruta visual en pasos chicos en Medio (mundo y objetos, héroe y tren, sensación de velocidad con reducción de efectos, audio y menú).
+
+## Por confirmar
+
+- Las razones de contraste del 14a y 14b no usaron exactamente el método original (el 14a midió píxeles iluminados; el 14b midió contra el color de la sombra). Las recomendaciones NO-GO se leyeron del informe de la sesión; las hojas de contacto y los archivos de evidencia no se abrieron.
+- Siete frames del turno 13 se revisaron solo a ojo (chispas sueltas que el test automático no atribuyó).
+- Navegador y Node difieren 1 ulp en `Math.atan2`: la reproducibilidad vale dentro de cada motor.
+- La dependencia `lightningcss` (MPL-2.0, solo desarrollo) se aceptó en su momento; confirmar si se mantiene.
+
+## Resueltos
+
+| Fecha | Qué se resolvió |
+|---|---|
+| (vacío) | Primer HANDOFF de este proyecto; lo resuelto antes vive en CHANGELOG.md. |
+
+## Reglas
+
+1. Esfuerzo Medio por defecto; Alto solo como excepción justificada. Partir los turnos en pasos chicos con compuertas.
+2. Un objetivo comprobable por turno, con compuertas definidas antes de medir; si algo baja el mínimo se informa, no se ajusta para aprobar.
+3. Los prompts a la sesión del juego van en inglés y piden respuesta breve en español con el porqué. No se comparte ni se sube nada.
+4. Una sola revisión programada por turno; si la sesión llegó al límite de uso, no se reprograma.
+5. Lo que informa la sesión es `self_reported` hasta que se reproduce.
+
+## Historial de sesiones
+
+| Fecha | Sesión |
+|---|---|
+| 09/12/2026 | Se leyó el cierre de los turnos 14a y 14b (ambos NO-GO), se hizo un QA de entrega en modo barato y se definió un único HANDOFF dentro del repo. |
