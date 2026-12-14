@@ -4,6 +4,9 @@ Solo se agrega; lo más nuevo arriba. Formato: fecha · tipo · entrada con su p
 
 | Fecha | Tipo | Entrada |
 |---|---|---|
+| 14/12/2026 | Decisión | Turno 14c cerrado como diagnóstico, con recomendación GO a un arreglo chico en turno aparte (la decisión es de Gonzalo): causa probada en la ruta de la cámara, no en el tiempo ni en el easing. |
+| 14/12/2026 | Hecho | Turno 14c en rama `diag-intro` (tags `diag-intro-before` y `diag-intro-after`): el ojo de la cámara salta ~2,2 a 2,5 unidades en un frame (127 veces la mediana) al cruzar los vértices s=68, 72 y 76 de la polilínea; predicción y medición coinciden; el tren no entra con salto; `src/` sin cambios. |
+| 14/12/2026 | Hecho | `main` recibió un commit solo de documentación (HANDOFF.md y CHANGELOG.md, b991442); ahora es el tag `step1-after-rng` más docs, `src/` idéntico. |
 | 09/12/2026 | Decisión | Un solo HANDOFF.md y un CHANGELOG.md en el repo para las dos conversaciones, porque es un mismo proyecto y así hay una sola fuente de verdad. |
 | 09/12/2026 | Hecho | QA de entrega en modo barato con el checklist de juegos: lógica y determinismo sólidos (autoinformados), sensación de juego y audio sin probar; no está listo para entrega. |
 | 07/12/2026 | Decisión | Turno 14b cerrado con NO-GO como opción por defecto para las sombras planas: costo bajo (1,01 a 1,04 veces) pero ganancia visual mínima y contraste bajo 3:1 medido contra el color de la sombra en 3 de 6 zonas. |

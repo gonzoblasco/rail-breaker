@@ -1,13 +1,14 @@
 # HANDOFF · Rail Breaker: Zone Rush
 
-Última actualización: 09/12/2026, 14:10 (Argentina)
+Última actualización: 14/12/2026, 07:46 (Argentina)
 
 Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión de Claude Code "Convoy Breaker Sonic Edition" (ejecuta el código) y la conversación de La Fábrica en claude.ai (decide y envía los prompts). Quien arranca una sesión lee este archivo primero. La historia completa vive en CHANGELOG.md y no se lee entera.
 
 ## Estado actual
 
 - Proyecto personal de Gonzalo, no es una entrega de Revelo. Vite 8.4.1 + TypeScript 7.0.2; la simulación está separada en `src/sim` (pura, corre en Node); git solo local.
-- `main` está en el tag `step1-after-rng` (bbd4b7f). Las ramas `spike-three` (turno 14a) y `spike-shadows` (turno 14b) son experimentos medidos que no se integraron.
+- `main` = tag `step1-after-rng` (bbd4b7f) más commits solo de documentación (HANDOFF y CHANGELOG); `src/` es idéntico al del tag. Las ramas `spike-three` (14a), `spike-shadows` (14b) y `diag-intro` (14c, solo diagnóstico, tags `diag-intro-before`/`diag-intro-after`) son experimentos medidos que no se integraron.
+- Turno 14c (diagnóstico del paneo de la intro, informe en `docs/INTRO_PAN_DIAG.md` de la rama `diag-intro`): causa probada = la cámara se ancla sobre la polilínea del nivel y toma la normal de la tangente del segmento; al cruzar los vértices s=68, 72 y 76 (giros de ~6,5 a 7°) el ojo salta ~2,2 a 2,5 unidades en un solo frame (127 veces la mediana), más cuatro saltos menores. Predicción y medición coinciden (error < 0,03). El tren NO entra con un salto (1,5 px = la mediana). Arreglo propuesto, sin implementar: suavizar la tangente de la cámara, 1 archivo, unas 4 a 8 líneas (estimación). Recomendación de la sesión: GO a un arreglo chico en un turno aparte; decide Gonzalo. Todo `self_reported` hasta reproducirlo.
 - Turno 13 cerrado: tres generadores aleatorios independientes (`rand`, `fxRand`, `audioRand`). Línea base de bots: Z2 40/40, Z4 40/40, Z5 33/40, Z6 23/40; el competente con un error gana todo.
 - Turno 14a: three.js NO-GO por ahora (1,5 a 1,75 veces el costo por frame, build de 75,6 KB a 605,5 KB, pierde contornos y bandas). Turno 14b: sombras planas NO-GO como opción por defecto (costo 1,01 a 1,04 veces, pero ganancia visual mínima con esta luz).
 - Capacidad: la sesión del juego avisa que está cerca del límite semanal; se restablece el lunes 14/12 a las 3:00. Hasta entonces no se envía nada a esa sesión.
@@ -15,7 +16,7 @@ Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión d
 
 ## Pendientes abiertos
 
-1. **Paneo de la intro no fluido** (observación de Gonzalo, sin medir). Próximo paso: turno 14c de solo diagnóstico, midiendo tiempos entre frames y movimiento de cámara, sin arreglar nada y sin tocar `src/sim`. Esfuerzo Medio; Bajo es viable si solo lee y mide.
+1. **Paneo de la intro no fluido**: diagnosticado en el 14c (ver Estado actual). Falta decidir si se arregla (turno 14d, 1 archivo de render, la intro cambia a propósito y hay que rebasar su línea base de píxeles) y si la sacudida por golpes (intencional, aleatoria por frame) se deja como está.
 2. **Gonzalo juega 10 minutos de punta a punta con audio** y anota fricciones. Es lo único que nadie más puede hacer y no gasta cuota.
 3. **Prueba de oído del audio** (Gonzalo). Sin ella la mezcla no se puede declarar aprobada.
 4. **Resumen de intentos de las zonas 4 a 6** con partidas humanas (Gonzalo).
@@ -49,4 +50,5 @@ Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión d
 
 | Fecha | Sesión |
 |---|---|
+| 14/12/2026 | Turno 14c ejecutado (diagnóstico de la intro) y commit de HANDOFF/CHANGELOG en `main`. |
 | 09/12/2026 | Se leyó el cierre de los turnos 14a y 14b (ambos NO-GO), se hizo un QA de entrega en modo barato y se definió un único HANDOFF dentro del repo. |
