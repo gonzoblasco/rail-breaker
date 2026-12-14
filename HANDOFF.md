@@ -1,6 +1,6 @@
 # HANDOFF · Rail Breaker: Zone Rush
 
-Última actualización: 14/12/2026, 08:30 (Argentina)
+Última actualización: 14/12/2026, 09:47 (Argentina)
 
 Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión de Claude Code "Convoy Breaker Sonic Edition" (ejecuta el código) y la conversación de La Fábrica en claude.ai (decide y envía los prompts). Quien arranca una sesión lee este archivo primero. La historia completa vive en CHANGELOG.md y no se lee entera.
 
@@ -11,13 +11,13 @@ Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión d
 - Turno 14c (diagnóstico del paneo de la intro, informe en `docs/INTRO_PAN_DIAG.md` de la rama `diag-intro`): causa probada = la cámara se ancla sobre la polilínea del nivel y toma la normal de la tangente del segmento; al cruzar los vértices s=68, 72 y 76 (giros de ~6,5 a 7°) el ojo salta ~2,2 a 2,5 unidades en un solo frame (127 veces la mediana), más cuatro saltos menores. Predicción y medición coinciden (error < 0,03). El tren NO entra con un salto (1,5 px = la mediana). Arreglo propuesto, sin implementar: suavizar la tangente de la cámara, 1 archivo, unas 4 a 8 líneas (estimación). Recomendación de la sesión: GO a un arreglo chico en un turno aparte; decide Gonzalo. Todo `self_reported` hasta reproducirlo.
 - Turno 13 cerrado: tres generadores aleatorios independientes (`rand`, `fxRand`, `audioRand`). Línea base de bots: Z2 40/40, Z4 40/40, Z5 33/40, Z6 23/40; el competente con un error gana todo.
 - Turno 14a: three.js NO-GO por ahora (1,5 a 1,75 veces el costo por frame, build de 75,6 KB a 605,5 KB, pierde contornos y bandas). Turno 14b: sombras planas NO-GO como opción por defecto (costo 1,01 a 1,04 veces, pero ganancia visual mínima con esta luz).
-- Turno 14d (rama `fix-intro-pan`, tags `fix-intro-pan-before`/`fix-intro-pan-after`, **NO integrada en main: espera el OK de Gonzalo**): arreglo de 1 línea en `scenes.ts` (la normal de la cámara sale de la cuerda `pathAt(sc-2)`→`pathAt(sc+2)`). Salto máximo del ojo por frame 2,45 → 0,042 unidades; 0 pasos sobre 2x la mediana en 16:9 y cuadrado. Bots idénticos, flow 17/17, `src/sim` sin diff. Fuera de las barras declaradas: desviación máxima 1,21 u (piso matemático ~1,2 por el salto original de 2,4) y pose final 0,78 u (tolerancia 0,5); 2 frames de menú (`menu` 18 px, `levels` 8 px) quedan fuera del criterio por arrastre de la cámara; el costo no se pudo resolver mejor que el ruido (0,98 y 0,99 en 40 rondas, ruido de hasta 8 %). Informe: `docs/INTRO_BASELINE_14D.md`. La suavidad real la juzga Gonzalo en su navegador. `self_reported`.
+- Turnos 14d y 14e (rama `fix-intro-pan`, tags `fix-intro-pan-before`/`-after` y `fix-intro-pan-2-before`/`-after`, **NO integrada en main: espera el OK de Gonzalo**): arreglo de 1 línea en `scenes.ts`: la normal de la cámara sale de la cuerda `pathAt(sc-2)`→`pathAt(sc+2)` y se funde a la tangente original del segmento con smoothstep en los últimos 2 s. Salto máximo del ojo por frame 2,45 → 0,042 u; 0 pasos sobre 2x la mediana en 16:9 y cuadrado; pose final igual a la original (ojo 0,0002 u, mirada 0,0000 u). Bots idénticos, flow 17/17, `src/sim` sin diff, 0 frames no-intro fuera del criterio de píxeles. La barra de 1,0 u del 14d se retiró (era imposible). Costo: sin corridas de tiempo (sin draw calls nuevas). Informe y baseline nuevo: `docs/INTRO_BASELINE_14D.md` (sección 14e). La suavidad real la juzga Gonzalo en su navegador. `self_reported`.
 - Capacidad: la sesión del juego avisa que está cerca del límite semanal; se restablece el lunes 14/12 a las 3:00. Hasta entonces no se envía nada a esa sesión.
 - QA de entrega en modo barato (09/12): lógica y determinismo con confianza alta (autoinformada por la sesión), visual media, sensación de juego y audio sin probar. No está listo para entrega.
 
 ## Pendientes abiertos
 
-1. **Paneo de la intro**: diagnosticado (14c) y arreglado en la rama `fix-intro-pan` (14d), sin integrar. Pendiente: que Gonzalo mire la intro en su navegador y diga si se integra a `main`; decidir si se acepta la pose final a 0,78 u del original; y si la sacudida por golpes (intencional) se deja como está.
+1. **Paneo de la intro**: diagnosticado (14c) y arreglado en la rama `fix-intro-pan` (14d y 14e), sin integrar. Pendiente: que Gonzalo mire la intro en su navegador y diga si se integra a `main`; y si la sacudida por golpes (intencional) se deja como está. Para verla en su navegador hace falta el archivo único de la rama (`npm run build:single`), que la sesión puede construir y entregar si Gonzalo lo autoriza.
 2. **Gonzalo juega 10 minutos de punta a punta con audio** y anota fricciones. Es lo único que nadie más puede hacer y no gasta cuota.
 3. **Prueba de oído del audio** (Gonzalo). Sin ella la mezcla no se puede declarar aprobada.
 4. **Resumen de intentos de las zonas 4 a 6** con partidas humanas (Gonzalo).
@@ -51,6 +51,7 @@ Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión d
 
 | Fecha | Sesión |
 |---|---|
+| 14/12/2026 | Turno 14e ejecutado en la rama `fix-intro-pan` (no integrada). |
 | 14/12/2026 | Turno 14d ejecutado en la rama `fix-intro-pan` (no integrada). |
 | 14/12/2026 | Turno 14c ejecutado (diagnóstico de la intro) y commit de HANDOFF/CHANGELOG en `main`. |
 | 09/12/2026 | Se leyó el cierre de los turnos 14a y 14b (ambos NO-GO), se hizo un QA de entrega en modo barato y se definió un único HANDOFF dentro del repo. |
