@@ -4,6 +4,8 @@ Solo se agrega; lo más nuevo arriba. Formato: fecha · tipo · entrada con su p
 
 | Fecha | Tipo | Entrada |
 |---|---|---|
+| 14/12/2026 | Decisión | Turno 14d: la integración del arreglo de la intro a `main` queda a la espera del OK de Gonzalo; la sesión recomienda integrar solo después de que él mire la intro en su navegador real. |
+| 14/12/2026 | Hecho | Turno 14d en rama `fix-intro-pan`: 1 línea en `scenes.ts`; salto máximo del ojo 2,45 → 0,042 u; bots idénticos, flow 17/17, `src/sim` sin cambios; desviación máxima 1,21 u y pose final 0,78 u superan las barras declaradas (el piso matemático del primer caso es ~1,2 u); 2 frames de menú fuera del criterio de píxeles; costo sin diferencia medible dentro del ruido del método. |
 | 14/12/2026 | Decisión | Turno 14c cerrado como diagnóstico, con recomendación GO a un arreglo chico en turno aparte (la decisión es de Gonzalo): causa probada en la ruta de la cámara, no en el tiempo ni en el easing. |
 | 14/12/2026 | Hecho | Turno 14c en rama `diag-intro` (tags `diag-intro-before` y `diag-intro-after`): el ojo de la cámara salta ~2,2 a 2,5 unidades en un frame (127 veces la mediana) al cruzar los vértices s=68, 72 y 76 de la polilínea; predicción y medición coinciden; el tren no entra con salto; `src/` sin cambios. |
 | 14/12/2026 | Hecho | `main` recibió un commit solo de documentación (HANDOFF.md y CHANGELOG.md, b991442); ahora es el tag `step1-after-rng` más docs, `src/` idéntico. |

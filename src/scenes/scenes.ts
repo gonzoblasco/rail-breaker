@@ -81,7 +81,7 @@ export function introTick(dt){if(!IS)return;sceneT+=dt;const t=sceneT;
  /* camera: one continuous move, no cuts; the track runs across the frame so the train enters at the left edge */
  const e=clamp(t/IN.end,0,1),ez=EZ.smooth(e),lat=lerp(21,18,ez),hgt=lerp(14.5,12,ez);
  /* the left edge of the picture stays at route position ~35 whatever the aspect ratio, so the train (front at 26, tail behind) starts fully off-screen */
- const hw=Math.tan(25*Math.PI/180)*(innerWidth/innerHeight)*Math.hypot(lat,hgt),sc=Math.max(lerp(66,80,ez),45+hw),qc=pathAt(gs.W,sc),kc=Math.hypot(qc.dx,qc.dz),cpx=-qc.dz/kc,cpz=qc.dx/kc;
+ const hw=Math.tan(25*Math.PI/180)*(innerWidth/innerHeight)*Math.hypot(lat,hgt),sc=Math.max(lerp(66,80,ez),45+hw),qc=pathAt(gs.W,sc),qa=pathAt(gs.W,sc-2),qb=pathAt(gs.W,sc+2),tdx=qb.x-qa.x,tdz=qb.z-qa.z,kc=Math.hypot(tdx,tdz),cpx=-tdz/kc,cpz=tdx/kc; /* smoothed tangent (chord over +-2 route units): the segment tangent jumps ~7deg at polyline vertices and moved the eye ~2.4u in one frame (turn 14c) */
  cam.ex=qc.x+cpx*lat;cam.ez=qc.z+cpz*lat;cam.ey=hgt;cam.tx=qc.x-cpx*2;cam.tz=qc.z-cpz*2;cam.ty=1.2;cam.fov=50;
  const c=$('introCap');if(c){const txt=t<2.8?'The Scrap Gang has barricaded every rail...':t<5.2?'The Critter Express never stops.':t<IN.end-1.2?'Only one runner is fast enough. Clear the way!':'';if(c.textContent!==txt){c.textContent=txt;c.style.animation='none';c.offsetHeight;c.style.animation='';}}
  const tt=$('introTitle');if(tt)tt.style.opacity=t<3.2?1:0;
