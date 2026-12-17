@@ -1,0 +1,16 @@
+== C1 vs fix-intro-pan-2-after
+session before
+session before_again
+session fix
+noise baseline (main vs main again): 35/35 identical, 0 within tolerance, off: none
+fix vs main: 34/35 identical, 1 within tolerance; NON-intro frames off tolerance: none; intro frames changed: 0 (); page errors none
+GATE D (gameplay unchanged): PASS
+== C2 vs pre-intro-merge
+session before
+session before_again
+session fix
+noise baseline (main vs main again): 33/35 identical, 2 within tolerance, off: none
+fix vs main: 19/35 identical, 1 within tolerance; NON-intro frames off tolerance: none; intro frames changed: 15 (intro_00 49674px d245; intro_01 53231px d245; intro_02 99254px d255; intro_03 131118px d255; intro_04 127882px d255; intro_05 5902px d88; intro_06 144034px d255; intro_07 132714px d255; intro_08 92750px d255; intro_09 147794px d210; intro_10 121280px d255; intro_11 87731px d255; intro_12 93780px d255; intro_13 109045px d255; intro_14 30479px d190); page errors none
+GATE D (gameplay unchanged): PASS
+
+[exited with code 0]

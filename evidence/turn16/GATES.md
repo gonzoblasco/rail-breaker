@@ -8,3 +8,11 @@ Gate B. Camera trace of the merged main (tools/intro-pan-diag.mjs, 800x450, fixe
 Gate C. 35-frame session at 800x450 (same script as 12/13/14d/15): (C1) merged main vs the build of tag fix-intro-pan-2-after: turn 12 criterion (identical, or <= 36 px with delta <= 32), 0 non-intro frames off (the intro frames are expected to be identical too, since the theme is invisible); (C2) merged main vs the build of `pre-intro-merge`: Original still equals the pre-merge main on every non-intro frame (the intro frames may differ, that is the camera fix). Noise baseline main vs main reported in each.
 Gate D (single-file build). `npm run build:single` saved as dist-single/rail-breaker-main.html (rail-breaker-14e.html and the old rail-breaker.html untouched, same sha256 as before); size and sha256 reported; opens by file:// with no page errors in the 4 URL variants ('', ?seed=1, ?seed=1&pin=0.5, ?seed=1&legacy=1).
 Not touched: src/sim, audio, gameplay. No Settings dropdown. Nothing shared or pushed. Software rendering cannot show how it feels in the user's browser; the judgment of the intro is the user's.
+
+## RESULTADOS (medidos después de escribir lo anterior)
+- A: typecheck limpio; `git diff step1-after-rng -- src/sim` vacío (0 líneas); bots idénticos byte a byte (cmp) a evidence/turn13/bots_new_node.json; flow 17/17; `git diff pre-intro-merge -- src` = solo src/scenes/scenes.ts (1 línea). PASA.
+- B: traza de cámara de main fusionado, 852 pasos a 800x450: sha256 ed1f6bc5b422f861bd7e69f9c44a144ba43c31efa86c76dc62867d7e90724941 = la del 14e. El tema no la cambia. PASA.
+- C1 (main fusionado vs build de fix-intro-pan-2-after, 800x450): 34/35 idénticos, 1 dentro de tolerancia, 0 frames fuera, 0 frames de intro distintos; ruido main vs main 35/35 idénticos. PASA.
+- C2 (main fusionado vs build de pre-intro-merge): 0 frames NO-intro fuera de tolerancia (19 idénticos + 1 en tolerancia; ruido de la línea base 33 idénticos + 2 en tolerancia), 15 frames de intro cambiados (es el arreglo de cámara, esperado). Original sigue igual al main previo en todo lo que no es intro. PASA.
+- Salida cruda: evidence/turn16/pixels_C1_C2.txt. Bots: evidence/turn16/bots_new_node.json.
+- Conflictos: solo HANDOFF.md y CHANGELOG.md (4 bloques); scenes.ts fusionó sin conflicto de texto (la línea de cámara de fix-intro-pan y las lecturas TH.* de theme-base conviven).

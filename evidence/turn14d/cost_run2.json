@@ -1,0 +1,14 @@
+{
+ "800x450": {
+  "before_ms": 24.63,
+  "after_ms": 22.4,
+  "ratio_after_over_before": 0.91,
+  "rounds": 12
+ },
+ "1366x768": {
+  "before_ms": 51.2,
+  "after_ms": 51.93,
+  "ratio_after_over_before": 1.014,
+  "rounds": 12
+ }
+}

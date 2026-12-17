@@ -1,6 +1,6 @@
 # HANDOFF · Rail Breaker: Zone Rush
 
-Última actualización: 17/12/2026, 00:39 (Argentina)
+Última actualización: 17/12/2026 (turno 16, Argentina)
 
 Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión de Claude Code "Convoy Breaker Sonic Edition" (ejecuta el código) y la conversación de La Fábrica en claude.ai (decide y envía los prompts). Quien arranca una sesión lee este archivo primero. La historia completa vive en CHANGELOG.md y no se lee entera.
 
@@ -12,13 +12,14 @@ Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión d
 - Turno 13 cerrado: tres generadores aleatorios independientes (`rand`, `fxRand`, `audioRand`). Línea base de bots: Z2 40/40, Z4 40/40, Z5 33/40, Z6 23/40; el competente con un error gana todo.
 - Turno 14a: three.js NO-GO por ahora (1,5 a 1,75 veces el costo por frame, build de 75,6 KB a 605,5 KB, pierde contornos y bandas). Turno 14b: sombras planas NO-GO como opción por defecto (costo 1,01 a 1,04 veces, pero ganancia visual mínima con esta luz).
 - Turno 15 (**integrado en `main` el 17/12/2026 con el OK de Gonzalo**; rama `theme-base`, tags `theme-base-before`/`theme-base-after`), paso 1 de 5 del trabajo de estilos visuales: todo color, fuente y radio del render y la UI vive en `src/theme/theme.ts` (`TH`, `themes` con solo `original`, `setTheme(id)` usado solo por tests, claves reservadas para los 3 estilos futuros sin implementar). Original idéntico a main: 35/35 frames a 1366x768 y 33 idénticos + 2 dentro de tolerancia a 800x450 (igual que el ruido main vs main), bots idénticos, flow 17/17, `src/sim` sin diff. Censo: render 105→1 (falso positivo documentado), ui 2→0, scenes 18→0, CSS 117→0. Lo que NO se mueve: paletas de zona y colores del obstáculo S (viven en `src/sim`, se leen por `TH.zone(Z)`), constantes del shader, geometría. Sin asignaciones nuevas por frame (se quitaron 2). Informe: `docs/THEME_BASE.md`. La apariencia final la juzga Gonzalo. `self_reported`.
-- Ramas hoy: `main` = juego base + tema (`theme-base`) + diagnóstico (`diag-intro`) + HANDOFF/CHANGELOG; `fix-intro-pan` (14d/14e) sigue estacionada hasta que Gonzalo juzgue la intro en su navegador; `spike-shadows` y `spike-three` (NO-GO) quedan solo como ramas.
+- Ramas hoy: `main` = juego base + tema (`theme-base`) + diagnóstico (`diag-intro`) + arreglo de la intro (`fix-intro-pan`, turno 16, tag `intro-merged`; tag de vuelta atrás `pre-intro-merge`); `spike-shadows` y `spike-three` (NO-GO) quedan solo como ramas.
+- Turnos 14d y 14e (rama `fix-intro-pan`, tags `fix-intro-pan-before`/`-after` y `fix-intro-pan-2-before`/`-after`, **integrada en main en el turno 16 con el OK de Gonzalo**): arreglo de 1 línea en `scenes.ts`: la normal de la cámara sale de la cuerda `pathAt(sc-2)`→`pathAt(sc+2)` y se funde a la tangente original del segmento con smoothstep en los últimos 2 s. Salto máximo del ojo por frame 2,45 → 0,042 u; 0 pasos sobre 2x la mediana en 16:9 y cuadrado; pose final igual a la original (ojo 0,0002 u, mirada 0,0000 u). Bots idénticos, flow 17/17, `src/sim` sin diff, 0 frames no-intro fuera del criterio de píxeles. La barra de 1,0 u del 14d se retiró (era imposible). Costo: sin corridas de tiempo (sin draw calls nuevas). Informe y baseline nuevo: `docs/INTRO_BASELINE_14D.md` (sección 14e). La suavidad real la juzga Gonzalo en su navegador. `self_reported`.
 - Capacidad: la sesión del juego avisa que está cerca del límite semanal; se restablece el lunes 14/12 a las 3:00. Hasta entonces no se envía nada a esa sesión.
 - QA de entrega en modo barato (09/12): lógica y determinismo con confianza alta (autoinformada por la sesión), visual media, sensación de juego y audio sin probar. No está listo para entrega.
 
 ## Pendientes abiertos
 
-1. **Paneo de la intro no fluido**: diagnosticado en el 14c (ver Estado actual). Falta decidir si se arregla (turno 14d, 1 archivo de render, la intro cambia a propósito y hay que rebasar su línea base de píxeles) y si la sacudida por golpes (intencional, aleatoria por frame) se deja como está.
+1. **Paneo de la intro**: diagnosticado (14c) y arreglado en la rama `fix-intro-pan` (14d y 14e), sin integrar. Pendiente: que Gonzalo mire la intro en su navegador y diga si se integra a `main`; y si la sacudida por golpes (intencional) se deja como está. Para verla en su navegador hace falta el archivo único de la rama (`npm run build:single`), que la sesión puede construir y entregar si Gonzalo lo autoriza.
 2. **Gonzalo juega 10 minutos de punta a punta con audio** y anota fricciones. Es lo único que nadie más puede hacer y no gasta cuota.
 3. **Prueba de oído del audio** (Gonzalo). Sin ella la mezcla no se puede declarar aprobada.
 4. **Resumen de intentos de las zonas 4 a 6** con partidas humanas (Gonzalo).
@@ -52,6 +53,9 @@ Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión d
 
 | Fecha | Sesión |
 |---|---|
+| 17/12/2026 | Turno 16: `fix-intro-pan` integrada en `main` (tag `intro-merged`), build único `dist-single/rail-breaker-main.html`. |
 | 17/12/2026 | Turno 15 ejecutado en la rama `theme-base` (no integrada). |
+| 14/12/2026 | Turno 14e ejecutado en la rama `fix-intro-pan` (no integrada). |
+| 14/12/2026 | Turno 14d ejecutado en la rama `fix-intro-pan` (no integrada). |
 | 14/12/2026 | Turno 14c ejecutado (diagnóstico de la intro) y commit de HANDOFF/CHANGELOG en `main`. |
 | 09/12/2026 | Se leyó el cierre de los turnos 14a y 14b (ambos NO-GO), se hizo un QA de entrega en modo barato y se definió un único HANDOFF dentro del repo. |
