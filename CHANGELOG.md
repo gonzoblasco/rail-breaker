@@ -4,6 +4,8 @@ Solo se agrega; lo más nuevo arriba. Formato: fecha · tipo · entrada con su p
 
 | Fecha | Tipo | Entrada |
 |---|---|---|
+| 17/12/2026 | Decisión | Pendiente de Gonzalo: qué ramas pasan a `main` (theme-base, fix-intro-pan, diag-intro; los spikes NO-GO se recomienda dejarlos como ramas). Él creía que todo vivía junto en `main`; no se integró nada. |
+| 17/12/2026 | Hecho | Turno 15 en rama `theme-base`: objeto de tema único con Original idéntico a `main` (35/35 frames a 1366x768; 800x450 igual al ruido), bots idénticos, flow 17/17, `src/sim` sin cambios; 242 literales de color movidos (queda 1 falso positivo documentado); cambio de tema probado con un tema de prueba que no se distribuye. |
 | 14/12/2026 | Decisión | Turno 14c cerrado como diagnóstico, con recomendación GO a un arreglo chico en turno aparte (la decisión es de Gonzalo): causa probada en la ruta de la cámara, no en el tiempo ni en el easing. |
 | 14/12/2026 | Hecho | Turno 14c en rama `diag-intro` (tags `diag-intro-before` y `diag-intro-after`): el ojo de la cámara salta ~2,2 a 2,5 unidades en un frame (127 veces la mediana) al cruzar los vértices s=68, 72 y 76 de la polilínea; predicción y medición coinciden; el tren no entra con salto; `src/` sin cambios. |
 | 14/12/2026 | Hecho | `main` recibió un commit solo de documentación (HANDOFF.md y CHANGELOG.md, b991442); ahora es el tag `step1-after-rng` más docs, `src/` idéntico. |

@@ -9,8 +9,10 @@ import { MN, ONAME, goldOK } from '../sim/gameplay.ts';
 import { LV, ZONES, buildLevel } from '../sim/levels.ts';
 import { SAVE, save } from '../sim/save.ts';
 import { gs, keys, mouse } from '../sim/state.ts';
+import { TH, onThemeChange } from '../theme/theme.ts';
 
-export function setTheme(){const Z=gs.W.Z;document.body.style.background=`linear-gradient(${Z.sky} 0%,${Z.hor} 55%)`;}
+export function setTheme(){const Z=TH.zone(gs.W.Z);document.body.style.background=`linear-gradient(${Z.sky} 0%,${Z.hor} ${TH.sky.stop}%)`;}
+onThemeChange(()=>{if(gs.W)setTheme();});
 export const btn=(a,t,c,arg)=>`<button class="btn ${c||''}" data-act="${a}"${arg!==undefined?` data-arg="${arg}"`:''}>${t}</button>`;
 export const medalI=m=>`<span class="medal m${m}">${m?'★':'–'}</span>`;
 export function screenHTML(n){
@@ -18,7 +20,7 @@ export function screenHTML(n){
   case'intro':return`<div class="titlebig" id="introTitle" style="transition:opacity .8s"><div class="logo">RAIL<br>BREAKER</div><div class="sub">ZONE RUSH</div></div><div class="cap ol" id="introCap"></div><button class="btn sm skip" data-act="toMenu">Skip ▸</button>`;
   case'endcap':return`<div class="cap ol" id="introCap"></div>`;
   case'menu':return`<div class="panel"><div class="logo">RAIL<br>BREAKER</div><div class="sub">ZONE RUSH</div>${btn('start','Start')}${btn('how','How to play')}${btn('settings','Settings')}</div>`;
-  case'how':return`<div class="panel"><h2>HOW TO PLAY</h2><p style="font-size:17px;margin-bottom:12px">The <b style="color:#ffd31a">Critter Express</b> never stops. Smash every obstacle on the rails <b>before the train reaches it</b> — one left standing and the run is over!</p>
+  case'how':return`<div class="panel"><h2>HOW TO PLAY</h2><p style="font-size:17px;margin-bottom:12px">The <b style="color:var(--accent)">Critter Express</b> never stops. Smash every obstacle on the rails <b>before the train reaches it</b> — one left standing and the run is over!</p>
   <div class="how"><div><b>Move</b> — <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / arrows (also reverse)</div><div><b>Aim hammer</b> — mouse</div><div><b>Swing hammer</b> — <kbd>LEFT CLICK</kbd></div><div><b>Spin-dash boost</b> — hold <kbd>SPACE</kbd></div><div><b>Power charge</b> — <kbd>E</kbd></div><div><b>Pause / back</b> — <kbd>ESC</kbd></div></div>
   <div class="how"><div><b>Roadblock</b> — ram it at speed.</div><div><b>Steel Barrier</b> — hammer only. Ramming it adds <b>strain</b>.</div><div><b>Stacked Blockade</b> — one hit per layer; leaves slow rubble.</div><div><b>Rings</b> refill boost · <b>Wrench</b> clears strain · <b>Gem</b> = power charge.</div></div>
   <p style="font-size:15px;margin-bottom:8px">Chain smashes quickly for a bigger score multiplier. Earn bronze, silver and gold!</p>${btn('toMenu','Back')}</div>`;
@@ -26,7 +28,7 @@ export function screenHTML(n){
   case'levels':return`<div class="panel"><h2>SELECT ZONE</h2><div class="cards">${LV.map((l,i)=>{const lock=i>=SAVE.unlocked,b=SAVE.best[i];return`<div class="card ${lock?'lock':''}" ${lock?'':`data-act="play" data-arg="${i}"`}><div class="n">${i+1}</div><div class="z">${ZONES[i].name}</div><div class="b">${lock?'🔒 LOCKED':(b?medalI(b.medal)+'BEST '+b.score.toLocaleString():medalI(0)+'NOT CLEARED')}</div></div>`;}).join('')}</div>${btn('toMenu','Back','red')}</div>`;
   case'log':{const R=logSummary(),E=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');return`<div class="panel" style="min-width:min(92vw,700px)"><h2>ATTEMPT LOG</h2><table class="lg"><tr><th>Zone</th><th>Tries</th><th>Win / Loss</th><th>Stopped most by</th><th>Tightest margin</th></tr>${R.map(r=>r.n?`<tr><td>${r.z+1}. ${ZONES[r.z].name}</td><td>${r.n}</td><td>${r.w} / ${r.l}</td><td>${r.top}</td><td>${r.m===null?'-':r.m.toFixed(1)+' s'}</td></tr>`:`<tr class="no"><td>${r.z+1}. ${ZONES[r.z].name}</td><td colspan="4">no attempts yet</td></tr>`).join('')}</table><textarea id="logTxt" readonly rows="3">${E(logText())}</textarea><div class="row">${btn('logCopy','Copy as text','sm')}${btn('logReset',LOGCONF?'Really reset?':'Reset log',(LOGCONF?'red ':'')+'sm')}${btn('settings','Back','red sm')}</div></div>`;}
   case'pause':return`<div class="panel"><h2>PAUSED</h2>${btn('resume','Resume')}${btn('snd2','Sound: '+(SAVE.sound?'ON':'OFF'))}${btn('retry','Restart level')}${btn('toMenu','Back to main menu','red')}</div>`;
-  case'fail':{const A=gs.G.advice||{a:'The convoy hit an obstacle that still stood.',b:''};return`<div class="panel"><h2 style="color:#ff3b30">THE CONVOY CRASHED!</h2><p class="why"><b>${A.a}</b><br>${A.b}</p><div class="stat"><span>Score</span><span>${gs.G.score.toLocaleString()}</span></div>${btn('retry','Retry')}${btn('toMenu','Back to main menu','red')}</div>`;}
+  case'fail':{const A=gs.G.advice||{a:'The convoy hit an obstacle that still stood.',b:''};return`<div class="panel"><h2 style="color:var(--danger)">THE CONVOY CRASHED!</h2><p class="why"><b>${A.a}</b><br>${A.b}</p><div class="stat"><span>Score</span><span>${gs.G.score.toLocaleString()}</span></div>${btn('retry','Retry')}${btn('toMenu','Back to main menu','red')}</div>`;}
   case'result':{const r=gs.G.res,gd=goldOK(gs.lvl,r.score,r.chain,r.bonus),L=LV[gs.lvl],last=gs.lvl>=LV.length-1,ck=v=>v?'✓':'✗';
   const nextLine=r.medal>=3?'GOLD earned: long chain plus rings and boost breaks!':r.medal===1?`Next medal: SILVER at ${L.medals[1].toLocaleString()} pts — ${(L.medals[1]-r.score).toLocaleString()} more.`:`GOLD needs: ${ck(gd.score)} ${L.medals[2].toLocaleString()} pts  ${ck(gd.chain)} chain x${L.goldChain}  ${ck(gd.bonus)} ${L.goldBonus} ring/boost pts`;
   return`<div class="panel" style="min-width:min(90vw,520px)"><h2>ZONE ${gs.lvl+1} CLEAR!</h2><div class="big">${medalI(r.medal)}<span class="mn">${MN[r.medal]}</span></div>

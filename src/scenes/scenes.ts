@@ -12,6 +12,7 @@ import { cam, gs } from '../sim/state.ts';
 import { TAU, clamp, lerp } from '../sim/util.ts';
 import { act, setTheme, showUI } from '../ui/ui.ts';
 import { fxRand } from '../sim/rng.ts';
+import { TH, onThemeChange } from '../theme/theme.ts';
 
 export let sceneT=0,heroX={x:0,z:0,face:0},crit=[];
 export function drawSceneExtras(dt){
@@ -21,7 +22,7 @@ export function drawSceneExtras(dt){
   drawParts(dt);
  }else if(gs.scene==='ending'){
   drawTrain(endS,0);
-  for(const c of crit){const y=Math.abs(Math.sin(gs.now/180+c.ph))*1.6*c.act;D('sph',c.x,.5+y,c.z,.9,.9,.9,c.col,{});D('sph',c.x+.2,.8+y,c.z+.3,.2,.2,.2,'#111',{ol:false});}
+  for(const c of crit){const y=Math.abs(Math.sin(gs.now/180+c.ph))*1.6*c.act;D('sph',c.x,.5+y,c.z,.9,.9,.9,c.col,{});D('sph',c.x+.2,.8+y,c.z+.3,.2,.2,.2,TH.scene.eye,{ol:false});}
   drawHero(heroX,gs.now/1000);
   drawParts(dt);}}
 export let endS=0,IS=null;
@@ -40,11 +41,11 @@ export function introW2(u,v){const q=pathAt(gs.W,u),k=Math.hypot(q.dx,q.dz);retu
 export function introDemolish(o,how){ // same visual/audio reactions as demolish() in gameplay (no score, no loot)
  o.hit=.25;const layers=o.hp;o.hp--;const cols=OCOL[o.type];
  burst(o.x,1.2,o.z,o.type==='S'?16:22,cols[Math.floor(fxRand()*cols.length)],10,.5,1.1,{rx:fxRand()*3,sp:6});
- if(o.hp>0){sfx('hit');introShake(.4);popText(o.x,4.2,o.z,'LAYER '+(3-o.hp)+'/3','#ffb703',22);return;}
+ if(o.hp>0){sfx('hit');introShake(.4);popText(o.x,4.2,o.z,'LAYER '+(3-o.hp)+'/3',TH.scene.layer,22);return;}
  o.alive=false;o.tc=sceneT;IS.rub.push({x:o.x,z:o.z,r:o.type==='S'?3.4:2.4,ch:Array.from({length:6},()=>[fxRand()*2-1,fxRand()*2-1,fxRand()*TAU,.3+fxRand()*.4]),col:cols[0]});
- burst(o.x,1.5,o.z,26,'#ffffff',9,.4,.9,{e:1});burst(o.x,.8,o.z,14,'#aaa',4,1.1,1.2,{g:-1,e:0});
- sfx(how==='ram'?'ram':'hit');introShake(.7);introFlash('#fff',.25);
- if(how==='ram')popText(o.x,5.9,o.z,'BOOST BREAK','#7df3ff',30);
+ burst(o.x,1.5,o.z,26,TH.scene.burstA,9,.4,.9,{e:1});burst(o.x,.8,o.z,14,TH.scene.burstB,4,1.1,1.2,{g:-1,e:0});
+ sfx(how==='ram'?'ram':'hit');introShake(.7);introFlash(TH.scene.flash,.25);
+ if(how==='ram')popText(o.x,5.9,o.z,'BOOST BREAK',TH.scene.boostBreak,30);
  IS.cleared.push({type:o.type,t:+sceneT.toFixed(2)});}
 export function introEnd(){ // called by toMenu(): leaves nothing of the intro behind (skip at any moment, or natural end)
  if(!IS&&!gs.pops.length)return;IS=null;gs.parts=[];gs.pops=[];gs.shake=0;gs.flashA=0;boostSnd(false);}
@@ -54,7 +55,7 @@ export function introTick(dt){if(!IS)return;sceneT+=dt;const t=sceneT;
  let f=trainFront(t);for(const o of IS.obs)if(o.alive){const lim=o.s-o.r-.5-3.9-.4;if(f>lim){f=lim;IS.clamped=1;}}
  IS.v=(f-IS.front)/Math.max(dt,1e-4);IS.front=Math.max(IS.front,f);
  if(!IS.ev.horn&&t>=IN.hornT){IS.ev.horn=1;sfx('horn');}
- if(fxRand()<.5){const ph=pathAt(gs.W,IS.front+1.7);P(ph.x,4.4,ph.z,0,2,0,1.2,1,'#ffffff',{g:-.5});}
+ if(fxRand()<.5){const ph=pathAt(gs.W,IS.front+1.7);P(ph.x,4.4,ph.z,0,2,0,1.2,1,TH.scene.smoke,{g:-.5});}
  /* hero: closed-form legs in world space (no integration drift) */
  const H=IS.H,h=heroX,px0=h.x,pz0=h.z;let leg=null;
  for(const L of H.legs)if(t>=L.a)leg=L;
@@ -71,7 +72,7 @@ export function introTick(dt){if(!IS)return;sceneT+=dt;const t=sceneT;
   const wantB=(mode==='dash'||mode==='slide');
   if(wantB&&!h.boosting){boostSnd(true);}if(!wantB&&h.boosting){boostSnd(false);}
   h.boosting=wantB;
-  if(h.boosting&&fxRand()<.9)P(h.x-Math.sin(h.face)*.6,.5,h.z-Math.cos(h.face)*.6,(fxRand()-.5)*2,fxRand()*1.5,(fxRand()-.5)*2,.35,.45,fxRand()<.5?'#7df3ff':'#ffffff',{g:0,e:1});
+  if(h.boosting&&fxRand()<.9)P(h.x-Math.sin(h.face)*.6,.5,h.z-Math.cos(h.face)*.6,(fxRand()-.5)*2,fxRand()*1.5,(fxRand()-.5)*2,.35,.45,fxRand()<.5?TH.scene.trailA:TH.scene.trailB,{g:0,e:1});
   h.anim+=dt*(spd*1.1);h.sq=Math.max(0,h.sq-dt*4);
   if(!IS.ev.ram&&t>=IN.ramT){IS.ev.ram=1;introDemolish(IS.obs[0],'ram');h.sq=.8;}
   for(let i=0;i<IN.swingT.length;i++){const[ts,oi]=IN.swingT[i],e=IS.sw[i];
@@ -102,12 +103,12 @@ export function startIntro(){gs.W=buildLevel(0);gs.G=null;gs.scene='intro';scene
  showUI('intro');$('hud').style.display='none';}
 export function startEnding(){gs.W=buildLevel(5);gs.G=null;{const e0=pathAt(gs.W,gs.W.len+4);gs.W.pillars=gs.W.pillars.filter(q=>Math.hypot(q.x-e0.x,q.z-e0.z)>34);}gs.scene='ending';sceneT=0;gs.parts=[];setTheme();endS=gs.W.len-95;
  const e=pathAt(gs.W,gs.W.len+4),k=Math.hypot(e.dx,e.dz);const px=-e.dz/k,pz=e.dx/k;
- crit=['#ff9ecb','#7df3ff','#ffb347','#b4ff7a','#ffd31a','#c79bff','#ff7a70','#9bd1ff'].map((col,i)=>({col,x:e.x+px*(-8+i*2.2),z:e.z+pz*(-8+i*2.2)+8,act:0,ph:i,tx:e.x+px*(-8+i*2.2),tz:e.z+pz*(-8+i*2.2)}));
+ crit=TH.scene.critters.map((col,i)=>({col,x:e.x+px*(-8+i*2.2),z:e.z+pz*(-8+i*2.2)+8,act:0,ph:i,tx:e.x+px*(-8+i*2.2),tz:e.z+pz*(-8+i*2.2)}));
  heroX={x:e.x-px*7+e.dx/k*6,z:e.z-pz*7+e.dz/k*6,face:Math.atan2(px,pz)+3.14,vx:0,vz:0,anim:0,sq:0,boosting:false,stall:0,swing:-1};
  music('win');showUI('endcap');$('hud').style.display='none';}
 export function endingTick(dt){sceneT+=dt;const t=sceneT;const e=pathAt(gs.W,gs.W.len+4),k=Math.hypot(e.dx,e.dz),px=-e.dz/k,pz=e.dx/k;
  const stopS=gs.W.len-3;const v=Math.max(0,Math.min(14,(stopS-endS)*.9));endS=Math.min(stopS,endS+Math.max(v,0)*dt+.0);
- if(endS<stopS-.2&&fxRand()<.5){const ph=pathAt(gs.W,endS+1.7);P(ph.x,4.4,ph.z,0,2,0,1.2,1,'#ffffff',{g:-.5});}
+ if(endS<stopS-.2&&fxRand()<.5){const ph=pathAt(gs.W,endS+1.7);P(ph.x,4.4,ph.z,0,2,0,1.2,1,TH.scene.smoke,{g:-.5});}
  if(!endingTick.horn&&endS>stopS-12){endingTick.horn=1;sfx('horn');}
  const arrived=endS>=stopS-.3;
  if(arrived){endingTick.at=endingTick.at||t;crit.forEach(c=>{c.act=Math.min(1,c.act+dt);c.ph+=0;});}

@@ -10,36 +10,37 @@ import { SAVE } from '../sim/save.ts';
 import { cam, gs } from '../sim/state.ts';
 import { TAU, clamp } from '../sim/util.ts';
 import { fxRand } from '../sim/rng.ts';
+import { TH, onThemeChange } from '../theme/theme.ts';
 
 export function drawOverlay(dt){
  const W_=innerWidth,H_=innerHeight;
- if(gs.scene==='intro'){for(const p of gs.pops){p.t+=dt;const q=projR(p.x,p.y+p.t*2.5,p.z);if(!q)continue;const a=1-clamp((p.t-.8)/.6,0,1);fx.globalAlpha=a;fx.font=`italic 900 ${p.size*(1+Math.max(0,.3-p.t)*2)}px Impact,sans-serif`;fx.textAlign='center';fx.lineWidth=6;fx.strokeStyle='#0b1e5b';fx.strokeText(p.s,q.x,q.y);fx.fillStyle=p.col;fx.fillText(p.s,q.x,q.y);}
+ if(gs.scene==='intro'){for(const p of gs.pops){p.t+=dt;const q=projR(p.x,p.y+p.t*2.5,p.z);if(!q)continue;const a=1-clamp((p.t-.8)/.6,0,1);fx.globalAlpha=a;fx.font=`italic 900 ${p.size*(1+Math.max(0,.3-p.t)*2)}px ${TH.fx.popFamily}`;fx.textAlign='center';fx.lineWidth=6;fx.strokeStyle=TH.fx.popStroke;fx.strokeText(p.s,q.x,q.y);fx.fillStyle=p.col;fx.fillText(p.s,q.x,q.y);}
   fx.globalAlpha=1;gs.pops=gs.pops.filter(p=>p.t<1.4);}
  if(gs.scene==='play'&&gs.G){const g=gs.G;
   // popups
-  for(const p of gs.pops){p.t+=dt;const q=projR(p.x,p.y+p.t*2.5,p.z);if(!q)continue;const a=1-clamp((p.t-.8)/.6,0,1);fx.globalAlpha=a;fx.font=`italic 900 ${p.size*(1+Math.max(0,.3-p.t)*2)}px Impact,sans-serif`;fx.textAlign='center';fx.lineWidth=6;fx.strokeStyle='#0b1e5b';fx.strokeText(p.s,q.x,q.y);fx.fillStyle=p.col;fx.fillText(p.s,q.x,q.y);}
+  for(const p of gs.pops){p.t+=dt;const q=projR(p.x,p.y+p.t*2.5,p.z);if(!q)continue;const a=1-clamp((p.t-.8)/.6,0,1);fx.globalAlpha=a;fx.font=`italic 900 ${p.size*(1+Math.max(0,.3-p.t)*2)}px ${TH.fx.popFamily}`;fx.textAlign='center';fx.lineWidth=6;fx.strokeStyle=TH.fx.popStroke;fx.strokeText(p.s,q.x,q.y);fx.fillStyle=p.col;fx.fillText(p.s,q.x,q.y);}
   fx.globalAlpha=1;gs.pops=gs.pops.filter(p=>p.t<1.4);
   // markers
   const nx=nextObs();
-  if(nx&&g.phase==='run')edgeMarker(nx.x,2,nx.z,'NEXT','#ffd31a',false);
-  if(g.phase==='run'){const tr=pathAt(gs.W,g.conv.s);edgeMarker(tr.x,3,tr.z,'CONVOY','#ff3b30',true);}
-  if(gs.W.marker&&!gs.W.marker.done)edgeMarker(gs.W.marker.x,2,gs.W.marker.z,'GO HERE','#ffd31a',false);
+  if(nx&&g.phase==='run')edgeMarker(nx.x,2,nx.z,'NEXT',TH.fx.marker.next,false);
+  if(g.phase==='run'){const tr=pathAt(gs.W,g.conv.s);edgeMarker(tr.x,3,tr.z,'CONVOY',TH.fx.marker.convoy,true);}
+  if(gs.W.marker&&!gs.W.marker.done)edgeMarker(gs.W.marker.x,2,gs.W.marker.z,'GO HERE',TH.fx.marker.go,false);
   // speed lines
-  if(g.P.boosting){fx.strokeStyle='rgba(255,255,255,.55)';fx.lineWidth=2;for(let i=0;i<22;i++){const a=fxRand()*TAU,r0=Math.min(W_,H_)*(.35+fxRand()*.2),r1=r0+60+fxRand()*120;fx.beginPath();fx.moveTo(W_/2+Math.cos(a)*r0*1.5,H_/2+Math.sin(a)*r0);fx.lineTo(W_/2+Math.cos(a)*r1*1.5,H_/2+Math.sin(a)*r1);fx.stroke();}}
+  if(g.P.boosting&&TH.fx.streaks.on){fx.strokeStyle=TH.fx.streaks.color;fx.lineWidth=TH.fx.streaks.width;for(let i=0;i<TH.fx.streaks.n;i++){const a=fxRand()*TAU,r0=Math.min(W_,H_)*(.35+fxRand()*.2),r1=r0+60+fxRand()*120;fx.beginPath();fx.moveTo(W_/2+Math.cos(a)*r0*1.5,H_/2+Math.sin(a)*r0);fx.lineTo(W_/2+Math.cos(a)*r1*1.5,H_/2+Math.sin(a)*r1);fx.stroke();}}
   // danger vignette
-  if(g.warn&&g.phase==='run'){const gr=fx.createRadialGradient(W_/2,H_/2,H_*.35,W_/2,H_/2,H_*.9);gr.addColorStop(0,'rgba(255,0,0,0)');gr.addColorStop(1,`rgba(255,40,30,${.35+Math.sin(gs.now/90)*.15})`);fx.fillStyle=gr;fx.fillRect(0,0,W_,H_);}
+  if(g.warn&&g.phase==='run'){const gr=fx.createRadialGradient(W_/2,H_/2,H_*TH.fx.danger.r0,W_/2,H_/2,H_*TH.fx.danger.r1);gr.addColorStop(0,TH.fx.danger.inner);gr.addColorStop(1,`rgba(${TH.fx.danger.rgb},${TH.fx.danger.base+Math.sin(gs.now/90)*TH.fx.danger.amp})`);fx.fillStyle=gr;fx.fillRect(0,0,W_,H_);}
   updateHUD();
  }
 }
 export function edgeMarker(x,y,z,label,col,isTrain){const q=projR(x,y,z);const m=60;let sx,sy,on=false;
  if(q){sx=q.x;sy=q.y;on=sx>m&&sx<innerWidth-m&&sy>110&&sy<innerHeight-m;}
- if(on){if(isTrain)return;const b=Math.sin(gs.now/130)*6;fx.fillStyle=col;fx.strokeStyle='#0b1e5b';fx.lineWidth=4;fx.beginPath();fx.moveTo(sx,sy-48+b);fx.lineTo(sx-18,sy-76+b);fx.lineTo(sx+18,sy-76+b);fx.closePath();fx.stroke();fx.fill();
-  fx.font='italic 900 20px Impact';fx.textAlign='center';fx.strokeText(label,sx,sy-82+b);fx.fillText(label,sx,sy-82+b);return;}
+ if(on){if(isTrain)return;const b=Math.sin(gs.now/130)*6;fx.fillStyle=col;fx.strokeStyle=TH.fx.marker.stroke;fx.lineWidth=4;fx.beginPath();fx.moveTo(sx,sy-48+b);fx.lineTo(sx-18,sy-76+b);fx.lineTo(sx+18,sy-76+b);fx.closePath();fx.stroke();fx.fill();
+  fx.font=TH.fx.marker.font20;fx.textAlign='center';fx.strokeText(label,sx,sy-82+b);fx.fillText(label,sx,sy-82+b);return;}
  const cx=innerWidth/2,cy=innerHeight/2;let dx,dy;
  if(q){dx=sx-cx;dy=sy-cy;if(q.w<0){dx=-dx;dy=-dy;}}else{const tx=x-cam.tx,tz=z-cam.tz;dx=tx*8;dy=tz*8;}
  const a=Math.atan2(dy,dx),k=Math.min((cx-m)/Math.abs(Math.cos(a)||1e-4),(cy-m-30)/Math.abs(Math.sin(a)||1e-4));
- const px=cx+Math.cos(a)*k,py=cy+Math.sin(a)*k;fx.save();fx.translate(px,py);fx.rotate(a);fx.fillStyle=col;fx.strokeStyle='#0b1e5b';fx.lineWidth=4;fx.beginPath();fx.moveTo(26,0);fx.lineTo(-14,-20);fx.lineTo(-14,20);fx.closePath();fx.stroke();fx.fill();fx.restore();
- fx.font='italic 900 17px Impact';fx.textAlign='center';fx.fillStyle=col;fx.strokeText(label,px-Math.cos(a)*44,py-Math.sin(a)*44);fx.fillText(label,px-Math.cos(a)*44,py-Math.sin(a)*44);}
+ const px=cx+Math.cos(a)*k,py=cy+Math.sin(a)*k;fx.save();fx.translate(px,py);fx.rotate(a);fx.fillStyle=col;fx.strokeStyle=TH.fx.marker.stroke;fx.lineWidth=4;fx.beginPath();fx.moveTo(26,0);fx.lineTo(-14,-20);fx.lineTo(-14,20);fx.closePath();fx.stroke();fx.fill();fx.restore();
+ fx.font=TH.fx.marker.font17;fx.textAlign='center';fx.fillStyle=col;fx.strokeText(label,px-Math.cos(a)*44,py-Math.sin(a)*44);fx.fillText(label,px-Math.cos(a)*44,py-Math.sin(a)*44);}
 export function updateHUD(){const g=gs.G;
  $('sc').textContent=g.score.toLocaleString();
  const mult=1+.3*Math.min(Math.max(g.chain-1,0),12);
@@ -47,9 +48,9 @@ export function updateHUD(){const g=gs.G;
  $('chbar').firstChild.style.width=(g.chain>0?g.chainT/4*100:0)+'%';
  const b=SAVE.best[gs.lvl];$('bst').textContent='BEST '+(b?b.score.toLocaleString():0)+(b&&g.score>b.score?'  ★ BEATING IT!':'');
  const nx=nextObs();const gi=$('gapBar').firstChild;
- if(g.grace>0&&g.phase==='run'){$('gapTxt').textContent='CONVOY DEPARTS IN '+Math.ceil(g.grace);gi.style.width='100%';gi.style.background='#46e06a';}
- else if(nx){const gap=Math.max(0,nx.s-g.conv.front),tt=gap/gs.W.speed;$('gapTxt').textContent=gap.toFixed(0)+' m  ·  '+tt.toFixed(1)+' s';gi.style.width=clamp(tt/12,.02,1)*100+'%';gi.style.background=tt>6?'#46e06a':tt>3?'#ffd31a':'#ff3b30';}
- else{$('gapTxt').textContent='ROUTE CLEAR!';gi.style.width='100%';gi.style.background='#46e06a';}
+ if(g.grace>0&&g.phase==='run'){$('gapTxt').textContent='CONVOY DEPARTS IN '+Math.ceil(g.grace);gi.style.width='100%';gi.style.background='var(--ok)';}
+ else if(nx){const gap=Math.max(0,nx.s-g.conv.front),tt=gap/gs.W.speed;$('gapTxt').textContent=gap.toFixed(0)+' m  ·  '+tt.toFixed(1)+' s';gi.style.width=clamp(tt/12,.02,1)*100+'%';gi.style.background=tt>6?'var(--ok)':tt>3?'var(--accent)':'var(--danger)';}
+ else{$('gapTxt').textContent='ROUTE CLEAR!';gi.style.width='100%';gi.style.background='var(--ok)';}
  $('left').textContent='OBSTACLES LEFT: '+aliveCount();
  $('bo').style.width=g.boost+'%';$('boT').textContent=Math.round(g.boost);$('st').style.width=g.strain+'%';$('stT').textContent=Math.round(g.strain)+(g.P.stall>0?' STALLED':'');
  const ge=$('gem');ge.className='box'+(g.gem?' on':'');$('gemT').textContent=g.gem?'PRESS E':'NO CHARGE';

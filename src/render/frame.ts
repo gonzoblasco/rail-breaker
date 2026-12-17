@@ -11,6 +11,7 @@ import { nextObs } from '../sim/gameplay.ts';
 import { cam, gs, view } from '../sim/state.ts';
 import { simStep } from '../sim/step.ts';
 import { hx } from '../sim/util.ts';
+import { TH, onThemeChange } from '../theme/theme.ts';
 
 export function resize(){const dpr=Math.min(devicePixelRatio||1,2),w=innerWidth,h=innerHeight;if(glc.width!==Math.round(w*dpr)){glc.width=fxc.width=Math.round(w*dpr);glc.height=fxc.height=Math.round(h*dpr);}}
 export function frame(ts){
@@ -25,17 +26,17 @@ export function render(sdt,dt){
  const w=glc.width,h=glc.height;gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
  if(!gs.W){fx.clearRect(0,0,w,h);return;}
  updateView(dt);applyShake();const vp=rview.vp,T=gs.now/1000;
- const Z=gs.W.Z;gl.uniformMatrix4fv(U.uVP,false,vp);gl.uniform3fv(U.uL,new Float32Array([.4,.85,.35]));gl.uniform3fv(U.uFog,hx(Z.hor));gl.uniform2f(U.uFr,70,210);gl.uniform3f(U.uCam,cam.ex,cam.ey,cam.ez);gl.uniform1f(U.uOl,0);gl.uniform3fv(U.uC2,hx('#000000'));
+ const Z=TH.zone(gs.W.Z);gl.uniformMatrix4fv(U.uVP,false,vp);gl.uniform3fv(U.uL,TH.light);gl.uniform3fv(U.uFog,hx(Z.hor));gl.uniform2f(U.uFr,TH.fog.near,TH.fog.far);gl.uniform3f(U.uCam,cam.ex,cam.ey,cam.ez);gl.uniform1f(U.uOl,0);gl.uniform3fv(U.uC2,hx(TH.base.c2));
  resetMesh();
  drawWorld(cam.tx,cam.tz);
  if(gs.scene==='play'&&gs.G){const g=gs.G;
   for(const r of g.rub)if(Math.abs(r.x-cam.tx)<60)drawRubble(r);
   for(const o of gs.W.obs)if(o.alive&&Math.abs(o.x-cam.tx)<80&&Math.abs(o.z-cam.tz)<70)drawObstacle(o,o.x,o.z);
-  const nx=nextObs();if(nx&&g.phase==='run'){D('cyl',nx.x,7,nx.z,.5,14,.5,'#ffd31a',{a:.3,e:1});D('cone',nx.x,5.2+Math.abs(Math.sin(T*5))*.8,nx.z,1.4,1.6,1.4,'#ffd31a',{rx:3.14,e:1,ol:true});}
+  const nx=nextObs();if(nx&&g.phase==='run'){D('cyl',nx.x,7,nx.z,.5,14,.5,TH.fx.nextBeacon,{a:.3,e:1});D('cone',nx.x,5.2+Math.abs(Math.sin(T*5))*.8,nx.z,1.4,1.6,1.4,TH.fx.nextBeacon,{rx:3.14,e:1,ol:true});}
   for(const k of g.pick)drawPick(k);
   drawTrain(g.conv.s,0);
   drawHero(g.P,T);drawHammerSwing(g.P);
-  for(const wv of gs.waves){const r=wv.t/.7*(10+2);D('tor',wv.x,1,wv.z,r*2,r*.6,r*2,'#ff5ae0',{e:1,a:1-wv.t/.7,ol:false});D('cyl',wv.x,1,wv.z,r*2,.3,r*2,'#ffffff',{e:1,a:(1-wv.t/.7)*.4,ol:false});}
+  for(const wv of gs.waves){const r=wv.t/.7*(10+2);D('tor',wv.x,1,wv.z,r*2,r*.6,r*2,TH.fx.wave.ring,{e:1,a:1-wv.t/.7,ol:false});D('cyl',wv.x,1,wv.z,r*2,.3,r*2,TH.fx.wave.disc,{e:1,a:(1-wv.t/.7)*.4,ol:false});}
   if(sdt>0)drawParts(sdt);else drawParts(0);
  }else if(gs.scene!=='intro'&&gs.scene!=='ending'){
   // attract backdrop

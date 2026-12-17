@@ -1,0 +1,23 @@
+render   src/render/frame.ts        colour literals    0  distinct   0  font names   0
+render   src/render/gl.ts           colour literals    0  distinct   0  font names   0
+render   src/render/overlay.ts      colour literals    1  distinct   1  font names   0
+render   src/render/world.ts        colour literals    0  distinct   0  font names   0
+ui       src/ui/ui.ts               colour literals    0  distinct   0  font names   0
+ui       src/ui/host-browser.ts     colour literals    0  distinct   0  font names   0
+scenes   src/scenes/scenes.ts       colour literals    0  distinct   0  font names   0
+css      index.html                 colour literals    0  distinct   0  font names   0
+sim (cannot move, src/sim is out of bounds) src/sim/gameplay.ts        colour literals   51  distinct  20  font names   0
+sim (cannot move, src/sim is out of bounds) src/sim/levels.ts          colour literals   54  distinct  52  font names   0
+sim (cannot move, src/sim is out of bounds) src/sim/fx.ts              colour literals    1  distinct   1  font names   0
+sim (cannot move, src/sim is out of bounds) src/sim/state.ts           colour literals    1  distinct   1  font names   0
+other    src/main.ts                colour literals    0  distinct   0  font names   0
+other    src/dom.ts                 colour literals    0  distinct   0  font names   0
+other    src/debug.ts               colour literals    0  distinct   0  font names   0
+other    src/test-hooks.ts          colour literals    0  distinct   0  font names   0
+--- totals per group
+render                                         colour literals 1 font names 0
+ui                                             colour literals 0 font names 0
+scenes                                         colour literals 0 font names 0
+css                                            colour literals 0 font names 0
+sim (cannot move, src/sim is out of bounds)    colour literals 107 font names 0
+other                                          colour literals 0 font names 0

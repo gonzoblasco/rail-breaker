@@ -1,0 +1,17 @@
+{
+ "base": {
+  "frames": 35,
+  "exact": 35,
+  "within": 0,
+  "off": []
+ },
+ "fix": {
+  "frames": 35,
+  "exact": 35,
+  "within": 0,
+  "off": []
+ },
+ "nonIntro": [],
+ "intro": [],
+ "ok": true
+}

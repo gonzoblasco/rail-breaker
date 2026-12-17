@@ -9,6 +9,7 @@ import { simStep } from './sim/step.ts';
 import { updateView } from './sim/camera.ts';
 import { act } from './ui/ui.ts';
 import * as scenes from './scenes/scenes.ts';
+import { TH, themes, setTheme } from './theme/theme.ts';
 import { createBot, installSeededRandom, runBot, zoneBattery, seed } from './bots/bot.ts';
 import { audioRand, fxRand, isLegacyRng, rngDraws, seedAll, setLegacyRng } from './sim/rng.ts';
 import { simHash, simState } from './sim/hash.ts';
@@ -61,6 +62,7 @@ function replayBrowser(rec: Recording, mode: 'idle' | 'busy', draws: number) {
   setLegacyRng, isLegacyRng, seedAll, simHash, simState, replayBrowser, rngDraws,
   gs, SAVE, LV, buildLevel, nextObs, proj, keys, mouse, seed, installSeededRandom, probe,
   startIntro: scenes.startIntro,
+  themes, setTheme, get theme() { return TH; },   // turn 15: test-only access (this file only exists in --mode test builds)
   get sceneT() { return scenes.sceneT; },
   get IS() { return scenes.IS; },
   runBot: (level: number, opts: any, sd: number) => runBot(bot, env, level, opts, sd),
