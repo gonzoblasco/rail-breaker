@@ -1,0 +1,23 @@
+== 800x450, step 33.33 ms, 427 rows, sceneT 0.000..14.200; sceneT advance per step: {"mean":0.03333,"median":0.03333,"max":0.03333,"sd":0}
+camera EYE  (world u/step) {"mean":0.0523,"median":0.0387,"max":2.4749,"sd":0.1977}
+camera LOOK (world u/step) {"mean":0.0336,"median":0.037,"max":0.1974,"sd":0.0202}
+anchor on screen (px/step, barricade 1 base, view.vp = no shake) {"mean":0.742,"median":0.786,"max":12.305,"sd":0.715}
+> EYE: median 0.0387, 7 step(s) above 2x median
+   step 70 (t=2.33) 0.092 = 2.4x
+   step 102 (t=3.40) 2.389 = 61.7x
+   step 172 (t=5.73) 0.090 = 2.3x
+   step 193 (t=6.43) 2.475 = 63.9x
+   step 255 (t=8.50) 0.302 = 7.8x
+   step 276 (t=9.20) 2.233 = 57.6x
+   step 357 (t=11.90) 0.551 = 14.2x
+> LOOK-AT: median 0.0370, 3 step(s) above 2x median
+   step 102 (t=3.40) 0.193 = 5.2x
+   step 193 (t=6.43) 0.197 = 5.3x
+   step 276 (t=9.20) 0.187 = 5.1x
+> ANCHOR px: median 0.7855, 3 step(s) above 2x median
+   step 193 (t=6.43) 5.607 = 7.1x
+   step 276 (t=9.20) 12.305 = 15.7x
+   step 357 (t=11.90) 4.508 = 5.7x
+Gate D: first step with loco on screen = 134 (t=4.47), loco px [1,208], previous step loco px [-2,208]
+   jump into that step 3.0 px; median on-screen loco move 2.92 px/step, max 22.26; first on-screen steps: 3.0, 3.0, 3.0, 3.0, 3.0
+   train front s at that step 47.87, speed 0.2133 u/step; screen width 800
