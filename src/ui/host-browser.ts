@@ -2,7 +2,7 @@
 import { host } from '../sim/host.ts';
 import { $ } from '../dom.ts';
 import { sfx, boostSnd, music } from '../audio/audio.ts';
-import { showUI, setTheme } from './ui.ts';
+import { showUI, setZoneSky } from './ui.ts';
 
 Object.assign(host, {
   sfx, boostSnd, music,
@@ -12,7 +12,7 @@ Object.assign(host, {
   hud(on: boolean) { $('hud').style.display = on ? 'block' : 'none'; },
   screen(name: string) { showUI(name); },
   zone(n: number, name: string) { $('lvlN').textContent = 'ZONE ' + n; $('lvlT').textContent = name.toUpperCase(); },
-  theme() { setTheme(); },
+  theme() { setZoneSky(); },
   go() { $('center').textContent = 'GO!'; setTimeout(() => { if ($('center').textContent === 'GO!') $('center').textContent = ''; }, 900); },
   later(fn: () => void, ms: number) { return setTimeout(fn, ms); },
 });

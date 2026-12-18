@@ -10,6 +10,7 @@ import { SAVE } from '../sim/save.ts';
 import { cam, gs } from '../sim/state.ts';
 import { TAU, clamp } from '../sim/util.ts';
 import { fxRand } from '../sim/rng.ts';
+import { PREFS } from '../theme/prefs.ts';
 import { TH, onThemeChange } from '../theme/theme.ts';
 
 export function drawOverlay(dt){
@@ -26,7 +27,7 @@ export function drawOverlay(dt){
   if(g.phase==='run'){const tr=pathAt(gs.W,g.conv.s);edgeMarker(tr.x,3,tr.z,'CONVOY',TH.fx.marker.convoy,true);}
   if(gs.W.marker&&!gs.W.marker.done)edgeMarker(gs.W.marker.x,2,gs.W.marker.z,'GO HERE',TH.fx.marker.go,false);
   // speed lines
-  if(g.P.boosting&&TH.fx.streaks.on){fx.strokeStyle=TH.fx.streaks.color;fx.lineWidth=TH.fx.streaks.width;for(let i=0;i<TH.fx.streaks.n;i++){const a=fxRand()*TAU,r0=Math.min(W_,H_)*(.35+fxRand()*.2),r1=r0+60+fxRand()*120;fx.beginPath();fx.moveTo(W_/2+Math.cos(a)*r0*1.5,H_/2+Math.sin(a)*r0);fx.lineTo(W_/2+Math.cos(a)*r1*1.5,H_/2+Math.sin(a)*r1);fx.stroke();}}
+  if(g.P.boosting&&TH.fx.streaks.on&&!PREFS.reduceFx){fx.strokeStyle=TH.fx.streaks.color;fx.lineWidth=TH.fx.streaks.width;for(let i=0;i<TH.fx.streaks.n;i++){const a=fxRand()*TAU,r0=Math.min(W_,H_)*(.35+fxRand()*.2),r1=r0+60+fxRand()*120;fx.beginPath();fx.moveTo(W_/2+Math.cos(a)*r0*1.5,H_/2+Math.sin(a)*r0);fx.lineTo(W_/2+Math.cos(a)*r1*1.5,H_/2+Math.sin(a)*r1);fx.stroke();}}
   // danger vignette
   if(g.warn&&g.phase==='run'){const gr=fx.createRadialGradient(W_/2,H_/2,H_*TH.fx.danger.r0,W_/2,H_/2,H_*TH.fx.danger.r1);gr.addColorStop(0,TH.fx.danger.inner);gr.addColorStop(1,`rgba(${TH.fx.danger.rgb},${TH.fx.danger.base+Math.sin(gs.now/90)*TH.fx.danger.amp})`);fx.fillStyle=gr;fx.fillRect(0,0,W_,H_);}
   updateHUD();
