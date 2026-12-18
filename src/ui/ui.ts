@@ -9,12 +9,18 @@ import { MN, ONAME, goldOK } from '../sim/gameplay.ts';
 import { LV, ZONES, buildLevel } from '../sim/levels.ts';
 import { SAVE, save } from '../sim/save.ts';
 import { gs, keys, mouse } from '../sim/state.ts';
-import { TH, onThemeChange } from '../theme/theme.ts';
+import { TH, themes, onThemeChange } from '../theme/theme.ts';
+import { PREFS, chooseStyle, setReduceFx } from '../theme/prefs.ts';
 
-export function setTheme(){const Z=TH.zone(gs.W.Z);document.body.style.background=`linear-gradient(${Z.sky} 0%,${Z.hor} ${TH.sky.stop}%)`;}
-onThemeChange(()=>{if(gs.W)setTheme();});
+export function setZoneSky(){const Z=TH.zone(gs.W.Z);document.body.style.background=`linear-gradient(${Z.sky} 0%,${Z.hor} ${TH.sky.stop}%)`;}
+onThemeChange(()=>{if(gs.W)setZoneSky();});
 export const btn=(a,t,c,arg)=>`<button class="btn ${c||''}" data-act="${a}"${arg!==undefined?` data-arg="${arg}"`:''}>${t}</button>`;
 export const medalI=m=>`<span class="medal m${m}">${m?'★':'–'}</span>`;
+const escA=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+// turn 17: the options come from the themes registry at render time, so a theme added there shows up with no UI edit
+const styleSel=()=>`<div class="opt"><label for="selStyle">Visual style</label><select id="selStyle" data-sel="style">${Object.keys(themes).map(k=>`<option value="${escA(k)}"${themes[k]===TH?' selected':''}>${escA(themes[k].label||k)}</option>`).join('')}</select></div>`;
+const fxLabel=()=>'Reduce speed effects: '+(PREFS.reduceFx?'ON':'OFF');
+const fxBtn=()=>`<button class="btn tg" data-act="fx" role="switch" aria-checked="${PREFS.reduceFx}">${fxLabel()}</button>`;
 export function screenHTML(n){
  switch(n){
   case'intro':return`<div class="titlebig" id="introTitle" style="transition:opacity .8s"><div class="logo">RAIL<br>BREAKER</div><div class="sub">ZONE RUSH</div></div><div class="cap ol" id="introCap"></div><button class="btn sm skip" data-act="toMenu">Skip ▸</button>`;
@@ -24,7 +30,7 @@ export function screenHTML(n){
   <div class="how"><div><b>Move</b> — <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / arrows (also reverse)</div><div><b>Aim hammer</b> — mouse</div><div><b>Swing hammer</b> — <kbd>LEFT CLICK</kbd></div><div><b>Spin-dash boost</b> — hold <kbd>SPACE</kbd></div><div><b>Power charge</b> — <kbd>E</kbd></div><div><b>Pause / back</b> — <kbd>ESC</kbd></div></div>
   <div class="how"><div><b>Roadblock</b> — ram it at speed.</div><div><b>Steel Barrier</b> — hammer only. Ramming it adds <b>strain</b>.</div><div><b>Stacked Blockade</b> — one hit per layer; leaves slow rubble.</div><div><b>Rings</b> refill boost · <b>Wrench</b> clears strain · <b>Gem</b> = power charge.</div></div>
   <p style="font-size:15px;margin-bottom:8px">Chain smashes quickly for a bigger score multiplier. Earn bronze, silver and gold!</p>${btn('toMenu','Back')}</div>`;
-  case'settings':return`<div class="panel"><h2>SETTINGS</h2>${btn('snd','Sound: '+(SAVE.sound?'ON':'OFF'))}${btn('log','Attempt log')}${btn('ending','Play ending scene')}${btn('toMenu','Back','red')}</div>`;
+  case'settings':return`<div class="panel"><h2>SETTINGS</h2>${btn('snd','Sound: '+(SAVE.sound?'ON':'OFF'))}${styleSel()}${fxBtn()}${btn('log','Attempt log')}${btn('ending','Play ending scene')}${btn('toMenu','Back','red')}</div>`;
   case'levels':return`<div class="panel"><h2>SELECT ZONE</h2><div class="cards">${LV.map((l,i)=>{const lock=i>=SAVE.unlocked,b=SAVE.best[i];return`<div class="card ${lock?'lock':''}" ${lock?'':`data-act="play" data-arg="${i}"`}><div class="n">${i+1}</div><div class="z">${ZONES[i].name}</div><div class="b">${lock?'🔒 LOCKED':(b?medalI(b.medal)+'BEST '+b.score.toLocaleString():medalI(0)+'NOT CLEARED')}</div></div>`;}).join('')}</div>${btn('toMenu','Back','red')}</div>`;
   case'log':{const R=logSummary(),E=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');return`<div class="panel" style="min-width:min(92vw,700px)"><h2>ATTEMPT LOG</h2><table class="lg"><tr><th>Zone</th><th>Tries</th><th>Win / Loss</th><th>Stopped most by</th><th>Tightest margin</th></tr>${R.map(r=>r.n?`<tr><td>${r.z+1}. ${ZONES[r.z].name}</td><td>${r.n}</td><td>${r.w} / ${r.l}</td><td>${r.top}</td><td>${r.m===null?'-':r.m.toFixed(1)+' s'}</td></tr>`:`<tr class="no"><td>${r.z+1}. ${ZONES[r.z].name}</td><td colspan="4">no attempts yet</td></tr>`).join('')}</table><textarea id="logTxt" readonly rows="3">${E(logText())}</textarea><div class="row">${btn('logCopy','Copy as text','sm')}${btn('logReset',LOGCONF?'Really reset?':'Reset log',(LOGCONF?'red ':'')+'sm')}${btn('settings','Back','red sm')}</div></div>`;}
   case'pause':return`<div class="panel"><h2>PAUSED</h2>${btn('resume','Resume')}${btn('snd2','Sound: '+(SAVE.sound?'ON':'OFF'))}${btn('retry','Restart level')}${btn('toMenu','Back to main menu','red')}</div>`;
@@ -60,17 +66,19 @@ export function act(a,arg){initAudio();
   case'logCopy':{sfx('ui');const ta=$('logTxt'),done=ok=>{const b=document.querySelector('[data-act=logCopy]');if(b)b.textContent=ok?'Copied':'Press Ctrl+C';},fb=()=>{try{ta.focus();ta.select();done(document.execCommand('copy'));}catch(e){done(false);}};
    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(logText()).then(()=>done(true),fb);else fb();break;}
   case'snd':case'snd2':SAVE.sound=!SAVE.sound;setSound(SAVE.sound);sfx('ui');showUI(a==='snd'?'settings':'pause');break;
+  case'fx':{setReduceFx(!PREFS.reduceFx);sfx('ui');const b=document.querySelector('[data-act=fx]');if(b){b.textContent=fxLabel();b.setAttribute('aria-checked',PREFS.reduceFx);}break;}   // in place: keeps keyboard focus on the toggle
   case'play':sfx('ui');startLevel(+arg);break;
   case'retry':sfx('ui');startLevel(gs.lvl);break;
   case'next':sfx('ui');if(gs.lvl>=LV.length-1){$('hud').style.display='none';startEnding();}else startLevel(gs.lvl+1);break;
   case'resume':sfx('ui');setPaused(false);break;
   case'ending':sfx('ui');$('ui').innerHTML='';startEnding();break;
   case'toMenu':sfx('back');endingTick.horn=0;endingTick.at=0;endingTick.btn=0;toMenu();break;}}
-export function toMenu(){introEnd();boostSnd(false);gs.paused=false;gs.duck=false;gs.G=null;gs.W=buildLevel(0);gs.parts=[];setTheme();gs.scene='menu';$('hud').style.display='none';$('center').textContent='';$('warn').style.display='none';music('menu');showUI('menu');}
+export function toMenu(){introEnd();boostSnd(false);gs.paused=false;gs.duck=false;gs.G=null;gs.W=buildLevel(0);gs.parts=[];setZoneSky();gs.scene='menu';$('hud').style.display='none';$('center').textContent='';$('warn').style.display='none';music('menu');showUI('menu');}
 export function setPaused(p){if(gs.scene!=='play'||!gs.G||gs.G.phase!=='run')return;gs.paused=p;if(p){sfx('ui');boostSnd(false);showUI('pause');gs.duck=true;}else{showUI('');gs.duck=false;}}
+$('ui').addEventListener('change',e=>{const s=e.target.closest&&e.target.closest('select[data-sel=style]');if(!s)return;if(chooseStyle(s.value))sfx('ui');else s.value=Object.keys(themes).find(k=>themes[k]===TH);});   // applies at once, no reload
 $('ui').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b)act(b.dataset.act,b.dataset.arg);});
 addEventListener('keydown',e=>{
- if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code))e.preventDefault();
+ if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code)&&!(e.target&&e.target.tagName==='SELECT'))e.preventDefault();   // a focused <select> (Settings) needs its own arrow/space keys
  initAudio();
  if(e.repeat&&e.code!=='KeyW')return;
  keys[e.code]=true;

@@ -1,7 +1,7 @@
 // Turn 15 (step 1 of the visual-styles work): every visual colour and style constant of the render and the UI lives here.
 // `original` holds EXACTLY the values that used to be hardcoded (same strings, so hx() and the CSS see the same bytes).
 // - TH is the current theme (a live ES binding: `import { TH }` always reads the current one). It is resolved ONCE at startup (default original)
-//   and only changes through setTheme(id), which exists but is called only by tests in this turn (no dropdown yet).
+//   and only changes through setTheme(id): the Settings dropdown (turn 17, via prefs.ts) and tests.
 // - Reads are plain property reads: nothing is allocated or built per frame. Everything derived is rebuilt once per theme change (listeners).
 // - What does NOT live here and why: zone palettes (sky/floor/deco) and obstacle S colours are data of src/sim (out of bounds), so they are read
 //   through `zone(Z)`, which in Original returns the zone object itself; shader constants (3 shading bands, rim, checker size) stay in the GLSL.
@@ -84,8 +84,9 @@ function applyCss(t: Theme) { if (typeof document === 'undefined') return; const
 export let TH: Theme = original;
 applyCss(TH);
 
-/** switch the theme (tests only this turn). Unknown id: ignored (returns false). */
+/** switch the theme (the Settings dropdown and tests). Unknown id, or an inherited name like "constructor": ignored (returns false). */
 export function setTheme(id: string): boolean {
-  const t = themes[id]; if (!t) return false;
+  if (typeof id !== 'string' || !Object.prototype.hasOwnProperty.call(themes, id)) return false;
+  const t = themes[id];
   TH = t; applyCss(t); for (const f of listeners) f(); return true;
 }

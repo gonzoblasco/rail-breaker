@@ -1,0 +1,6 @@
+session before
+session before_again
+session fix
+noise baseline (main vs main again): 32/35 identical, 3 within tolerance, off: none
+theme-base vs main: 34/35 identical, 1 within tolerance; frames off tolerance (ALL frames): none; intro frames changed: 0 (); page errors none
+GATE B (Original identical to main): PASS

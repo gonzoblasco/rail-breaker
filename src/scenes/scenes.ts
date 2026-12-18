@@ -10,7 +10,7 @@ import { OCOL, fireworks } from '../sim/gameplay.ts';
 import { buildLevel, pathAt } from '../sim/levels.ts';
 import { cam, gs } from '../sim/state.ts';
 import { TAU, clamp, lerp } from '../sim/util.ts';
-import { act, setTheme, showUI } from '../ui/ui.ts';
+import { act, setZoneSky, showUI } from '../ui/ui.ts';
 import { fxRand } from '../sim/rng.ts';
 import { TH, onThemeChange } from '../theme/theme.ts';
 
@@ -87,7 +87,7 @@ export function introTick(dt){if(!IS)return;sceneT+=dt;const t=sceneT;
  const c=$('introCap');if(c){const txt=t<2.8?'The Scrap Gang has barricaded every rail...':t<5.2?'The Critter Express never stops.':t<IN.end-1.2?'Only one runner is fast enough. Clear the way!':'';if(c.textContent!==txt){c.textContent=txt;c.style.animation='none';c.offsetHeight;c.style.animation='';}}
  const tt=$('introTitle');if(tt)tt.style.opacity=t<3.2?1:0;
  if(t>IN.end)act('toMenu');}
-export function startIntro(){gs.W=buildLevel(0);gs.G=null;gs.scene='intro';sceneT=0;gs.parts=[];gs.pops=[];gs.W.marker=null;setTheme();music('menu');
+export function startIntro(){gs.W=buildLevel(0);gs.G=null;gs.scene='intro';sceneT=0;gs.parts=[];gs.pops=[];gs.W.marker=null;setZoneSky();music('menu');
  /* intro staging only (this W is thrown away by toMenu): keep the camera-side strip of the route free of scenery that could hide the action */
  const side=(x,z)=>{let bi=-1,bd=1e9;for(let i=20;i<Math.min(gs.W.pts.length-2,125);i+=2){const q=gs.W.pts[i],d=Math.hypot(q.x-x,q.z-z);if(d<bd){bd=d;bi=i;}}
   if(bi<24||bi>118)return false;const q=gs.W.pts[bi],q2=gs.W.pts[bi+1],dx=q2.x-q.x,dz=q2.z-q.z,k=Math.hypot(dx,dz)||1,l=(x-q.x)*(-dz/k)+(z-q.z)*(dx/k);return l>-4.5&&l<34;};
@@ -101,7 +101,7 @@ export function startIntro(){gs.W=buildLevel(0);gs.G=null;gs.scene='intro';scene
    {a:IN.stepA[0],b:IN.stepA[1],from:P4,to:P5,m:'run',e:'out',hold:tg(84.4)+Math.PI}]}};
  heroX={x:A.x,z:A.z,face:tg(40),tf:tg(40),vx:0,vz:0,anim:0,sq:0,boosting:false,stall:0,swing:-1,commit:0,hop:0};
  showUI('intro');$('hud').style.display='none';}
-export function startEnding(){gs.W=buildLevel(5);gs.G=null;{const e0=pathAt(gs.W,gs.W.len+4);gs.W.pillars=gs.W.pillars.filter(q=>Math.hypot(q.x-e0.x,q.z-e0.z)>34);}gs.scene='ending';sceneT=0;gs.parts=[];setTheme();endS=gs.W.len-95;
+export function startEnding(){gs.W=buildLevel(5);gs.G=null;{const e0=pathAt(gs.W,gs.W.len+4);gs.W.pillars=gs.W.pillars.filter(q=>Math.hypot(q.x-e0.x,q.z-e0.z)>34);}gs.scene='ending';sceneT=0;gs.parts=[];setZoneSky();endS=gs.W.len-95;
  const e=pathAt(gs.W,gs.W.len+4),k=Math.hypot(e.dx,e.dz);const px=-e.dz/k,pz=e.dx/k;
  crit=TH.scene.critters.map((col,i)=>({col,x:e.x+px*(-8+i*2.2),z:e.z+pz*(-8+i*2.2)+8,act:0,ph:i,tx:e.x+px*(-8+i*2.2),tz:e.z+pz*(-8+i*2.2)}));
  heroX={x:e.x-px*7+e.dx/k*6,z:e.z-pz*7+e.dz/k*6,face:Math.atan2(px,pz)+3.14,vx:0,vz:0,anim:0,sq:0,boosting:false,stall:0,swing:-1};

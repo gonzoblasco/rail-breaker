@@ -1,0 +1,232 @@
+[
+ {
+  "name": "C1 options generated from the registry (original + temporary alt, label escaped)",
+  "pass": true,
+  "info": "[[\"original\",\"Original\"],[\"alt\",\"Test Alt <&\\\"\"]]"
+ },
+ {
+  "name": "C1 label \"Visual style\" is a <label for=selStyle>",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "C1 selecting applies at once (no reload): theme alt, CSS --accent changed, same document",
+  "pass": true,
+  "info": "{\"id\":\"alt\",\"reduce\":false,\"accent\":\"#ff00ff\",\"stored\":\"{\\\"style\\\":\\\"alt\\\",\\\"reduceFx\\\":false}\",\"sel\":\"alt\",\"fx\":\"Reduce speed effects: OFF\"}"
+ },
+ {
+  "name": "C1 saved under the single namespaced key",
+  "pass": true,
+  "info": "{\"style\":\"alt\",\"reduceFx\":false}"
+ },
+ {
+  "name": "C1 reload keeps the choice",
+  "pass": true,
+  "info": "{\"id\":\"alt\",\"reduce\":false,\"accent\":\"#ff00ff\",\"stored\":\"{\\\"style\\\":\\\"alt\\\",\\\"reduceFx\\\":false}\",\"sel\":null}"
+ },
+ {
+  "name": "C1 after reload the dropdown shows the saved style",
+  "pass": true,
+  "info": "alt"
+ },
+ {
+  "name": "C1 back to Original also persists",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":false,\"accent\":\"#ffd31a\",\"stored\":\"{\\\"style\\\":\\\"original\\\",\\\"reduceFx\\\":false}\",\"sel\":null}"
+ },
+ {
+  "name": "C1 no page errors",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "C2 17 corrupted values: theme original, toggle default, no page error",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "C2 control: a valid saved value is honoured",
+  "pass": true,
+  "info": "{\"id\":\"alt\",\"reduce\":true,\"accent\":\"#ff00ff\",\"stored\":\"{\\\"style\\\":\\\"alt\\\",\\\"reduceFx\\\":true}\",\"sel\":null}"
+ },
+ {
+  "name": "C2 unknown style id keeps the valid toggle, style original",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":true,\"accent\":\"#ffd31a\",\"stored\":\"{\\\"style\\\":\\\"gone\\\",\\\"reduceFx\\\":true}\",\"sel\":null}"
+ },
+ {
+  "name": "C3 storage getItem+setItem throw: no crash, choice lasts for the session, game still plays",
+  "pass": true,
+  "info": "{\"live\":{\"id\":\"alt\",\"reduce\":true},\"again\":{\"sel\":\"alt\",\"fx\":\"Reduce speed effects: ON\"},\"playing\":\"play\",\"errs\":[]}"
+ },
+ {
+  "name": "C3 storage localStorage getter throws: no crash, choice lasts for the session, game still plays",
+  "pass": true,
+  "info": "{\"live\":{\"id\":\"alt\",\"reduce\":true},\"again\":{\"sel\":\"alt\",\"fx\":\"Reduce speed effects: ON\"},\"playing\":\"play\",\"errs\":[]}"
+ },
+ {
+  "name": "C4 default OFF (no saved value, OS not asking for reduced motion)",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":false,\"accent\":\"#ffd31a\",\"stored\":null,\"sel\":\"original\",\"fx\":\"Reduce speed effects: OFF\"}"
+ },
+ {
+  "name": "C4 click turns it ON in place, saved",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":true,\"accent\":\"#ffd31a\",\"stored\":\"{\\\"style\\\":\\\"original\\\",\\\"reduceFx\\\":true}\",\"sel\":\"original\",\"fx\":\"Reduce speed effects: ON\"}"
+ },
+ {
+  "name": "C4 aria-checked follows",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "C4 saved toggle survives reload",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":true,\"accent\":\"#ffd31a\",\"stored\":\"{\\\"style\\\":\\\"original\\\",\\\"reduceFx\\\":true}\",\"sel\":\"original\",\"fx\":\"Reduce speed effects: ON\"}"
+ },
+ {
+  "name": "C4 turning it OFF persists too",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":false,\"accent\":\"#ffd31a\",\"stored\":\"{\\\"style\\\":\\\"original\\\",\\\"reduceFx\\\":false}\",\"sel\":null}"
+ },
+ {
+  "name": "C4 toggle ON removes the speed streaks (stroke() calls per frame while boosting: OFF vs ON)",
+  "pass": true,
+  "info": "only counting frames where the hero boosts: OFF 24.3 strokes/frame over 40 frames, ON 2.3 over 40"
+ },
+ {
+  "name": "C5 OS reduced-motion + nothing saved: toggle starts ON",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":true,\"accent\":\"#ffd31a\",\"stored\":null,\"sel\":null}"
+ },
+ {
+  "name": "C5 OS reduced-motion + saved OFF: the saved value wins",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":false,\"accent\":\"#ffd31a\",\"stored\":\"{\\\"style\\\":\\\"original\\\",\\\"reduceFx\\\":false}\",\"sel\":null}"
+ },
+ {
+  "name": "C5 no OS preference + nothing saved: OFF",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":false,\"accent\":\"#ffd31a\",\"stored\":null,\"sel\":null}"
+ },
+ {
+  "name": "C6 ?style=alt overrides in the test build and is NOT saved",
+  "pass": true,
+  "info": "{\"id\":\"alt\",\"reduce\":false,\"accent\":\"#ff00ff\",\"stored\":\"{\\\"style\\\":\\\"original\\\",\\\"reduceFx\\\":false}\",\"sel\":null}"
+ },
+ {
+  "name": "C6 ?style=<unknown> is ignored (saved value used)",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":false,\"accent\":\"#ffd31a\",\"stored\":\"{\\\"style\\\":\\\"original\\\",\\\"reduceFx\\\":false}\",\"sel\":null}"
+ },
+ {
+  "name": "C6 production bundle (dist/) has no ?style / __extraThemes code",
+  "pass": true,
+  "info": "files index-xdOYGVmC.js"
+ },
+ {
+  "name": "C6 production single file has no ?style / __extraThemes code",
+  "pass": true,
+  "info": "checked"
+ },
+ {
+  "name": "C6 production run with ?style=alt and window.__extraThemes: only Original, __test undefined, accent unchanged",
+  "pass": true,
+  "info": "{\"opts\":[\"original\"],\"test\":\"undefined\",\"accent\":\"#ffd31a\"}"
+ },
+ {
+  "name": "D keyboard: Tab order is the visual order (Sound, Visual style, Reduce speed effects, Attempt log, ending, Back)",
+  "pass": true,
+  "info": "snd > selStyle > fx > log > ending > toMenu"
+ },
+ {
+  "name": "D keyboard: Shift+Tab goes back to Sound",
+  "pass": true,
+  "info": "snd"
+ },
+ {
+  "name": "D select focused by keyboard",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "D select has a visible focus ring (4px solid, :focus-visible)",
+  "pass": true,
+  "info": "{\"os\":\"solid\",\"ow\":\"4px\",\"oc\":\"rgb(255, 255, 255)\",\"matches\":true}"
+ },
+ {
+  "name": "D select works with the keyboard: ArrowDown changes the style and applies (arrows are not swallowed by the game)",
+  "pass": true,
+  "info": "{\"id\":\"alt\",\"reduce\":false,\"accent\":\"#ff00ff\",\"stored\":\"{\\\"style\\\":\\\"alt\\\",\\\"reduceFx\\\":false}\",\"sel\":\"alt\",\"fx\":\"Reduce speed effects: OFF\"}"
+ },
+ {
+  "name": "D select: ArrowUp back to Original",
+  "pass": true,
+  "info": "original"
+ },
+ {
+  "name": "D toggle focused by keyboard",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "D toggle has a visible focus ring (4px solid, :focus-visible) on top of the usual button highlight",
+  "pass": true,
+  "info": "{\"os\":\"solid\",\"ow\":\"4px\",\"matches\":true}"
+ },
+ {
+  "name": "D toggle with Enter",
+  "pass": true,
+  "info": "{\"id\":\"original\",\"reduce\":true,\"accent\":\"#ffd31a\",\"stored\":\"{\\\"style\\\":\\\"original\\\",\\\"reduceFx\\\":true}\",\"sel\":\"original\",\"fx\":\"Reduce speed effects: ON\"}"
+ },
+ {
+  "name": "D Space behaves the same on the new toggle as on the existing Sound button (same input methods)",
+  "pass": true,
+  "info": "Sound: false, toggle: false"
+ },
+ {
+  "name": "D toggle with the mouse",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "D select with the mouse (selectOption)",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "D Esc goes back to the menu, same as the rest of Settings",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "D no page errors",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "D contrast label \"Visual style\" (white on panel, worst of 2 panel colours over white/black): 10.91:1",
+  "pass": true,
+  "info": "10.91"
+ },
+ {
+  "name": "D contrast select text (navy on its yellow gradient, worst endpoint): 8.96:1",
+  "pass": true,
+  "info": "8.96"
+ },
+ {
+  "name": "D contrast select options list (navy on white popup): 15.54:1",
+  "pass": true,
+  "info": "15.54"
+ },
+ {
+  "name": "D contrast toggle text (navy on its yellow gradient, worst endpoint): 8.96:1",
+  "pass": true,
+  "info": "8.96"
+ },
+ {
+  "name": "D contrast focus ring (white) against the panel (non-text, needs >= 3): 10.91:1",
+  "pass": true,
+  "info": "10.91"
+ }
+]

@@ -5,3 +5,4 @@ dist-single/
 dist-single-test/
 *.log
 .DS_Store
+.build-single-tmp/
