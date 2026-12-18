@@ -1,6 +1,7 @@
 {
   "name": "rail-breaker",
   "private": true,
+  "license": "MIT",
   "version": "0.1.0",
   "type": "module",
   "description": "Rail Breaker: Zone Rush - Vite + TypeScript, simulation separated from rendering, three independent random streams",
