@@ -1,6 +1,8 @@
 # Rail Breaker: Zone Rush
 
-Original Sonic-world-inspired 3D convoy-clearing game (custom WebGL, generated art/audio, original names and logos only).
+Original 3D convoy-clearing game (custom WebGL, generated art/audio, original names and logos only).
+
+**Jugar online / Play online:** https://gonzoblasco.github.io/rail-breaker/
 This tree is **migration step 0 + turn 13** of `evidence/turn10/ARCHITECTURE_PROPOSAL.md`: the same game, a Vite + TypeScript
 project, with the simulation separated from the renderer and, since turn 13, three independent random streams (simulation / effects / audio),
 so a run is reproducible from a seed whatever rendering or audio do (`docs/RNG_SEPARATION.md`). Nothing visible changed on purpose.

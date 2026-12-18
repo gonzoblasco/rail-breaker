@@ -2,7 +2,7 @@
 
 Última actualización: 18/12/2026 (turno 17, Argentina)
 
-Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión de Claude Code "Convoy Breaker Sonic Edition" (ejecuta el código) y la conversación de La Fábrica en claude.ai (decide y envía los prompts). Quien arranca una sesión lee este archivo primero. La historia completa vive en CHANGELOG.md y no se lee entera.
+Una sola fuente de verdad para las dos conversaciones del proyecto: la sesión de Claude Code "Convoy Breaker" (ejecuta el código) y la conversación de La Fábrica en claude.ai (decide y envía los prompts). Quien arranca una sesión lee este archivo primero. La historia completa vive en CHANGELOG.md y no se lee entera.
 
 ## Estado actual
 
