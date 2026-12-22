@@ -18,9 +18,9 @@ so a run is reproducible from a seed whatever rendering or audio do (`docs/RNG_S
 | `npm run build:test` / `build:single-test` | same builds plus `window.__test` hooks for the tests (never in the normal builds) |
 | `npm run typecheck` | `tsc --noEmit` (the `sim/` modules are fully type-checked; legacy renderer/UI files carry `@ts-nocheck`) |
 | `npm run test:bots` | bot battery in Node against the pure simulation, no browser |
-| `npm run test:gates13` | every gate of turn 13 (A legacy, B determinism, C new baseline, D visuals) in one go (`--skip-slow` leaves out the ~40 min of browser replays and pixel sessions); writes `evidence/turn13/GATES13.txt` |
+| `npm run test:gates` (alias `test:gates13`) | **the official runner**: every gate of turn 13 (A legacy, B determinism, C new baseline, D visuals) in one go (`--skip-slow` leaves out the ~40 min of browser replays and pixel sessions); writes to the untracked `.gates/turn13/`, so it never dirties tracked files |
 | `npm run test:determinism` | Gate B in Node: record, replay idle vs busy, per-frame state hash, `Math.random` leak check, negative control |
-| `npm run test:gates` | the turn-12 runner (valid at tag `step0-after-move`; its bot/pixel gates assume the old random sequence) |
+| `npm run test:gates-legacy12` | historical turn-12 runner (`tools/legacy/`): compares against the frozen turn-11 baseline and is expected to fail on bots and pixels |
 
 Test-only URL parameters (test builds or any build): `?seed=N` fixed seeds, `?pin=0.5` every random draw = 0.5, `?legacy=1` old shared-`Math.random` sequence.
 

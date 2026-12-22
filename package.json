@@ -13,8 +13,9 @@
     "build:single": "node tools/build-single.mjs",
     "build:single-test": "node tools/build-single.mjs --test",
     "test:bots": "node tests/bots-node.mjs",
-    "test:gates": "node tests/run-gates.mjs",
+    "test:gates": "node tests/run-gates13.mjs",
     "test:gates13": "node tests/run-gates13.mjs",
+    "test:gates-legacy12": "node tools/legacy/run-gates-turn12.mjs",
     "test:determinism": "node tests/determinism.mjs"
   },
   "devDependencies": {

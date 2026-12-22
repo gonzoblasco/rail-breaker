@@ -6,3 +6,4 @@ dist-single-test/
 *.log
 .DS_Store
 .build-single-tmp/
+.gates/

@@ -1,9 +1,10 @@
+// HISTORICAL (turn 12): compares against the frozen turn-11 baseline (old random sequence, pre-intro-fix captures) and is EXPECTED TO FAIL on bots and pixels since turn 13; use `npm run test:gates` (tests/run-gates13.mjs).
 // One command for every turn-12 gate. Writes evidence/turn12/GATES.txt. Usage: node tests/run-gates.mjs [--skip-pixels]
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-const root = path.resolve(import.meta.dirname, '..');
-const ev = path.join(root, 'evidence/turn12'); fs.mkdirSync(ev, { recursive: true });
+const root = path.resolve(import.meta.dirname, '../..');
+const ev = path.join(root, '.gates/legacy-turn12'); fs.mkdirSync(ev, { recursive: true });   // untracked: running it never dirties evidence/
 const skipPixels = process.argv.includes('--skip-pixels');
 const rows = [];
 function run(name, cmd, args, { expectJsonEqual } = {}) {

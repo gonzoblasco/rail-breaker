@@ -24,7 +24,7 @@ export async function target(name) {
   if (name === 'reference') return { url: 'file://' + path.join(ROOT, 'reference/rail-breaker.single-file.html'), close() {} };
   if (name === 'single-test') return { url: 'file://' + path.join(ROOT, 'dist-single-test/rail-breaker.html'), close() {} };
   if (name.startsWith('single:')) return { url: 'file://' + path.join(ROOT, 'dist-single', name.slice(7)), close() {} };   // e.g. 'single:rail-breaker-main.html'
-  if (name === 'single') return { url: 'file://' + path.join(ROOT, 'dist-single/rail-breaker.html'), close() {} };
+  if (name === 'single') return { url: 'file://' + (process.env.RB_SINGLE_FILE || path.join(ROOT, 'dist-single/rail-breaker.html')), close() {} };   // RB_SINGLE_FILE: set by tests/run-gates13.mjs
   if (name === 'dist-test') return serve(path.join(ROOT, 'dist-test'));
   if (name === 'dist') return serve(path.join(ROOT, 'dist'));
   throw new Error('unknown target ' + name);
