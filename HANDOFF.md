@@ -6,22 +6,20 @@ Una sola fuente de verdad para quien retome el proyecto. La historia vive en CHA
 
 ## Estado actual
 
-- `main` en GitHub (`gonzoblasco/rail-breaker`) = `3e04cf8`, publicada en GitHub Pages: Original + selector de estilo (solo Original) + arreglo de la intro.
-- **Paper diorama** (turnos 18, 19 y 18d) **no está publicado**: vive en la rama `respaldo/paper-turno-18d`. Para retomar: `git fetch origin respaldo/paper-turno-18d && git checkout respaldo/paper-turno-18d`.
-- Medido el 23/12 sobre `596ddcc`: textos de `paper` >= 4,5:1 salvo tres casos de medición (`evidence/turn18d/crops_unreliable.png`); contorno vs piso >= 3,24; obstáculos L/R amarillo y crema; Original sin cambios en 20 pantallas a dos tamaños; selector 46/46; `src/sim` sin diff.
+- `main` en GitHub (`gonzoblasco/rail-breaker`), publicada en GitHub Pages: Original (por defecto) + estilo **Paper diorama** elegible en Settings + arreglo de la intro. Publicado el 23/12 con OK de Gonzalo. La rama `respaldo/paper-turno-18d` queda como copia.
+- Medido el 23/12 sobre `596ddcc`: textos de `paper` >= 4,5:1 salvo tres casos de medición (`evidence/turn18d/crops_unreliable.png`); contorno vs piso >= 3,24; obstáculos L/R amarillo y crema; Original sin cambios en 20 pantallas a dos tamaños; selector 46/46; `src/sim` sin diff. `npm run test:gates` 29/29 sobre `597d891` (corrida completa, 23/12).
 - Los tags de turno eran solo locales y se pierden con la sesión (GitHub rechazaba subirlos con 403).
 
 ## Pendientes abiertos
 
-1. **Probar Paper diorama** (Gonzalo): jugarlo desde `rail-breaker-turn18d.html` (o `npm run build:single` en la rama de respaldo) y decidir si se publica. Publicar = integrar la rama en `main`, lo que despliega en GitHub Pages: requiere su OK.
-2. **Cerrar el turno 18d**: la corrida completa `npm run test:gates` sobre `596ddcc` no terminó (se cerró la sesión; 11 gates pasaban, ninguno fallaba). Correrla (~50 min) y exigir 29/29 antes de publicar.
-3. **Gonzalo juega 10 minutos de punta a punta con audio** y anota fricciones. Es lo único que nadie más puede hacer y no gasta cuota.
-4. **Prueba de oído del audio** (Gonzalo). Sin ella la mezcla no se puede declarar aprobada.
-5. **Resumen de intentos de las zonas 4 a 6** con partidas humanas (Gonzalo).
-6. **Parámetros de URL de test** `?seed`, `?pin`, `?legacy=1` dentro del build del juego: decidir si se quedan o se sacan.
-7. **Hash de reconstrucción limpia** del build de un archivo (`dist-single/rail-breaker-<tag>.html`): no hay uno registrado.
-8. **Prioridad entre proyectos:** decidir si Rail Breaker sigue o pasa a segundo plano frente a Rescue Express (repo aparte). Cambia cuánta cuota se gasta aquí.
-9. **Propuesto, sin decidir:** arreglar la legibilidad del héroe y del aro, y seguir la hoja de ruta visual en pasos chicos en Medio (mundo y objetos, héroe y tren, sensación de velocidad con reducción de efectos, audio y menú).
+1. **Probar Paper diorama publicado** (Gonzalo): elegirlo en Settings y ver si los obstáculos amarillo y crema se distinguen en movimiento.
+2. **Gonzalo juega 10 minutos de punta a punta con audio** y anota fricciones. Es lo único que nadie más puede hacer y no gasta cuota.
+3. **Prueba de oído del audio** (Gonzalo). Sin ella la mezcla no se puede declarar aprobada.
+4. **Resumen de intentos de las zonas 4 a 6** con partidas humanas (Gonzalo).
+5. **Parámetros de URL de test** `?seed`, `?pin`, `?legacy=1` dentro del build del juego: decidir si se quedan o se sacan.
+6. **Hash de reconstrucción limpia** del build de un archivo (`dist-single/rail-breaker-<tag>.html`): no hay uno registrado.
+7. **Prioridad entre proyectos:** decidir si Rail Breaker sigue o pasa a segundo plano frente a Rescue Express (repo aparte). Cambia cuánta cuota se gasta aquí.
+8. **Propuesto, sin decidir:** arreglar la legibilidad del héroe y del aro, y seguir la hoja de ruta visual en pasos chicos en Medio (mundo y objetos, héroe y tren, sensación de velocidad con reducción de efectos, audio y menú).
 
 ## Por confirmar
 
