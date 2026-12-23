@@ -1,0 +1,56 @@
+session original
+session paper
+
+C: {"settings_literal":{"px":3027,"maxDelta":66,"bbox":[0,0,1365,767],"tol":105,"ok":false,"pct":0.29},"control_no_switch":{"px":3026,"maxDelta":66,"bbox":[0,0,1365,767],"tol":105,"ok":false,"pct":0.29},"F1_vs_control":{"px":1,"maxDelta":2,"bbox":[417,135,417,135],"tol":105,"ok":true,"pct":0},"differs":"77.04%","reloadPaper":{"state":{"id":"paper","accent":"#C42F22","select":"paper"},"frame_vs_paper_before_reload":{"px":0,"maxDelta":0,"bbox":null,"tol":105,"ok":true,"pct":0}},"reloadOriginal":{"state":{"id":"original","accent":"#ffd31a","select":"original"},"frame_vs_original":{"px":0,"maxDelta":0,"bbox":null,"tol":105,"ok":true,"pct":0}},"play":{"F1_vs_F0":{"px":2,"maxDelta":5,"bbox":[14,19,14,667],"tol":105,"ok":true,"pct":0},"P_vs_F0":{"px":888705,"maxDelta":247,"bbox":[0,0,1365,767],"tol":105,"ok":false,"pct":84.71}}}
+E: all zone() identical on repeated calls: true
+D outline vs floor (paper):
+  zone 1 Sunny Meadow: outline #5A3B28 px-in-frame 16421  ground #9ccf96(5.63) #a8d8a0(6.21)  min 5.63
+  zone 2 Coral Coast: outline #5A3B28 px-in-frame 13481  ground #f0d38d(6.89) #f9e2a2(7.86)  min 6.89
+  zone 3 Neon Speedway: outline #5A3B28 px-in-frame 11669  ground #9b95ae(3.49) #9590a1(3.24)  min 3.24
+  zone 4 Crystal Caverns: outline #5A3B28 px-in-frame 13664  ground #a5b4b7(4.69) #a0abad(4.27)  min 4.27
+  zone 5 Cloud Citadel: outline #5A3B28 px-in-frame 17198  ground #f7f7f6(9.37) #e3eaf6(8.31)  min 8.31
+  zone 6 Scrap Foundry: outline #5A3B28 px-in-frame 15526  ground #a59889(3.56) #aea091(3.94)  min 3.56
+D text contrast (original), elements below 4.5:
+  menu: 6 texts, min 4.57
+  settings: 7 texts, min 5.09
+  levels: 21 texts, min 1.49  LOW: "–" #666677 on #313548 = 2.15; "Neon Speedway" #ffffff on #cfd4de = 1.49
+  how: 43 texts, min 7.16
+  log: 21 texts, min 4.95
+  z1_grace: 22 texts, min 8.38
+  z1_run: 22 texts, min 8.93
+  pause: 26 texts, min 5.09
+  z2_grace: 16 texts, min 8.02
+  z2_run: 16 texts, min 8.02
+  z3_grace: 16 texts, min 9.85
+  z3_run: 16 texts, min 9.77
+  z4_grace: 16 texts, min 10.19
+  z4_run: 16 texts, min 9.93
+  z5_grace: 16 texts, min 7.01
+  z5_run: 18 texts, min 1.16  LOW: "GO!" #ffd31a on #dae7ff = 1.16
+  z6_grace: 16 texts, min 9.98
+  z6_run: 17 texts, min 7.29
+  result: 20 texts, min 5.09
+  fail: 7 texts, min 4.38  LOW: "THE CONVOY CRASHED!" #ff3b30 on #0b1e5b = 4.38
+D text contrast (paper), elements below 4.5:
+  menu: 6 texts, min 2.99  LOW: "ZONE RUSH" #3b2a1e on #d93a2f = 2.99; "Start" #5a3b28 on #bda547 = 4.13
+  settings: 7 texts, min 1.53  LOW: "Sound: ON" #5a3b28 on #6e5b2e = 1.53; "Back" #3b2a1e on #cf3127 = 2.68
+  levels: 21 texts, min 1.67  LOW: "–" #666677 on #464553 = 1.67; "Back" #3b2a1e on #c1251c = 2.31
+  how: 43 texts, min 1.36  LOW: "W" #5a3b28 on #3b2a1e = 1.36; "A" #5a3b28 on #3b2a1e = 1.36; "S" #5a3b28 on #3b2a1e = 1.36; "D" #5a3b28 on #3b2a1e = 1.36; "LEFT CLICK" #5a3b28 on #3b2a1e = 1.36; "SPACE" #5a3b28 on #3b2a1e = 1.36; "E" #5a3b28 on #3b2a1e = 1.36; "ESC" #5a3b28 on #3b2a1e = 1.36; "Back" #5a3b28 on #bda547 = 4.13
+  log: 21 texts, min 1.65  LOW: "Copy as text" #5a3b28 on #746030 = 1.65; "Back" #3b2a1e on #d23329 = 2.76
+  z1_grace: 22 texts, min 1.1  LOW: "W" #5a3b28 on #3b2a1e = 1.36; "A" #5a3b28 on #3b2a1e = 1.36; "S" #5a3b28 on #3b2a1e = 1.36; "D" #5a3b28 on #3b2a1e = 1.36; "ESC" #5a3b28 on #463a2b = 1.1
+  z1_run: 22 texts, min 1.19  LOW: "W" #5a3b28 on #3b2a1e = 1.36; "A" #5a3b28 on #3b2a1e = 1.36; "S" #5a3b28 on #3b2a1e = 1.36; "D" #5a3b28 on #3b2a1e = 1.36; "ESC" #5a3b28 on #393822 = 1.19
+  pause: 26 texts, min 1.11  LOW: "W" #5a3b28 on #3b2a1e = 1.36; "A" #5a3b28 on #3b2a1e = 1.36; "S" #5a3b28 on #3b2a1e = 1.36; "D" #5a3b28 on #3b2a1e = 1.36; "ESC" #5a3b28 on #443a2a = 1.11; "Resume" #5a3b28 on #6e5b2e = 1.53; "Back to main menu" #3b2a1e on #cf3127 = 2.68
+  z2_grace: 16 texts, min 1.05  LOW: "ESC" #5a3b28 on #4e3b2b = 1.05
+  z2_run: 16 texts, min 1.07  LOW: "ESC" #5a3b28 on #4d3a29 = 1.07
+  z3_grace: 16 texts, min 1.19  LOW: "ESC" #5a3b28 on #44332b = 1.19
+  z3_run: 16 texts, min 1.18  LOW: "ESC" #5a3b28 on #44342c = 1.18
+  z4_grace: 16 texts, min 1.15  LOW: "ESC" #5a3b28 on #45362c = 1.15
+  z4_run: 16 texts, min 1.14  LOW: "ESC" #5a3b28 on #45372d = 1.14
+  z5_grace: 16 texts, min 1.01  LOW: "ESC" #5a3b28 on #4e3e33 = 1.01
+  z5_run: 18 texts, min 1.04  LOW: "ESC" #5a3b28 on #4c3c33 = 1.04
+  z6_grace: 16 texts, min 1.16  LOW: "ESC" #5a3b28 on #463529 = 1.16
+  z6_run: 17 texts, min 1.18  LOW: "GO!" #c42f22 on #a6998a = 2; "ESC" #5a3b28 on #453428 = 1.18
+  result: 20 texts, min 1.53  LOW: "★" #5a3b28 on #e0965c = 4.15; "★" #5a3b28 on #e2995f = 4.28; "Next level" #5a3b28 on #6e5b2e = 1.53; "Back to main menu" #3b2a1e on #cf3127 = 2.68
+  fail: 7 texts, min 2.71  LOW: "THE CONVOY CRASHED!" #ff3b30 on #fff4dc = 3.25; "Retry" #5a3b28 on #bda547 = 4.13; "Back to main menu" #3b2a1e on #d03228 = 2.71
+page errors: {"original":[],"paper":[]}
+EXIT 0

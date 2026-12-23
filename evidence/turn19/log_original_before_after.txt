@@ -1,0 +1,2 @@
+800x450: 20 Original screens, 17 identical files, 3 more within tolerance (<=36px, d32), outside: none
+1366x768: 20 Original screens, 19 identical files, 1 more within tolerance (<=105px, d32), outside: none

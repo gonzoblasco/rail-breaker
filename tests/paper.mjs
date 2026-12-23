@@ -19,6 +19,7 @@ const gatherTexts = () => {   // visible text nodes with their tight rectangle a
     const t = n.textContent.trim(); const e = n.parentElement; if (!t || !e || ['SCRIPT', 'STYLE', 'OPTION', 'TEXTAREA', 'SELECT'].includes(e.tagName)) continue;
     let hidden = false; for (let a = e; a; a = a.parentElement) { const c = getComputedStyle(a); if (c.display === 'none' || c.visibility === 'hidden' || +c.opacity === 0) { hidden = true; break; } } if (hidden) continue;
     const r = document.createRange(); r.selectNodeContents(n); const q = r.getBoundingClientRect(); if (q.width < 2 || q.height < 2) continue;
+    { const st = document.createElement('style'); st.textContent = '*{pointer-events:auto!important}#ui,#hud,#fx,#flash,canvas{pointer-events:none!important}'; document.head.appendChild(st); const top = document.elementFromPoint(q.x + q.width / 2, q.y + q.height / 2); st.remove(); if (top && top !== e && !e.contains(top) && !top.contains(e)) continue; }   // covered by another element: not visible
     const cs = getComputedStyle(e); const m = cs.color.match(/[\d.]+/g).map(Number); res.push({ t: t.slice(0, 36), x: q.x, y: q.y, w: q.width, h: q.height, c: [m[0], m[1], m[2]], a: m[3] === undefined ? 1 : m[3], fs: parseFloat(cs.fontSize), tag: e.tagName.toLowerCase() + (e.className ? '.' + String(e.className).split(' ')[0] : '') });
   } return res;
 };
@@ -43,7 +44,9 @@ async function session(style) {
   for (let i = 0; i < 16 && (await d.sceneIs('intro')); i++) await d.adv(60);
   await d.dbg("window.__dbg.act('toMenu')"); await d.adv(40); await snap('menu');
   await d.dbg("window.__dbg.act('settings')"); await d.adv(5); await snap('settings');
-  await d.dbg("window.__dbg.act('toMenu')"); await d.adv(5); await d.dbg("window.__dbg.act('levels')"); await d.adv(20); await snap('levels');
+  await d.dbg("window.__dbg.act('toMenu')"); await d.adv(5); await d.dbg("window.__dbg.act('start')"); await d.adv(20); await snap('levels');
+  await d.dbg("window.__dbg.act('toMenu')"); await d.adv(5); await d.dbg("window.__dbg.act('how')"); await d.adv(5); await snap('how');
+  await d.dbg("window.__dbg.act('toMenu')"); await d.adv(5); await d.dbg("window.__dbg.act('log')"); await d.adv(5); await snap('log');
   for (let i = 0; i < 6; i++) {
     await d.dbg("window.__dbg.act('toMenu')"); await d.adv(30); await d.dbg(`window.__dbg.act('play',${i})`); await d.adv(90); await snap(`z${i + 1}_grace`);
     await d.key('KeyD', true); await d.adv(70); await d.key('KeyD', false); await snap(`z${i + 1}_run`);
@@ -51,6 +54,7 @@ async function session(style) {
     if (i === 0) { await d.key('Escape', true); await d.key('Escape', false); await d.adv(10); await snap('pause'); await d.key('Escape', true); await d.key('Escape', false); await d.adv(10); }
   }
   await d.dbg("window.__dbg.act('play',0)"); await d.adv(30); await d.dbg('window.__dbg.winLevel()'); let g = 0; while (!(await d.sceneIs('result')) && g++ < 30) await d.adv(30); await d.adv(10); await snap('result');
+  await d.dbg("window.__dbg.act('toMenu')"); await d.adv(30); await d.dbg("window.__dbg.act('play',0)"); g = 0; while (!(await d.sceneIs('fail')) && g++ < 80) await d.adv(60); await d.adv(10); await snap('fail');
   const th = await p.evaluate(() => ({ id: window.__test.theme.id, outline: window.__test.theme.fx.outlineColor, ow: window.__test.theme.fx.outlineWidth }));
   await p.close(); return { frames, errs, zones, th };
 }
@@ -90,7 +94,7 @@ const sheet = await dp.evaluate(async ([pairs, W, H]) => {
   const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = 'data:image/png;base64,' + s; });
   const out = {}; const imgs = await Promise.all(pairs.map(async ([n, a, b]) => [n, await load(a), await load(b)]));
   for (const [n, a, b] of imgs) { const c = document.createElement('canvas'); c.width = a.width * 2 + 12; c.height = a.height + 26; const x = c.getContext('2d'); x.fillStyle = '#222'; x.fillRect(0, 0, c.width, c.height); x.drawImage(a, 0, 26); x.drawImage(b, a.width + 12, 26); x.fillStyle = '#fff'; x.font = 'bold 16px sans-serif'; x.fillText('Original  -  ' + n, 8, 18); x.fillText('Paper diorama  -  ' + n, a.width + 20, 18); out[n] = c.toDataURL('image/png').split(',')[1]; }
-  const order = ['z1_run', 'z2_run', 'z3_run', 'z4_run', 'z5_run', 'z6_run', 'menu', 'settings', 'pause', 'result']; const cw = Math.round(W * .5), ch = Math.round(H * .5), cols = 2, rows = Math.ceil(order.length / cols);
+  const order = ['levels', 'how', 'log', 'fail', 'z1_run', 'z2_run', 'z3_run', 'z4_run', 'z5_run', 'z6_run', 'menu', 'settings', 'pause', 'result']; const cw = Math.round(W * .5), ch = Math.round(H * .5), cols = 2, rows = Math.ceil(order.length / cols);
   const c = document.createElement('canvas'); c.width = cols * (cw * 2 + 20) + 10; c.height = rows * (ch + 32) + 10; const x = c.getContext('2d'); x.fillStyle = '#222'; x.fillRect(0, 0, c.width, c.height); x.font = 'bold 14px sans-serif';
   order.forEach((n, i) => { const f = imgs.find(q => q[0] === n); if (!f) return; const ox = 10 + (i % cols) * (cw * 2 + 20), oy = 10 + Math.floor(i / cols) * (ch + 32); x.fillStyle = '#fff'; x.fillText(n + ':  Original (left)  |  Paper diorama (right)', ox, oy + 14); x.drawImage(f[1], ox, oy + 20, cw, ch); x.drawImage(f[2], ox + cw + 6, oy + 20, cw, ch); });
   out.__overview = c.toDataURL('image/png').split(',')[1]; return out;

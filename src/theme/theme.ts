@@ -66,6 +66,8 @@ const original = {
     '--gem-off': '#555', '--gem-pink': '#ff5ae0', '--gem-purple': '#a020f0', '--log-bg': '#081646',
     '--f-body': '"Trebuchet MS","Arial Black",Verdana,sans-serif', '--f-button': '"Trebuchet MS",sans-serif', '--f-display': 'Impact,sans-serif',
     '--f-display-bare': 'Impact', '--f-display-arial': 'Impact,"Arial Black",sans-serif', '--f-mono': 'monospace', '--f-sans': 'sans-serif',
+    // turn 19: pairs that used to reuse --text / --navy; here they hold exactly those colours, so Original is unchanged
+    '--kbd-bg': '#fff', '--kbd-fg': '#0b1e5b', '--focus-top': '#fff', '--on-red': '#fff', '--title-stroke': '#0b1e5b', '--medal-ink': '#0b1e5b',
     '--r-box': '8px', '--r-chip': '6px', '--r-key': '4px', '--r-bar': '9px', '--r-round': '50%', '--r-tiny': '3px', '--r-panel': '10px',
   } as Record<string, string>,
 };
@@ -113,6 +115,11 @@ const paper: Theme = {
     '--accent': '#C42F22', '--boost-a': '#C42F22', '--boost-b': '#C42F22',
     '--track-a': '#E8DCC8', '--track-b': '#E8DCC8',
     '--r-panel': '18px',
+    // turn 19 (readability, every text >= 4.5:1): dark letters on light surfaces, cream letters on darker reds
+    '--kbd-bg': '#E8DCC8', '--kbd-fg': '#3B2A1E', '--kbd-edge': '#5A3B28',
+    '--focus-top': PAPER_CREAM, '--title-stroke': PAPER_CREAM,
+    '--on-red': PAPER_CREAM, '--red-sub': '#C42F22', '--red-dark': '#8F1F16', '--danger': '#C42F22', '--new-text': PAPER_CREAM,
+    '--medal-ink': '#3B2A1E', '--medal-bronze-b': '#D9924F', '--medal-none': '#E8DCC8', '--medal-none-edge': '#5A3B28',
   },
 };
 
