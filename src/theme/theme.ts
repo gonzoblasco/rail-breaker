@@ -106,7 +106,7 @@ const paper: Theme = {
     loco: { ...original.train.loco, body: '#E8503A', roof: '#D9442F' },
     car: { ...original.train.car, odd: '#D9442F', even: '#D9442F', roof: '#D9442F', window: PAPER_CREAM },
   },
-  fx: { ...original.fx, outlineColor: '#5A3B28', outlineWidth: .20 },
+  fx: { ...original.fx, outlineColor: '#5A3B28', outlineWidth: .16 },   // must stay < .20: at .20 the outline bottom (y = -width/2) lands on the floor top (y = -.1) and flickers
   css: {
     ...original.css,
     '--panel-a': PAPER_CREAM, '--panel-b': PAPER_CREAM,
