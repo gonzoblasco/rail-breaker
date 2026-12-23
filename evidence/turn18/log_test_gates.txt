@@ -1,0 +1,35 @@
+
+> rail-breaker@0.1.0 test:gates
+> node tests/run-gates13.mjs
+
+PASS typecheck  (0s)
+PASS no missing names/imports in legacy modules  (0s)
+PASS build  (0s)
+PASS build test  (1s)
+PASS build single-file  (1s)
+PASS build single-file (test hooks)  (1s)
+PASS A1 legacy bots in Node == turn-11 JSON  (7s)
+PASS A2 legacy bots in browser (dist-test) == turn-11 JSON  (11s)
+PASS A2 legacy bots in browser (single-test) == turn-11 JSON  (10s)
+PASS A3 legacy flow 17/17 (dist-test)  (60s)
+PASS A3 legacy flow 17/17 (single-test)  (60s)
+PASS A4 legacy switch: 35 frames (intro vs approved intro, rest vs frozen original)  (305s)
+PASS A4 negative control: intro vs frozen original must FAIL on all intro frames  (220s)
+PASS B determinism in Node (idle vs busy, per-frame hash, leak, negative control)  (20s)
+PASS B determinism in browser (dist-test, real frames)  (401s)
+PASS B determinism in browser (single-test, real frames)  (400s)
+PASS C bots in Node == committed baseline evidence/turn13/bots_new_node.json (byte-identical)  (8s)
+PASS C bands (Node)  (0s)
+PASS C bots in browser (dist-test), new baseline == Node  (12s)
+PASS C bands (dist-test)  (0s)
+PASS C bots in browser (single-test), new baseline == Node  (13s)
+PASS C bands (single-test)  (0s)
+PASS D flow 17/17, new streams (dist-test)  (60s)
+PASS D flow 17/17, new streams (single-test)  (60s)
+PASS D smoke, normal build (dist)  (6s)
+PASS D smoke, normal build (single)  (6s)
+PASS D contact sheets + pinned-random experiment (800x450)  (705s)
+PASS D contact sheets + pinned-random experiment (1366x768)  (1232s)
+PASS D negative control (800x450): intro vs frozen original must FAIL on all intro frames  (602s)
+29/29 gates passed
+EXIT 0
