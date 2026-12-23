@@ -1,0 +1,39 @@
+session before reference 
+session before2 reference 
+session after1 dist-test ?seed=1
+session after2 dist-test ?seed=2
+session after3 dist-test ?seed=3
+session pinBefore reference 
+session pinAfter dist-test ?pin=0.5
+session pinIntroRef reference-intro ?pin=0.5
+1366x768: 8/35 frames byte-identical before vs after; 27 differ; 16 with unexplained pixels
+  intro_00         UNEXPLAINED        141582px (13.496%) noise 0 random 0 unexplained 141582 {"scene":"intro","shake":0,"parts":1,"pops":0,"rubble":0}
+  intro_01         UNEXPLAINED        148599px (14.165%) noise 0 random 0 unexplained 148599 {"scene":"intro","shake":0,"parts":51,"pops":0,"rubble":0}
+  intro_02         UNEXPLAINED        290166px (27.659%) noise 0 random 0 unexplained 290166 {"scene":"intro","shake":0,"parts":45,"pops":0,"rubble":0}
+  intro_03         UNEXPLAINED        388625px (37.044%) noise 0 random 0 unexplained 388625 {"scene":"intro","shake":0,"parts":50,"pops":0,"rubble":0}
+  intro_04         UNEXPLAINED        364681px (34.762%) noise 0 random 0 unexplained 364681 {"scene":"intro","shake":0,"parts":46,"pops":0,"rubble":0}
+  intro_05         UNEXPLAINED        22640px (2.158%) noise 0 random 9228 unexplained 16154 {"scene":"intro","shake":0,"parts":71,"pops":0,"rubble":0}
+  intro_06         UNEXPLAINED        416947px (39.744%) noise 0 random 37669 unexplained 326397 {"scene":"intro","shake":0,"parts":107,"pops":1,"rubble":0}
+  intro_07         UNEXPLAINED        398283px (37.965%) noise 0 random 49532 unexplained 306026 {"scene":"intro","shake":0,"parts":112,"pops":0,"rubble":0}
+  intro_08         random/noise only  296364px (28.25%) noise 0 random 195586 unexplained 0 {"scene":"intro","shake":0.08,"parts":81,"pops":1,"rubble":0}
+  intro_09         UNEXPLAINED        509323px (48.549%) noise 0 random 464268 unexplained 45 {"scene":"intro","shake":0.62,"parts":141,"pops":2,"rubble":0}
+  intro_10         UNEXPLAINED        342360px (32.634%) noise 0 random 21967 unexplained 275096 {"scene":"intro","shake":0,"parts":82,"pops":0,"rubble":0}
+  intro_11         UNEXPLAINED        248968px (23.732%) noise 0 random 12412 unexplained 224313 {"scene":"intro","shake":0,"parts":64,"pops":0,"rubble":0}
+  intro_12         UNEXPLAINED        254852px (24.293%) noise 0 random 17801 unexplained 218845 {"scene":"intro","shake":0,"parts":48,"pops":0,"rubble":0}
+  intro_13         UNEXPLAINED        318517px (30.361%) noise 0 random 21424 unexplained 280647 {"scene":"intro","shake":0,"parts":41,"pops":0,"rubble":0}
+  intro_14         UNEXPLAINED        107125px (10.211%) noise 0 random 22023 unexplained 87325 {"scene":"intro","shake":0,"parts":50,"pops":0,"rubble":0}
+  z1_run_right     random/noise only  222px (0.021%) noise 0 random 171 unexplained 0 {"scene":"play","shake":0,"parts":28,"pops":0,"rubble":0}
+  z1_swing         random/noise only  125px (0.012%) noise 0 random 166 unexplained 0 {"scene":"play","shake":0,"parts":27,"pops":0,"rubble":0}
+  z1_convoy_closer UNEXPLAINED        114844px (10.947%) noise 0 random 161592 unexplained 4331 {"scene":"play","shake":0,"parts":127,"pops":0,"rubble":0}
+  fail_screen      UNEXPLAINED        7365px (0.702%) noise 0 random 8598 unexplained 1258 {"scene":"fail","shake":0,"parts":61,"pops":0,"rubble":0}
+  win_clear        random/noise only  4191px (0.399%) noise 0 random 5112 unexplained 0 {"scene":"play","shake":0,"parts":221,"pops":0,"rubble":0}
+  win_late         random/noise only  225px (0.021%) noise 0 random 380 unexplained 0 {"scene":"result","shake":0,"parts":105,"pops":0,"rubble":0}
+  result           random/noise only  99px (0.009%) noise 0 random 127 unexplained 0 {"scene":"result","shake":0,"parts":95,"pops":0,"rubble":0}
+  ending_2         random/noise only  1314px (0.125%) noise 0 random 1819 unexplained 0 {"scene":"ending","shake":0,"parts":51,"pops":0,"rubble":0}
+  ending_3         random/noise only  3938px (0.375%) noise 0 random 6439 unexplained 0 {"scene":"ending","shake":0,"parts":50,"pops":0,"rubble":0}
+  ending_4         random/noise only  1228px (0.117%) noise 0 random 1664 unexplained 0 {"scene":"ending","shake":0,"parts":48,"pops":0,"rubble":0}
+  ending_5         random/noise only  1040px (0.099%) noise 0 random 1446 unexplained 0 {"scene":"ending","shake":0,"parts":97,"pops":0,"rubble":0}
+  ending_6         random/noise only  1181px (0.113%) noise 0 random 1504 unexplained 0 {"scene":"ending","shake":0,"parts":264,"pops":0,"rubble":0}
+pinned experiment (all random draws = 0.5, both builds): 35/35 byte-identical  => PASS
+D by group (intro vs the approved intro, rest vs the frozen original): intro 15/15 ok, non-intro 20/20 ok
+EXIT 0

@@ -21,6 +21,7 @@ export function serve(dir) {
 
 /** where a "target" lives: 'dist-test' (http), 'single-test' (file://), or 'reference' (the frozen single-file original, file://) */
 export async function target(name) {
+  if (name === 'reference-intro') return { url: 'file://' + path.join(ROOT, 'reference/rail-breaker.intro-merged.html'), close() {} };   // the APPROVED intro (tag intro-merged, see reference/SOURCE.md): reference for the intro_* frames
   if (name === 'reference') return { url: 'file://' + path.join(ROOT, 'reference/rail-breaker.single-file.html'), close() {} };
   if (name === 'single-test') return { url: 'file://' + path.join(ROOT, 'dist-single-test/rail-breaker.html'), close() {} };
   if (name.startsWith('single:')) return { url: 'file://' + path.join(ROOT, 'dist-single', name.slice(7)), close() {} };   // e.g. 'single:rail-breaker-main.html'

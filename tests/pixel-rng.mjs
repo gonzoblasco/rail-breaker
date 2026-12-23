@@ -46,25 +46,36 @@ async function session(url, pin = false) {
 }
 
 const runs = {};
+// Turn 18c: the 15 intro_* frames are compared against the APPROVED intro (reference/rail-breaker.intro-merged.html, tag intro-merged), opened with the same URL parameters as the build under test.
+// The other 20 frames keep comparing against the frozen original. The bar is unchanged (byte-identical, or <= 0.01% of pixels off by <= 32/255).
+// --control (negative control, gate B): the intro frames are compared against the FROZEN original instead (pre-fix); exits 0 only if ALL intro frames FAIL, proving the gate can see a changed intro.
+const CONTROL = process.argv.includes('--control'), INTRO_REF = CONTROL ? 'reference' : 'reference-intro';
+const isIntro = name => /^intro_/.test(name);
+const group = (rows, ok) => { const g = { intro: { n: 0, bad: 0 }, other: { n: 0, bad: 0 } }; for (const r of rows) { const k = isIntro(r.name) ? g.intro : g.other; k.n++; if (!ok(r)) k.bad++; } return `intro ${g.intro.n - g.intro.bad}/${g.intro.n} ok, non-intro ${g.other.n - g.other.bad}/${g.other.n} ok`; };
 if (process.argv.includes('--legacy')) {   // Gate A4: with the legacy switch on, the new build must draw exactly like the original -> same pixels (up to rasteriser noise)
   async function once(name, tgt, q) { const T = await target(tgt); const url = T.url + (T.url.startsWith('http') ? 'index.html' : '') + q; console.log('session', name, tgt, q); runs[name] = await session(url, false); T.close(); }
   await once('before', 'reference', ''); await once('before2', 'reference', ''); await once('legacy', 'dist-test', '?legacy=1');
+  if (!CONTROL) await once('introRef', 'reference-intro', '?legacy=1');   // the approved intro, same ?legacy=1 as the build under test
   const dc2 = await chromium.launch(LAUNCH); const dp2 = await dc2.newPage(); const TOL2 = Math.round(W * H * 0.0001);
   const pd = (a, b) => dp2.evaluate(async ([A, B]) => { const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = 'data:image/png;base64,' + s; }); const [ia, ib] = await Promise.all([load(A), load(B)]); const g = i => { const c = document.createElement('canvas'); c.width = i.width; c.height = i.height; const x = c.getContext('2d'); x.drawImage(i, 0, 0); return x.getImageData(0, 0, i.width, i.height).data; }; const da = g(ia), db = g(ib); let n = 0, mx = 0; for (let k = 0; k < da.length; k += 4) { const d = Math.max(Math.abs(da[k] - db[k]), Math.abs(da[k + 1] - db[k + 1]), Math.abs(da[k + 2] - db[k + 2])); if (d) { n++; if (d > mx) mx = d; } } return { px: n, maxDelta: mx }; }, [a.toString('base64'), b.toString('base64')]);
-  let exact = 0, tol = 0, bad = []; const nz = [];
+  let exact = 0, tol = 0, bad = []; const nz = [], res = [];
   for (let i = 0; i < runs.before.frames.length; i++) {
-    const a = runs.before.frames[i].buf, b = runs.legacy.frames[i].buf, c = runs.before2.frames[i].buf; const nm = runs.before.frames[i].name;
-    if (a.equals(b)) { exact++; continue; }
+    const nm = runs.before.frames[i].name; const a = (isIntro(nm) && !CONTROL ? runs.introRef : runs.before).frames[i].buf, b = runs.legacy.frames[i].buf, c = runs.before2.frames[i].buf;
+    if (a.equals(b)) { exact++; res.push({ name: nm, ok: true }); continue; }
     const d = await pd(a, b), base = a.equals(c) ? { px: 0 } : await pd(a, c); nz.push(`${nm} ${d.px}px d${d.maxDelta} (original-vs-original ${base.px}px)`);
-    if (d.px <= TOL2 && d.maxDelta <= 32) tol++; else bad.push(nm + ' ' + d.px + 'px d' + d.maxDelta);
+    const okF = d.px <= TOL2 && d.maxDelta <= 32; res.push({ name: nm, ok: okF }); if (okF) tol++; else bad.push(nm + ' ' + d.px + 'px d' + d.maxDelta);
   }
   console.log(`legacy switch ON vs original, ${W}x${H}: ${exact}/${runs.before.frames.length} byte-identical, ${tol} more within tolerance (<=${TOL2}px, delta<=32)` + (nz.length ? ': ' + nz.join('; ') : '') + (bad.length ? '\nFAIL: ' + bad.join(', ') : '') + '; page errors ' + (runs.legacy.errs.length || 'none'));
+  const introRes = res.filter(r => isIntro(r.name)), introAllFail = introRes.length > 0 && introRes.every(r => !r.ok);
+  console.log(`A4 by group (${CONTROL ? 'CONTROL: intro vs the FROZEN original' : 'intro vs the approved intro, rest vs the frozen original'}): ${group(res, r => r.ok)}`);
+  if (CONTROL) { console.log(`A4 negative control: ${introRes.filter(r => !r.ok).length}/${introRes.length} intro frames fail against the frozen original => ${introAllFail ? 'PASS (the gate detects the changed intro)' : 'FAIL (the gate would NOT detect it)'}`); await dc2.close(); process.exit(introAllFail ? 0 : 1); }
   await dc2.close(); process.exit(bad.length || runs.legacy.errs.length ? 1 : 0);
 }
 const plan = [['before', 'reference', '', false], ['before2', 'reference', '', false], ['after1', 'dist-test', '?seed=1', false], ['after2', 'dist-test', '?seed=2', false], ['after3', 'dist-test', '?seed=3', false],
   ['pinBefore', 'reference', '', true], ['pinAfter', 'dist-test', '?pin=0.5', true]];
 async function run(name, tgt, q, pin) { const T = await target(tgt); const url = T.url + (T.url.startsWith('http') ? 'index.html' : '') + q; console.log('session', name, tgt, q); runs[name] = await session(url, pin); T.close(); }
 for (const [name, tgt, q, pin] of plan) await run(name, tgt, q, pin);
+if (!CONTROL) await run('pinIntroRef', 'reference-intro', '?pin=0.5', true);   // the approved intro under the same pinned procedure and ?pin=0.5 as the build under test
 const dc = await chromium.launch(LAUNCH); const dp = await dc.newPage();
 // analysis in the page: pixel masks from the PNG bytes
 const analyse = (set) => dp.evaluate(async (S) => {
@@ -110,7 +121,7 @@ const pixelDiff = (a, b) => dp.evaluate(async ([A, B]) => {
   const [ia, ib] = await Promise.all([load(A), load(B)]); const g = i => { const c = document.createElement('canvas'); c.width = i.width; c.height = i.height; const x = c.getContext('2d'); x.drawImage(i, 0, 0); return x.getImageData(0, 0, i.width, i.height).data; };
   const da = g(ia), db = g(ib); let n = 0, mx = 0; for (let k = 0; k < da.length; k += 4) { const d = Math.max(Math.abs(da[k] - db[k]), Math.abs(da[k + 1] - db[k + 1]), Math.abs(da[k + 2] - db[k + 2])); if (d) { n++; if (d > mx) mx = d; } } return { px: n, maxDelta: mx }; }, [a.toString('base64'), b.toString('base64')]);
 for (let i = 0; i < names.length; i++) {
-  const a = runs.pinBefore.frames[i].buf, b = runs.pinAfter.frames[i].buf;
+  const a = (isIntro(names[i]) && !CONTROL ? runs.pinIntroRef : runs.pinBefore).frames[i].buf, b = runs.pinAfter.frames[i].buf;
   if (a.equals(b)) { pinRows.push({ frame: names[i], px: 0, maxDelta: 0 }); continue; }
   pinRows.push({ frame: names[i], ...(await pixelDiff(a, b)) });
 }
@@ -118,7 +129,7 @@ const TOL = Math.round(W * H * 0.0001);
 let pinExact = pinRows.filter(r => r.px === 0).length; const pinOff = pinRows.filter(r => r.px > 0);
 if (pinOff.length) { await run('pinBefore2', 'reference', '', true); }   // baseline: how much does the ORIGINAL differ from itself under the same pinned procedure
 const pinNoise = pinOff.length ? await Promise.all(names.map(async (n, i) => { const a = runs.pinBefore.frames[i].buf, b = runs.pinBefore2.frames[i].buf; return a.equals(b) ? { px: 0, maxDelta: 0 } : pixelDiff(a, b); })) : [];
-for (const r of pinOff) { const i = names.indexOf(r.frame); r.baselineNoisePx = pinNoise[i].px; r.ok = r.px <= TOL && r.maxDelta <= 32; if (!r.ok) pinBad++; }
+for (const r of pinOff) { const i = names.indexOf(r.frame); r.baselineNoisePx = isIntro(r.frame) && !CONTROL ? 'n/a' : pinNoise[i].px; r.ok = r.px <= TOL && r.maxDelta <= 32; if (!r.ok) pinBad++; }
 
 // contact sheets: before | after, 3 pairs per row, red frame label = differs
 const sheet = await dp.evaluate(async ({ pairs, cols, cw }) => {
@@ -137,4 +148,7 @@ fs.writeFileSync(path.join(outDir, 'report.json'), JSON.stringify(report, null, 
 console.log(`${W}x${H}: ${identical}/${names.length} frames byte-identical before vs after; ${differing} differ; ${unexplainedFrames} with unexplained pixels`);
 for (const r of rows) if (r.status !== 'identical') console.log('  ' + r.frame.padEnd(16), r.status.padEnd(18), r.differingPixels + 'px (' + r.pctOfFrame + '%)', 'noise ' + r.originalNoisePx, 'random ' + r.randomDependentPx, 'unexplained ' + r.unexplainedPx, JSON.stringify(r.newBuildState));
 console.log(`pinned experiment (all random draws = 0.5, both builds): ${pinExact}/${names.length} byte-identical` + (pinOff.length ? `; off: ` + pinOff.map(r => `${r.frame} ${r.px}px d${r.maxDelta} (original-vs-original noise ${r.baselineNoisePx}px)${r.ok ? '' : ' FAIL'}`).join(', ') : '') + (pinBad ? '  => FAIL' : '  => PASS'));
+const pinRes = pinRows.map(r => ({ name: r.frame, ok: r.px === 0 || r.ok === true })), introPin = pinRes.filter(r => isIntro(r.name)), introAllFailD = introPin.length > 0 && introPin.every(r => !r.ok);
+console.log(`D by group (${CONTROL ? 'CONTROL: intro vs the FROZEN original' : 'intro vs the approved intro, rest vs the frozen original'}): ${group(pinRes, r => r.ok)}`);
+if (CONTROL) { console.log(`D negative control: ${introPin.filter(r => !r.ok).length}/${introPin.length} intro frames fail against the frozen original => ${introAllFailD ? 'PASS (the gate detects the changed intro)' : 'FAIL (the gate would NOT detect it)'}`); await dc.close(); process.exit(introAllFailD ? 0 : 1); }
 await dc.close(); process.exit(pinBad ? 1 : 0);

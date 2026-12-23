@@ -1,0 +1,8 @@
+session before reference 
+session before2 reference 
+session legacy dist-test ?legacy=1
+legacy switch ON vs original, 800x450: 20/35 byte-identical, 0 more within tolerance (<=36px, delta<=32): intro_00 49674px d245 (original-vs-original 0px); intro_01 53231px d245 (original-vs-original 0px); intro_02 99254px d255 (original-vs-original 0px); intro_03 131118px d255 (original-vs-original 0px); intro_04 127882px d255 (original-vs-original 0px); intro_05 5923px d88 (original-vs-original 0px); intro_06 143808px d255 (original-vs-original 0px); intro_07 132025px d255 (original-vs-original 0px); intro_08 91866px d246 (original-vs-original 0px); intro_09 150612px d210 (original-vs-original 0px); intro_10 121430px d255 (original-vs-original 0px); intro_11 87741px d255 (original-vs-original 0px); intro_12 93708px d255 (original-vs-original 0px); intro_13 108973px d255 (original-vs-original 0px); intro_14 30423px d190 (original-vs-original 0px)
+FAIL: intro_00 49674px d245, intro_01 53231px d245, intro_02 99254px d255, intro_03 131118px d255, intro_04 127882px d255, intro_05 5923px d88, intro_06 143808px d255, intro_07 132025px d255, intro_08 91866px d246, intro_09 150612px d210, intro_10 121430px d255, intro_11 87741px d255, intro_12 93708px d255, intro_13 108973px d255, intro_14 30423px d190; page errors none
+A4 by group (CONTROL: intro vs the FROZEN original): intro 0/15 ok, non-intro 20/20 ok
+A4 negative control: 15/15 intro frames fail against the frozen original => PASS (the gate detects the changed intro)
+EXIT 0
