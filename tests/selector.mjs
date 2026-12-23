@@ -25,7 +25,7 @@ const preset = val => [([k, v]) => { try { if (!sessionStorage.getItem('__once')
 // ---------- C1: options come from the registry, select applies at once, reload keeps it
 { const p = await page(); await open(p); await settings(p);
   const opts = await p.evaluate(() => [...document.querySelectorAll('#selStyle option')].map(o => [o.value, o.textContent]));
-  ok('C1 options generated from the registry (original + temporary alt, label escaped)', JSON.stringify(opts) === JSON.stringify([['original', 'Original'], ['alt', 'Test Alt <&"']]), JSON.stringify(opts));
+  ok('C1 options generated from the registry (original + paper + temporary alt, label escaped)', JSON.stringify(opts) === JSON.stringify([['original', 'Original'], ['paper', 'Paper diorama'], ['alt', 'Test Alt <&"']]), JSON.stringify(opts));
   ok('C1 label "Visual style" is a <label for=selStyle>', await p.evaluate(() => document.querySelector('label[for=selStyle]')?.textContent === 'Visual style'));
   await p.evaluate(() => { window.__mark = 'same page'; });
   await p.selectOption('#selStyle', 'alt'); await p.waitForTimeout(100); let s = await st(p);
@@ -94,7 +94,7 @@ const preset = val => [([k, v]) => { try { if (!sessionStorage.getItem('__once')
   const P = await serve(prodDir); const ctx = await br.newContext({ viewport: { width: 800, height: 450 } }); const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.addInitScript(EXTRA); await p.goto(P.url + 'index.html?seed=1&style=alt'); await p.waitForTimeout(500); await p.evaluate(() => { window.__dbg.act('toMenu'); window.__dbg.act('settings'); });
   const r = await p.evaluate(() => ({ opts: [...document.querySelectorAll('#selStyle option')].map(o => o.value), test: typeof window.__test, accent: getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() }));
-  ok('C6 production run with ?style=alt and window.__extraThemes: only Original, __test undefined, accent unchanged', JSON.stringify(r.opts) === '["original"]' && r.test === 'undefined' && r.accent === '#ffd31a' && !errs.length, JSON.stringify(r) + errs.join('|')); await ctx.close(); P.close(); }
+  ok('C6 production run with ?style=alt and window.__extraThemes: only the shipped styles (no alt), __test undefined, accent unchanged', JSON.stringify(r.opts) === '["original","paper"]' && r.test === 'undefined' && r.accent === '#ffd31a' && !errs.length, JSON.stringify(r) + errs.join('|')); await ctx.close(); P.close(); }
 
 // ---------- D: usability
 { const p = await page(); await open(p); await settings(p);
@@ -105,7 +105,7 @@ const preset = val => [([k, v]) => { try { if (!sessionStorage.getItem('__once')
   await p.keyboard.press('Tab'); ok('D select focused by keyboard', await act() === 'selStyle');
   const fsel = await p.evaluate(() => { const c = getComputedStyle(document.activeElement); return { os: c.outlineStyle, ow: c.outlineWidth, oc: c.outlineColor, matches: document.activeElement.matches(':focus-visible') }; });
   ok('D select has a visible focus ring (4px solid, :focus-visible)', fsel.os === 'solid' && fsel.ow === '4px' && fsel.matches, JSON.stringify(fsel)); await p.screenshot({ path: path.join(out, 'focus_select_800x450.png') });
-  await p.keyboard.press('ArrowDown'); await p.waitForTimeout(100); let s = await st(p); ok('D select works with the keyboard: ArrowDown changes the style and applies (arrows are not swallowed by the game)', s.id === 'alt' && s.sel === 'alt', JSON.stringify(s));
+  await p.keyboard.press('ArrowDown'); await p.waitForTimeout(100); let s = await st(p); ok('D select works with the keyboard: ArrowDown changes the style and applies (arrows are not swallowed by the game)', s.id === 'paper' && s.sel === 'paper', JSON.stringify(s));   // turn 18: the next shipped option after Original is paper
   await p.keyboard.press('ArrowUp'); await p.waitForTimeout(100); s = await st(p); ok('D select: ArrowUp back to Original', s.id === 'original', s.id);
   await p.keyboard.press('Tab'); ok('D toggle focused by keyboard', await act() === 'fx');
   const ftg = await p.evaluate(() => { const c = getComputedStyle(document.activeElement); return { os: c.outlineStyle, ow: c.outlineWidth, matches: document.activeElement.matches(':focus-visible') }; });

@@ -71,8 +71,53 @@ const original = {
 };
 
 export type Theme = typeof original;
-/** the registry. Shipped: only `original` (Original must always stay available and identical). Tests may add temporary entries at runtime. */
-export const themes: Record<string, Theme> = { original };
+
+// ---- Paper diorama (turn 18): colours and outline only. Every key not listed here keeps the Original value (spread of `original`). ----
+const PAPER_CREAM = '#FFF4DC';
+/** `t` of `b` + (1-t) of `a`, per RGB channel, rounded; "#rrggbb" in and out (hx() and the CSS read the same strings as everywhere else) */
+const mixHex = (a: string, b: string, t: number): string => {
+  let o = '#'; for (const i of [1, 3, 5]) { const x = parseInt(a.slice(i, i + 2), 16), y = parseInt(b.slice(i, i + 2), 16); o += Math.round(x + (y - x) * t).toString(16).padStart(2, '0'); } return o;
+};
+/** how much cream is mixed into g1/g2, by zone name (zone 1 has explicit values instead). Zones 3, 4 and 6: 50% because the brown outline has contrast 1.05-1.99 on their Original floors. */
+const PAPER_MIX: Record<string, number> = { 'Coral Coast': .25, 'Cloud Citadel': .25, 'Neon Speedway': .5, 'Crystal Caverns': .5, 'Scrap Foundry': .5 };
+const PAPER_MEADOW = { g1: '#A8D8A0', g2: '#9CCF96', sky: '#9ED8F0', hor: PAPER_CREAM };
+/** one palette per zone, built the first time that zone is asked for and then reused: zone(Z) is a Map lookup, nothing is allocated per frame */
+const paperZones = new Map<any, any>();
+const paperZone = (Z: any): any => {
+  let r = paperZones.get(Z);
+  if (r === undefined) {
+    const k = PAPER_MIX[Z.name];
+    r = Z.name === 'Sunny Meadow' ? { ...Z, ...PAPER_MEADOW } : k === undefined ? Z : { ...Z, g1: mixHex(Z.g1, PAPER_CREAM, k), g2: mixHex(Z.g2, PAPER_CREAM, k) };
+    paperZones.set(Z, r);
+  }
+  return r;
+};
+const paper: Theme = {
+  ...original,
+  id: 'paper', label: 'Paper diorama',
+  zone: paperZone,
+  obstacle: { ...original.obstacle, stripeA: '#5A3B28', L: { ...original.obstacle.L, base: '#FFD166' }, R: { ...original.obstacle.R, base: '#E8DCC8' } },
+  hero: { ...original.hero, body: '#F28B30' },
+  train: {
+    ...original.train,
+    loco: { ...original.train.loco, body: '#E8503A', roof: '#D9442F' },
+    car: { ...original.train.car, odd: '#D9442F', even: '#D9442F', roof: '#D9442F', window: PAPER_CREAM },
+  },
+  fx: { ...original.fx, outlineColor: '#5A3B28', outlineWidth: .20 },
+  css: {
+    ...original.css,
+    '--panel-a': PAPER_CREAM, '--panel-b': PAPER_CREAM,
+    // --box (HUD boxes), --toast and --log-bg are panel surfaces too: left navy they would carry the dark --text unreadably
+    '--box': PAPER_CREAM, '--toast': PAPER_CREAM, '--log-bg': PAPER_CREAM,
+    '--text': '#3B2A1E', '--navy': '#5A3B28',
+    '--accent': '#C42F22', '--boost-a': '#C42F22', '--boost-b': '#C42F22',
+    '--track-a': '#E8DCC8', '--track-b': '#E8DCC8',
+    '--r-panel': '18px',
+  },
+};
+
+/** the registry. Original must always stay available and identical (and is the default); `paper` is selectable in Settings. Tests may add temporary entries at runtime. */
+export const themes: Record<string, Theme> = { original, paper };
 
 const listeners: Array<() => void> = [];
 /** register work to redo when the theme changes (derived values, caches). Called once per change, never per frame. */

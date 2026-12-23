@@ -1,0 +1,49 @@
+PASS C1 options generated from the registry (original + paper + temporary alt, label escaped)  [[["original","Original"],["paper","Paper diorama"],["alt","Test Alt <&\""]]]
+PASS C1 label "Visual style" is a <label for=selStyle>
+PASS C1 selecting applies at once (no reload): theme alt, CSS --accent changed, same document  [{"id":"alt","reduce":false,"accent":"#ff00ff","stored":"{\"style\":\"alt\",\"reduceFx\":false}","sel":"alt","fx":"Reduce speed effects: OFF"}]
+PASS C1 saved under the single namespaced key  [{"style":"alt","reduceFx":false}]
+PASS C1 reload keeps the choice  [{"id":"alt","reduce":false,"accent":"#ff00ff","stored":"{\"style\":\"alt\",\"reduceFx\":false}","sel":null}]
+PASS C1 after reload the dropdown shows the saved style  [alt]
+PASS C1 back to Original also persists  [{"id":"original","reduce":false,"accent":"#ffd31a","stored":"{\"style\":\"original\",\"reduceFx\":false}","sel":null}]
+PASS C1 no page errors
+PASS C2 17 corrupted values: theme original, toggle default, no page error
+PASS C2 control: a valid saved value is honoured  [{"id":"alt","reduce":true,"accent":"#ff00ff","stored":"{\"style\":\"alt\",\"reduceFx\":true}","sel":null}]
+PASS C2 unknown style id keeps the valid toggle, style original  [{"id":"original","reduce":true,"accent":"#ffd31a","stored":"{\"style\":\"gone\",\"reduceFx\":true}","sel":null}]
+PASS C3 storage getItem+setItem throw: no crash, choice lasts for the session, game still plays  [{"live":{"id":"alt","reduce":true},"again":{"sel":"alt","fx":"Reduce speed effects: ON"},"playing":"play","errs":[]}]
+PASS C3 storage localStorage getter throws: no crash, choice lasts for the session, game still plays  [{"live":{"id":"alt","reduce":true},"again":{"sel":"alt","fx":"Reduce speed effects: ON"},"playing":"play","errs":[]}]
+PASS C4 default OFF (no saved value, OS not asking for reduced motion)  [{"id":"original","reduce":false,"accent":"#ffd31a","stored":null,"sel":"original","fx":"Reduce speed effects: OFF"}]
+PASS C4 click turns it ON in place, saved  [{"id":"original","reduce":true,"accent":"#ffd31a","stored":"{\"style\":\"original\",\"reduceFx\":true}","sel":"original","fx":"Reduce speed effects: ON"}]
+PASS C4 aria-checked follows
+PASS C4 saved toggle survives reload  [{"id":"original","reduce":true,"accent":"#ffd31a","stored":"{\"style\":\"original\",\"reduceFx\":true}","sel":"original","fx":"Reduce speed effects: ON"}]
+PASS C4 turning it OFF persists too  [{"id":"original","reduce":false,"accent":"#ffd31a","stored":"{\"style\":\"original\",\"reduceFx\":false}","sel":null}]
+PASS C4 toggle ON removes the speed streaks (stroke() calls per frame while boosting: OFF vs ON)  [only counting frames where the hero boosts: OFF 24.3 strokes/frame over 40 frames, ON 2.3 over 40]
+PASS C5 OS reduced-motion + nothing saved: toggle starts ON  [{"id":"original","reduce":true,"accent":"#ffd31a","stored":null,"sel":null}]
+PASS C5 OS reduced-motion + saved OFF: the saved value wins  [{"id":"original","reduce":false,"accent":"#ffd31a","stored":"{\"style\":\"original\",\"reduceFx\":false}","sel":null}]
+PASS C5 no OS preference + nothing saved: OFF  [{"id":"original","reduce":false,"accent":"#ffd31a","stored":null,"sel":null}]
+PASS C6 ?style=alt overrides in the test build and is NOT saved  [{"id":"alt","reduce":false,"accent":"#ff00ff","stored":"{\"style\":\"original\",\"reduceFx\":false}","sel":null}]
+PASS C6 ?style=<unknown> is ignored (saved value used)  [{"id":"original","reduce":false,"accent":"#ffd31a","stored":"{\"style\":\"original\",\"reduceFx\":false}","sel":null}]
+PASS C6 production bundle (dist/) has no ?style / __extraThemes code  [files index-510cROSm.js]
+PASS C6 production single file has no ?style / __extraThemes code  [checked]
+PASS C6 production run with ?style=alt and window.__extraThemes: only the shipped styles (no alt), __test undefined, accent unchanged  [{"opts":["original","paper"],"test":"undefined","accent":"#ffd31a"}]
+PASS D keyboard: Tab order is the visual order (Sound, Visual style, Reduce speed effects, Attempt log, ending, Back)  [snd > selStyle > fx > log > ending > toMenu]
+PASS D keyboard: Shift+Tab goes back to Sound  [snd]
+PASS D select focused by keyboard
+PASS D select has a visible focus ring (4px solid, :focus-visible)  [{"os":"solid","ow":"4px","oc":"rgb(255, 255, 255)","matches":true}]
+PASS D select works with the keyboard: ArrowDown changes the style and applies (arrows are not swallowed by the game)  [{"id":"paper","reduce":false,"accent":"#C42F22","stored":"{\"style\":\"paper\",\"reduceFx\":false}","sel":"paper","fx":"Reduce speed effects: OFF"}]
+PASS D select: ArrowUp back to Original  [original]
+PASS D toggle focused by keyboard
+PASS D toggle has a visible focus ring (4px solid, :focus-visible) on top of the usual button highlight  [{"os":"solid","ow":"4px","matches":true}]
+PASS D toggle with Enter  [{"id":"original","reduce":true,"accent":"#ffd31a","stored":"{\"style\":\"original\",\"reduceFx\":true}","sel":"original","fx":"Reduce speed effects: ON"}]
+INFO Space on a focused button (toggle, like Sound/other buttons) does NOT activate it: the game keydown handler calls preventDefault on Space for every screen (pre-existing); Enter does
+PASS D Space behaves the same on the new toggle as on the existing Sound button (same input methods)  [Sound: false, toggle: false]
+PASS D toggle with the mouse
+PASS D select with the mouse (selectOption)
+PASS D Esc goes back to the menu, same as the rest of Settings
+PASS D no page errors
+PASS D contrast label "Visual style" (white on panel, worst of 2 panel colours over white/black): 10.91:1  [10.91]
+PASS D contrast select text (navy on its yellow gradient, worst endpoint): 8.96:1  [8.96]
+PASS D contrast select options list (navy on white popup): 15.54:1  [15.54]
+PASS D contrast toggle text (navy on its yellow gradient, worst endpoint): 8.96:1  [8.96]
+PASS D contrast focus ring (white) against the panel (non-text, needs >= 3): 10.91:1  [10.91]
+
+SELECTOR TESTS: 46/46 pass

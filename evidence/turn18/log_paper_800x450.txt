@@ -1,0 +1,49 @@
+session original
+session paper
+
+C: {"settings_literal":{"px":1056,"maxDelta":52,"bbox":[1,0,799,447],"tol":36,"ok":false,"pct":0.29},"control_no_switch":{"px":1054,"maxDelta":52,"bbox":[1,0,799,447],"tol":36,"ok":false,"pct":0.29},"F1_vs_control":{"px":2,"maxDelta":3,"bbox":[184,57,189,57],"tol":36,"ok":true,"pct":0},"differs":"76.49%","reloadPaper":{"state":{"id":"paper","accent":"#C42F22","select":"paper"},"frame_vs_paper_before_reload":{"px":0,"maxDelta":0,"bbox":null,"tol":36,"ok":true,"pct":0}},"reloadOriginal":{"state":{"id":"original","accent":"#ffd31a","select":"original"},"frame_vs_original":{"px":0,"maxDelta":0,"bbox":null,"tol":36,"ok":true,"pct":0}},"play":{"F1_vs_F0":{"px":2,"maxDelta":4,"bbox":[14,19,14,349],"tol":36,"ok":true,"pct":0},"P_vs_F0":{"px":316104,"maxDelta":248,"bbox":[0,0,799,449],"tol":36,"ok":false,"pct":87.81}}}
+E: all zone() identical on repeated calls: true
+D outline vs floor (paper):
+  zone 1 Sunny Meadow: outline #5A3B28 px-in-frame 7699  ground #a8d8a0(6.21) #fff4dc(9.19)  min 6.21
+  zone 2 Coral Coast: outline #5A3B28 px-in-frame 7009  ground #f9e2a2(7.86) #f0d38d(6.89)  min 6.89
+  zone 3 Neon Speedway: outline #5A3B28 px-in-frame 6545  ground #9590a1(3.24) #9b95ae(3.49)  min 3.24
+  zone 4 Crystal Caverns: outline #5A3B28 px-in-frame 6819  ground #a5b4b7(4.69) #a0abad(4.27)  min 4.27
+  zone 5 Cloud Citadel: outline #5A3B28 px-in-frame 8891  ground #f7f7f6(9.37) #e3eaf6(8.31)  min 8.31
+  zone 6 Scrap Foundry: outline #5A3B28 px-in-frame 8570  ground #aea091(3.94) #a59889(3.56)  min 3.56
+D text contrast (original), elements below 4.5:
+  menu: 6 texts, min 4.57
+  settings: 7 texts, min 4.98
+  levels: 6 texts, min 4.57
+  z1_grace: 22 texts, min 8.38
+  z1_run: 22 texts, min 8.94
+  pause: 27 texts, min 1.35  LOW: "S" #0b1e5b on #1d347a = 1.35
+  z2_grace: 16 texts, min 8.1
+  z2_run: 16 texts, min 7.66
+  z3_grace: 16 texts, min 9.85
+  z3_run: 16 texts, min 9.77
+  z4_grace: 16 texts, min 10.09
+  z4_run: 16 texts, min 9.97
+  z5_grace: 16 texts, min 7.35
+  z5_run: 18 texts, min 7.03
+  z6_grace: 16 texts, min 10.07
+  z6_run: 17 texts, min 9.98
+  result: 20 texts, min 5.72
+D text contrast (paper), elements below 4.5:
+  menu: 6 texts, min 1.34  LOW: "ZONE RUSH" #3b2a1e on #d93a2f = 2.99; "Start" #5a3b28 on #65522c = 1.34
+  settings: 7 texts, min 2.75  LOW: "Sound: ON" #5a3b28 on #c3ab49 = 4.42; "Back" #3b2a1e on #d13329 = 2.75
+  levels: 6 texts, min 1.34  LOW: "ZONE RUSH" #3b2a1e on #d93a2f = 2.99; "Start" #5a3b28 on #65522c = 1.34
+  z1_grace: 22 texts, min 1.11  LOW: "W" #5a3b28 on #3b2a1e = 1.36; "A" #5a3b28 on #3b2a1e = 1.36; "S" #5a3b28 on #3b2a1e = 1.36; "D" #5a3b28 on #3b2a1e = 1.36; "ESC" #5a3b28 on #443a2a = 1.11
+  z1_run: 22 texts, min 1.29  LOW: "W" #5a3b28 on #3b2a1e = 1.36; "A" #5a3b28 on #3b2a1e = 1.36; "S" #5a3b28 on #3b2a1e = 1.36; "D" #5a3b28 on #3b2a1e = 1.36; "ESC" #5a3b28 on #37311f = 1.29
+  pause: 27 texts, min 1.24  LOW: "W" #5a3b28 on #3b2a1e = 1.36; "A" #5a3b28 on #3b2a1e = 1.36; "D" #5a3b28 on #c42f22 = 1.81; "60" #3b2a1e on #5a3b28 = 1.36; "ESC" #5a3b28 on #383421 = 1.24; "Resume" #5a3b28 on #65522c = 1.34; "Back to main menu" #3b2a1e on #c0241b = 2.28
+  z2_grace: 16 texts, min 1.07  LOW: "ESC" #5a3b28 on #4d3a29 = 1.07
+  z2_run: 16 texts, min 1.05  LOW: "ESC" #5a3b28 on #4e3b2b = 1.05
+  z3_grace: 16 texts, min 1.18  LOW: "ESC" #5a3b28 on #44342c = 1.18
+  z3_run: 16 texts, min 1.19  LOW: "ESC" #5a3b28 on #44332b = 1.19
+  z4_grace: 16 texts, min 1.14  LOW: "ESC" #5a3b28 on #45372d = 1.14
+  z4_run: 16 texts, min 1.15  LOW: "ESC" #5a3b28 on #45362c = 1.15
+  z5_grace: 16 texts, min 1.04  LOW: "ESC" #5a3b28 on #4c3c33 = 1.04
+  z5_run: 18 texts, min 1.01  LOW: "GO!" #c42f22 on #5a3b28 = 1.81; "ESC" #5a3b28 on #4e3e33 = 1.01
+  z6_grace: 16 texts, min 1.18  LOW: "ESC" #5a3b28 on #453428 = 1.18
+  z6_run: 17 texts, min 1.16  LOW: "GO!" #c42f22 on #5a3b28 = 1.81; "ESC" #5a3b28 on #463529 = 1.16
+  result: 20 texts, min 1.24  LOW: "★" #5a3b28 on #e1975d = 4.2; "★" #5a3b28 on #d88b50 = 3.7; "Next level" #5a3b28 on #604d2a = 1.24; "Back to main menu" #3b2a1e on #c0241b = 2.28
+page errors: {"original":[],"paper":[]}
