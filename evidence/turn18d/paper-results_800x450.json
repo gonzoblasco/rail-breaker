@@ -1,0 +1,6127 @@
+{
+ "size": "800x450",
+ "gates": {
+  "D": {
+   "zones": [
+    {
+     "style": "original",
+     "zone": 1,
+     "name": "Sunny Meadow",
+     "floorPair": "#52d35a / #3fb84c",
+     "outline": "#0b1e5b",
+     "outlinePixelsInFrame": 7595,
+     "groundRendered": [
+      {
+       "hex": "#52d35a",
+       "share": 0.223,
+       "vsOutline": 8.01
+      },
+      {
+       "hex": "#3fb84c",
+       "share": 0.214,
+       "vsOutline": 6.05
+      }
+     ],
+     "minOutlineVsFloor": 6.05
+    },
+    {
+     "style": "original",
+     "zone": 2,
+     "name": "Coral Coast",
+     "floorPair": "#f7dc8f / #ebc872",
+     "outline": "#0b1e5b",
+     "outlinePixelsInFrame": 6834,
+     "groundRendered": [
+      {
+       "hex": "#f7dc8f",
+       "share": 0.247,
+       "vsOutline": 11.54
+      },
+      {
+       "hex": "#ebc872",
+       "share": 0.231,
+       "vsOutline": 9.65
+      }
+     ],
+     "minOutlineVsFloor": 9.65
+    },
+    {
+     "style": "original",
+     "zone": 3,
+     "name": "Neon Speedway",
+     "floorPair": "#2b2b66 / #363680",
+     "outline": "#0b1e5b",
+     "outlinePixelsInFrame": 6808,
+     "groundRendered": [
+      {
+       "hex": "#2b2b66",
+       "share": 0.247,
+       "vsOutline": 1.21
+      },
+      {
+       "hex": "#363680",
+       "share": 0.232,
+       "vsOutline": 1.48
+      }
+     ],
+     "minOutlineVsFloor": 1.21
+    },
+    {
+     "style": "original",
+     "zone": 4,
+     "name": "Crystal Caverns",
+     "floorPair": "#41627d / #4a7391",
+     "outline": "#0b1e5b",
+     "outlinePixelsInFrame": 6897,
+     "groundRendered": [
+      {
+       "hex": "#4a7391",
+       "share": 0.231,
+       "vsOutline": 3.07
+      },
+      {
+       "hex": "#41627d",
+       "share": 0.228,
+       "vsOutline": 2.42
+      }
+     ],
+     "minOutlineVsFloor": 2.42
+    },
+    {
+     "style": "original",
+     "zone": 5,
+     "name": "Cloud Citadel",
+     "floorPair": "#f4f8ff / #d9e6ff",
+     "outline": "#0b1e5b",
+     "outlinePixelsInFrame": 8665,
+     "groundRendered": [
+      {
+       "hex": "#f4f8ff",
+       "share": 0.247,
+       "vsOutline": 14.59
+      },
+      {
+       "hex": "#d9e6ff",
+       "share": 0.219,
+       "vsOutline": 12.37
+      }
+     ],
+     "minOutlineVsFloor": 12.37
+    },
+    {
+     "style": "original",
+     "zone": 6,
+     "name": "Scrap Foundry",
+     "floorPair": "#5c4b45 / #4a3b36",
+     "outline": "#0b1e5b",
+     "outlinePixelsInFrame": 8629,
+     "groundRendered": [
+      {
+       "hex": "#5c4b45",
+       "share": 0.247,
+       "vsOutline": 1.89
+      },
+      {
+       "hex": "#4a3b36",
+       "share": 0.232,
+       "vsOutline": 1.46
+      }
+     ],
+     "minOutlineVsFloor": 1.46
+    },
+    {
+     "style": "paper",
+     "zone": 1,
+     "name": "Sunny Meadow",
+     "floorPair": "#A8D8A0 / #9CCF96",
+     "outline": "#5A3B28",
+     "outlinePixelsInFrame": 7811,
+     "groundRendered": [
+      {
+       "hex": "#a8d8a0",
+       "share": 0.221,
+       "vsOutline": 6.21
+      },
+      {
+       "hex": "#fff4dc",
+       "share": 0.217,
+       "vsOutline": 9.19
+      }
+     ],
+     "minOutlineVsFloor": 6.21
+    },
+    {
+     "style": "paper",
+     "zone": 2,
+     "name": "Coral Coast",
+     "floorPair": "#f9e2a2 / #f0d38d",
+     "outline": "#5A3B28",
+     "outlinePixelsInFrame": 7024,
+     "groundRendered": [
+      {
+       "hex": "#f9e2a2",
+       "share": 0.247,
+       "vsOutline": 7.86
+      },
+      {
+       "hex": "#f0d38d",
+       "share": 0.231,
+       "vsOutline": 6.89
+      }
+     ],
+     "minOutlineVsFloor": 6.89
+    },
+    {
+     "style": "paper",
+     "zone": 3,
+     "name": "Neon Speedway",
+     "floorPair": "#9590a1 / #9b95ae",
+     "outline": "#5A3B28",
+     "outlinePixelsInFrame": 6563,
+     "groundRendered": [
+      {
+       "hex": "#9590a1",
+       "share": 0.247,
+       "vsOutline": 3.24
+      },
+      {
+       "hex": "#9b95ae",
+       "share": 0.232,
+       "vsOutline": 3.49
+      }
+     ],
+     "minOutlineVsFloor": 3.24
+    },
+    {
+     "style": "paper",
+     "zone": 4,
+     "name": "Crystal Caverns",
+     "floorPair": "#a0abad / #a5b4b7",
+     "outline": "#5A3B28",
+     "outlinePixelsInFrame": 6801,
+     "groundRendered": [
+      {
+       "hex": "#a5b4b7",
+       "share": 0.232,
+       "vsOutline": 4.69
+      },
+      {
+       "hex": "#a0abad",
+       "share": 0.228,
+       "vsOutline": 4.27
+      }
+     ],
+     "minOutlineVsFloor": 4.27
+    },
+    {
+     "style": "paper",
+     "zone": 5,
+     "name": "Cloud Citadel",
+     "floorPair": "#f7f7f6 / #e3eaf6",
+     "outline": "#5A3B28",
+     "outlinePixelsInFrame": 5813,
+     "groundRendered": [
+      {
+       "hex": "#f7f7f6",
+       "share": 0.247,
+       "vsOutline": 9.37
+      },
+      {
+       "hex": "#e3eaf6",
+       "share": 0.219,
+       "vsOutline": 8.31
+      }
+     ],
+     "minOutlineVsFloor": 8.31
+    },
+    {
+     "style": "paper",
+     "zone": 6,
+     "name": "Scrap Foundry",
+     "floorPair": "#aea091 / #a59889",
+     "outline": "#5A3B28",
+     "outlinePixelsInFrame": 5482,
+     "groundRendered": [
+      {
+       "hex": "#aea091",
+       "share": 0.247,
+       "vsOutline": 3.94
+      },
+      {
+       "hex": "#a59889",
+       "share": 0.232,
+       "vsOutline": 3.56
+      }
+     ],
+     "minOutlineVsFloor": 3.56
+    }
+   ],
+   "hud": {
+    "original/menu": [
+     {
+      "t": "RAIL",
+      "tag": "div.logo",
+      "fs": 54,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "BREAKER",
+      "tag": "div.logo",
+      "fs": 54,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "ZONE RUSH",
+      "tag": "div.sub",
+      "fs": 18,
+      "fg": "#ffffff",
+      "bg": "#d93a2f",
+      "cr": 4.57
+     },
+     {
+      "t": "Start",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffeb84",
+      "cr": 12.93
+     },
+     {
+      "t": "How to play",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffdb49",
+      "cr": 11.46
+     },
+     {
+      "t": "Settings",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffdb49",
+      "cr": 11.46
+     }
+    ],
+    "original/settings": [
+     {
+      "t": "SETTINGS",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "Sound: ON",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#fff8d7",
+      "cr": 14.55
+     },
+     {
+      "t": "Visual style",
+      "tag": "label",
+      "fs": 18,
+      "fg": "#ffffff",
+      "bg": "#0f2b64",
+      "cr": 13.55
+     },
+     {
+      "t": "Reduce speed effects: OFF",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffc61e",
+      "cr": 9.88
+     },
+     {
+      "t": "Attempt log",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffc61e",
+      "cr": 9.88
+     },
+     {
+      "t": "Play ending scene",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffc61e",
+      "cr": 9.88
+     },
+     {
+      "t": "Back",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#ffffff",
+      "bg": "#d13329",
+      "cr": 4.98
+     }
+    ],
+    "original/levels": [
+     {
+      "t": "SELECT ZONE",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "1",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#ffd31a",
+      "bg": "#253e77",
+      "cr": 7.17
+     },
+     {
+      "t": "Sunny Meadow",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#253d75",
+      "cr": 10.48
+     },
+     {
+      "t": "–",
+      "tag": "span.medal",
+      "fs": 14,
+      "fg": "#666677",
+      "bg": "#313549",
+      "cr": 2.15
+     },
+     {
+      "t": "NOT CLEARED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#284377",
+      "cr": 9.72
+     },
+     {
+      "t": "2",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#ffd31a",
+      "bg": "#223c71",
+      "cr": 7.47
+     },
+     {
+      "t": "Coral Coast",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#223c71",
+      "cr": 10.75
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#233c6e",
+      "cr": 10.81
+     },
+     {
+      "t": "3",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#ffd31a",
+      "bg": "#223b6d",
+      "cr": 7.62
+     },
+     {
+      "t": "Neon Speedway",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#233b6a",
+      "cr": 11.02
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#233a6a",
+      "cr": 11.14
+     },
+     {
+      "t": "4",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#ffd31a",
+      "bg": "#233c6d",
+      "cr": 7.52
+     },
+     {
+      "t": "Crystal Caverns",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#233c6d",
+      "cr": 10.83
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#213869",
+      "cr": 11.45
+     },
+     {
+      "t": "5",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#ffd31a",
+      "bg": "#ceae26",
+      "cr": 1.5
+     },
+     {
+      "t": "Cloud Citadel",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#223867",
+      "cr": 11.48
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#213765",
+      "cr": 11.67
+     },
+     {
+      "t": "6",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#ffd31a",
+      "bg": "#203662",
+      "cr": 8.26
+     },
+     {
+      "t": "Scrap Foundry",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#2a365d",
+      "cr": 11.77
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#213660",
+      "cr": 11.92
+     },
+     {
+      "t": "Back",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#ffffff",
+      "bg": "#c1251c",
+      "cr": 5.92
+     }
+    ],
+    "original/how": [
+     {
+      "t": "HOW TO PLAY",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "The",
+      "tag": "p",
+      "fs": 17,
+      "fg": "#ffffff",
+      "bg": "#133370",
+      "cr": 12.1
+     },
+     {
+      "t": "Critter Express",
+      "tag": "b",
+      "fs": 17,
+      "fg": "#ffd31a",
+      "bg": "#11306d",
+      "cr": 8.75
+     },
+     {
+      "t": "never stops. Smash every obstacle on",
+      "tag": "p",
+      "fs": 17,
+      "fg": "#ffffff",
+      "bg": "#112e66",
+      "cr": 13.07
+     },
+     {
+      "t": "before the train reaches it",
+      "tag": "b",
+      "fs": 17,
+      "fg": "#ffffff",
+      "bg": "#102c64",
+      "cr": 13.41
+     },
+     {
+      "t": "— one left standing and the run is o",
+      "tag": "p",
+      "fs": 17,
+      "fg": "#ffffff",
+      "bg": "#102c64",
+      "cr": 13.41
+     },
+     {
+      "t": "Move",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#244078",
+      "cr": 7.01
+     },
+     {
+      "t": "—",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#244078",
+      "cr": 10.1
+     },
+     {
+      "t": "W",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "A",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "S",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "D",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "/ arrows (also reverse)",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#223d72",
+      "cr": 10.61
+     },
+     {
+      "t": "Aim hammer",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#263873",
+      "cr": 7.69
+     },
+     {
+      "t": "— mouse",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#243d6e",
+      "cr": 10.67
+     },
+     {
+      "t": "Swing hammer",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#254076",
+      "cr": 7.03
+     },
+     {
+      "t": "—",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#223e73",
+      "cr": 10.48
+     },
+     {
+      "t": "LEFT CLICK",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "Spin-dash boost",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#25366f",
+      "cr": 7.94
+     },
+     {
+      "t": "— hold",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#213a6b",
+      "cr": 11.16
+     },
+     {
+      "t": "SPACE",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "Power charge",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#233e73",
+      "cr": 7.26
+     },
+     {
+      "t": "—",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#233e72",
+      "cr": 10.48
+     },
+     {
+      "t": "E",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "Pause / back",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#24356d",
+      "cr": 8.08
+     },
+     {
+      "t": "—",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#24346c",
+      "cr": 11.78
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "Roadblock",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#223c70",
+      "cr": 7.49
+     },
+     {
+      "t": "— ram it at speed.",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#233c6e",
+      "cr": 10.81
+     },
+     {
+      "t": "Steel Barrier",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#24346b",
+      "cr": 8.2
+     },
+     {
+      "t": "— hammer only. Ramming it adds",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#213764",
+      "cr": 11.7
+     },
+     {
+      "t": "strain",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#223968",
+      "cr": 7.87
+     },
+     {
+      "t": ".",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#24346a",
+      "cr": 11.84
+     },
+     {
+      "t": "Stacked Blockade",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#233c6c",
+      "cr": 7.54
+     },
+     {
+      "t": "— one hit per layer; leaves slow rub",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#213968",
+      "cr": 11.35
+     },
+     {
+      "t": "Rings",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#203664",
+      "cr": 8.23
+     },
+     {
+      "t": "refill boost ·",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#233266",
+      "cr": 12.21
+     },
+     {
+      "t": "Wrench",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#233265",
+      "cr": 8.5
+     },
+     {
+      "t": "clears strain ·",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#29365c",
+      "cr": 11.82
+     },
+     {
+      "t": "Gem",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#ffd31a",
+      "bg": "#243860",
+      "cr": 8.06
+     },
+     {
+      "t": "= power charge.",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#ffffff",
+      "bg": "#29365b",
+      "cr": 11.84
+     },
+     {
+      "t": "Chain smashes quickly for a bigger s",
+      "tag": "p",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#0e275a",
+      "cr": 14.42
+     },
+     {
+      "t": "Back",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffec8e",
+      "cr": 13.06
+     }
+    ],
+    "original/log": [
+     {
+      "t": "ATTEMPT LOG",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "Zone",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2f4b82",
+      "cr": 8.57
+     },
+     {
+      "t": "Tries",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2f4a7d",
+      "cr": 8.76
+     },
+     {
+      "t": "Win / Loss",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2e487b",
+      "cr": 9.02
+     },
+     {
+      "t": "Stopped most by",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2d4778",
+      "cr": 9.19
+     },
+     {
+      "t": "Tightest margin",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2d4675",
+      "cr": 9.36
+     },
+     {
+      "t": "1. Sunny Meadow",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#11306e",
+      "cr": 12.56
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#112f6a",
+      "cr": 12.82
+     },
+     {
+      "t": "2. Coral Coast",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#112f6c",
+      "cr": 12.75
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#102d66",
+      "cr": 13.21
+     },
+     {
+      "t": "3. Neon Speedway",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#12306b",
+      "cr": 12.64
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#0f2b64",
+      "cr": 13.55
+     },
+     {
+      "t": "4. Crystal Caverns",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#112e67",
+      "cr": 13.04
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#0f2b63",
+      "cr": 13.58
+     },
+     {
+      "t": "5. Cloud Citadel",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#112e67",
+      "cr": 13.04
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#102c62",
+      "cr": 13.47
+     },
+     {
+      "t": "6. Scrap Foundry",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#0f2b64",
+      "cr": 13.55
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#0e295f",
+      "cr": 13.99
+     },
+     {
+      "t": "Copy as text",
+      "tag": "button.btn",
+      "fs": 16,
+      "fg": "#0b1e5b",
+      "bg": "#fff8d4",
+      "cr": 14.53
+     },
+     {
+      "t": "Reset log",
+      "tag": "button.btn",
+      "fs": 16,
+      "fg": "#0b1e5b",
+      "bg": "#ffd945",
+      "cr": 11.3
+     },
+     {
+      "t": "Back",
+      "tag": "button.btn",
+      "fs": 16,
+      "fg": "#ffffff",
+      "bg": "#c0241b",
+      "cr": 5.98
+     }
+    ],
+    "original/z1_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#17394a",
+      "cr": 12.21
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#173a4a",
+      "cr": 8.38
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#133447",
+      "cr": 13.04
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#16394a",
+      "cr": 12.22
+     },
+     {
+      "t": "CONVOY DEPARTS IN 8",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#16394a",
+      "cr": 12.22
+     },
+     {
+      "t": "ZONE 1",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#173a4a",
+      "cr": 12.07
+     },
+     {
+      "t": "SUNNY MEADOW",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#17394a",
+      "cr": 12.21
+     },
+     {
+      "t": "OBSTACLES LEFT: 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#133447",
+      "cr": 13.04
+     },
+     {
+      "t": "STEP 1 — Drive to the glowing marker",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#f5d21d",
+      "cr": 10.45
+     },
+     {
+      "t": "W",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "A",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "S",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "D",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "or the arrow keys",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#f5d21d",
+      "cr": 10.45
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#123346",
+      "cr": 13.23
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#123346",
+      "cr": 13.23
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#123346",
+      "cr": 13.23
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#123346",
+      "cr": 13.23
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "Roadblock ahead: hit it at speed to ",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#0d2548",
+      "cr": 15.27
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ecf8ed",
+      "cr": 14.22
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1b484a",
+      "cr": 10.13
+     }
+    ],
+    "original/z1_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#173a4a",
+      "cr": 12.07
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#133548",
+      "cr": 8.94
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#16394a",
+      "cr": 12.22
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#133447",
+      "cr": 13.04
+     },
+     {
+      "t": "CONVOY DEPARTS IN 7",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#16394a",
+      "cr": 12.22
+     },
+     {
+      "t": "ZONE 1",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#133548",
+      "cr": 12.88
+     },
+     {
+      "t": "SUNNY MEADOW",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#133448",
+      "cr": 13.02
+     },
+     {
+      "t": "OBSTACLES LEFT: 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#16394a",
+      "cr": 12.22
+     },
+     {
+      "t": "STEP 1 — Drive to the glowing marker",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#f5d21d",
+      "cr": 10.45
+     },
+     {
+      "t": "W",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "A",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "S",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "D",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "or the arrow keys",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#f5d21d",
+      "cr": 10.45
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#163849",
+      "cr": 12.38
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#163849",
+      "cr": 12.38
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#163849",
+      "cr": 12.38
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#123346",
+      "cr": 13.23
+     },
+     {
+      "t": "Roadblock ahead: hit it at speed to ",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#0c2347",
+      "cr": 15.59
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#e8f2ea",
+      "cr": 13.56
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#164047",
+      "cr": 11.3
+     }
+    ],
+    "original/pause": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#173a4a",
+      "cr": 12.07
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#133548",
+      "cr": 8.94
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#16394a",
+      "cr": 12.22
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#133447",
+      "cr": 13.04
+     },
+     {
+      "t": "CONVOY DEPARTS IN 7",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#133447",
+      "cr": 13.04
+     },
+     {
+      "t": "ZONE 1",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#133548",
+      "cr": 12.88
+     },
+     {
+      "t": "SUNNY MEADOW",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#133448",
+      "cr": 13.02
+     },
+     {
+      "t": "OBSTACLES LEFT: 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#16394a",
+      "cr": 12.22
+     },
+     {
+      "t": "A",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ffffff",
+      "cr": 15.54
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#163849",
+      "cr": 12.38
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#0b1e5b",
+      "cr": 15.54
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#163849",
+      "cr": 12.38
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#163849",
+      "cr": 12.38
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#123346",
+      "cr": 13.23
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#e9f5ec",
+      "cr": 13.87
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#164047",
+      "cr": 11.3
+     },
+     {
+      "t": "PAUSED",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "Resume",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffeb84",
+      "cr": 12.93
+     },
+     {
+      "t": "Sound: ON",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffdb49",
+      "cr": 11.46
+     },
+     {
+      "t": "Restart level",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffdb49",
+      "cr": 11.46
+     },
+     {
+      "t": "Back to main menu",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#ffffff",
+      "bg": "#d13329",
+      "cr": 4.98
+     }
+    ],
+    "original/z2_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#353b54",
+      "cr": 11.02
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#33374f",
+      "cr": 8.1
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#32374e",
+      "cr": 11.72
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#353b54",
+      "cr": 11.02
+     },
+     {
+      "t": "CONVOY DEPARTS IN 4",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#343a53",
+      "cr": 11.19
+     },
+     {
+      "t": "ZONE 2",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#353b54",
+      "cr": 11.02
+     },
+     {
+      "t": "CORAL COAST",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#353b54",
+      "cr": 11.02
+     },
+     {
+      "t": "OBSTACLES LEFT: 7",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#353b54",
+      "cr": 11.02
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#ffd420",
+      "cr": 10.87
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#32364d",
+      "cr": 11.86
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#32364d",
+      "cr": 11.86
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#32364d",
+      "cr": 11.86
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#32364d",
+      "cr": 11.86
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#fdfaf1",
+      "cr": 14.89
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#474a58",
+      "cr": 8.79
+     }
+    ],
+    "original/z2_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#353b54",
+      "cr": 11.02
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#353b54",
+      "cr": 7.66
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#353b53",
+      "cr": 11.04
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#353b54",
+      "cr": 11.02
+     },
+     {
+      "t": "CONVOY DEPARTS IN 3",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#32374e",
+      "cr": 11.72
+     },
+     {
+      "t": "ZONE 2",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#33384f",
+      "cr": 11.54
+     },
+     {
+      "t": "CORAL COAST",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#353b54",
+      "cr": 11.02
+     },
+     {
+      "t": "OBSTACLES LEFT: 7",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#353b54",
+      "cr": 11.02
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#ffd420",
+      "cr": 10.87
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#343a53",
+      "cr": 11.19
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#343a53",
+      "cr": 11.19
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#32364d",
+      "cr": 11.86
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#fffcf4",
+      "cr": 15.16
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#444551",
+      "cr": 9.48
+     }
+    ],
+    "original/z3_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#121d51",
+      "cr": 15.91
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#121d51",
+      "cr": 11.05
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#111c51",
+      "cr": 16.05
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#0f1a4c",
+      "cr": 16.5
+     },
+     {
+      "t": "CONVOY DEPARTS IN 3",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#0f1a4c",
+      "cr": 16.5
+     },
+     {
+      "t": "ZONE 3",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#101b4d",
+      "cr": 16.33
+     },
+     {
+      "t": "NEON SPEEDWAY",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#0f1a4c",
+      "cr": 16.5
+     },
+     {
+      "t": "OBSTACLES LEFT: 9",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#0f1a4c",
+      "cr": 16.5
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#f4ca1e",
+      "cr": 9.85
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#101b50",
+      "cr": 16.22
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#101b50",
+      "cr": 16.22
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#101b50",
+      "cr": 16.22
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#101b50",
+      "cr": 16.22
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#ebebf3",
+      "cr": 13.11
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#111b4e",
+      "cr": 16.27
+     }
+    ],
+    "original/z3_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#121d51",
+      "cr": 15.91
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#351d5f",
+      "cr": 9.77
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#0f1a4c",
+      "cr": 16.5
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#111c51",
+      "cr": 16.05
+     },
+     {
+      "t": "CONVOY DEPARTS IN 2",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#0f1a4c",
+      "cr": 16.5
+     },
+     {
+      "t": "ZONE 3",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#121d51",
+      "cr": 15.91
+     },
+     {
+      "t": "NEON SPEEDWAY",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#0f1a4c",
+      "cr": 16.5
+     },
+     {
+      "t": "OBSTACLES LEFT: 9",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#0f1a4c",
+      "cr": 16.5
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#f5cb20",
+      "cr": 9.95
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#0e194b",
+      "cr": 16.68
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#0e194b",
+      "cr": 16.68
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#101b50",
+      "cr": 16.22
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#eaeaf0",
+      "cr": 12.97
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#141e55",
+      "cr": 15.59
+     }
+    ],
+    "original/z4_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#152854",
+      "cr": 14.35
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#142551",
+      "cr": 10.32
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#152754",
+      "cr": 14.48
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#132450",
+      "cr": 15.04
+     },
+     {
+      "t": "CONVOY DEPARTS IN 2",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#152754",
+      "cr": 14.48
+     },
+     {
+      "t": "ZONE 4",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#142551",
+      "cr": 14.86
+     },
+     {
+      "t": "CRYSTAL CAVERNS",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#152854",
+      "cr": 14.35
+     },
+     {
+      "t": "OBSTACLES LEFT: 11",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#152854",
+      "cr": 14.35
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#f5cd1f",
+      "cr": 10.09
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#142753",
+      "cr": 14.53
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#142753",
+      "cr": 14.53
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#142753",
+      "cr": 14.53
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#142753",
+      "cr": 14.53
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#edf1f4",
+      "cr": 13.69
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#172a54",
+      "cr": 14.04
+     }
+    ],
+    "original/z4_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#142551",
+      "cr": 14.86
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#152854",
+      "cr": 9.97
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#132450",
+      "cr": 15.04
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#132450",
+      "cr": 15.04
+     },
+     {
+      "t": "CONVOY DEPARTS IN 1",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#132450",
+      "cr": 15.04
+     },
+     {
+      "t": "ZONE 4",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#152854",
+      "cr": 14.35
+     },
+     {
+      "t": "CRYSTAL CAVERNS",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#152854",
+      "cr": 14.35
+     },
+     {
+      "t": "OBSTACLES LEFT: 11",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#132450",
+      "cr": 15.04
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#f5cd1f",
+      "cr": 10.09
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#12234f",
+      "cr": 15.23
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#12234f",
+      "cr": 15.23
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#142753",
+      "cr": 14.53
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#eceff2",
+      "cr": 13.47
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#192e59",
+      "cr": 13.32
+     }
+    ],
+    "original/z5_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#2f3d67",
+      "cr": 7.35
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2f3c67",
+      "cr": 10.7
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "CONVOY DEPARTS IN 1",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "ZONE 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2f3a61",
+      "cr": 11.06
+     },
+     {
+      "t": "CLOUD CITADEL",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "OBSTACLES LEFT: 13",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#ffd526",
+      "cr": 10.95
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2e3c67",
+      "cr": 10.72
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2e3c67",
+      "cr": 10.72
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2e3c67",
+      "cr": 10.72
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2e3c67",
+      "cr": 10.72
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#fcfdff",
+      "cr": 15.27
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#465176",
+      "cr": 7.78
+     }
+    ],
+    "original/z5_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#354067",
+      "cr": 10.09
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#344067",
+      "cr": 7.03
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "30 m  ·  4.7 s",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "ZONE 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#303d67",
+      "cr": 10.56
+     },
+     {
+      "t": "CLOUD CITADEL",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "OBSTACLES LEFT: 13",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#344067",
+      "cr": 10.12
+     },
+     {
+      "t": "GO!",
+      "tag": "div",
+      "fs": 72,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#333f67",
+      "cr": 10.26
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#333f67",
+      "cr": 10.26
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2e3c67",
+      "cr": 10.72
+     },
+     {
+      "t": "Race ahead! Hold SPACE for a boost —",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#ffffff",
+      "bg": "#1b2855",
+      "cr": 14.18
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#feffff",
+      "cr": 15.52
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#3f4d76",
+      "cr": 8.29
+     }
+    ],
+    "original/z6_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#151e44",
+      "cr": 16.14
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#192146",
+      "cr": 10.82
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#151d43",
+      "cr": 16.3
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#182046",
+      "cr": 15.74
+     },
+     {
+      "t": "CONVOY DEPARTS IN 2",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#151d43",
+      "cr": 16.3
+     },
+     {
+      "t": "ZONE 6",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#192146",
+      "cr": 15.59
+     },
+     {
+      "t": "SCRAP FOUNDRY",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#182046",
+      "cr": 15.74
+     },
+     {
+      "t": "OBSTACLES LEFT: 15",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#182046",
+      "cr": 15.74
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#0b1e5b",
+      "bg": "#f7cc1c",
+      "cr": 10.07
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#141c42",
+      "cr": 16.48
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#141c42",
+      "cr": 16.48
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#141c42",
+      "cr": 16.48
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#141c42",
+      "cr": 16.48
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#edebeb",
+      "cr": 13.09
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1e2345",
+      "cr": 15.2
+     }
+    ],
+    "original/z6_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#192146",
+      "cr": 15.59
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#ffd31a",
+      "bg": "#182046",
+      "cr": 10.93
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#182046",
+      "cr": 15.74
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#151d43",
+      "cr": 16.3
+     },
+     {
+      "t": "34 m  ·  5.9 s",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#ffffff",
+      "bg": "#182046",
+      "cr": 15.74
+     },
+     {
+      "t": "ZONE 6",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#151e44",
+      "cr": 16.14
+     },
+     {
+      "t": "SCRAP FOUNDRY",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#ffffff",
+      "bg": "#182046",
+      "cr": 15.74
+     },
+     {
+      "t": "OBSTACLES LEFT: 15",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#182046",
+      "cr": 15.74
+     },
+     {
+      "t": "GO!",
+      "tag": "div",
+      "fs": 72,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#171f45",
+      "cr": 15.93
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#1d2953",
+      "cr": 14.05
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#171f45",
+      "cr": 15.93
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#141c42",
+      "cr": 16.48
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#efeded",
+      "cr": 13.33
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#191f41",
+      "cr": 15.99
+     }
+    ],
+    "original/result": [
+     {
+      "t": "ZONE 1 CLEAR!",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#ffd31a",
+      "bg": "#0b1e5b",
+      "cr": 10.8
+     },
+     {
+      "t": "★",
+      "tag": "span.medal",
+      "fs": 28,
+      "fg": "#0b1e5b",
+      "bg": "#e1975d",
+      "cr": 6.5
+     },
+     {
+      "t": "BRONZE",
+      "tag": "span.mn",
+      "fs": 26,
+      "fg": "#ffd31a",
+      "bg": "#0f2c66",
+      "cr": 9.28
+     },
+     {
+      "t": "Clearance score",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#ffffff",
+      "bg": "#294579",
+      "cr": 9.45
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#ffffff",
+      "bg": "#27416f",
+      "cr": 10.14
+     },
+     {
+      "t": "SMASHES",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#274277",
+      "cr": 9.85
+     },
+     {
+      "t": "0",
+      "tag": "div",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#274175",
+      "cr": 10
+     },
+     {
+      "t": "LONGEST CHAIN",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#2a3d77",
+      "cr": 10.33
+     },
+     {
+      "t": "x0",
+      "tag": "div",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#2a3c75",
+      "cr": 10.49
+     },
+     {
+      "t": "RINGS",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#284171",
+      "cr": 10.07
+     },
+     {
+      "t": "0 → 0",
+      "tag": "div",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#284170",
+      "cr": 10.09
+     },
+     {
+      "t": "BOOST BREAKS",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#ffffff",
+      "bg": "#253e6d",
+      "cr": 10.56
+     },
+     {
+      "t": "0 → 0",
+      "tag": "div",
+      "fs": 14,
+      "fg": "#ffffff",
+      "bg": "#253d6b",
+      "cr": 10.72
+     },
+     {
+      "t": "Next medal: SILVER at 1,020 pts — 1,",
+      "tag": "div.next",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#bff3ff",
+      "cr": 12.94
+     },
+     {
+      "t": "Best score",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#ffffff",
+      "bg": "#284171",
+      "cr": 10.07
+     },
+     {
+      "t": "★",
+      "tag": "span.medal",
+      "fs": 14,
+      "fg": "#0b1e5b",
+      "bg": "#d88b50",
+      "cr": 5.72
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#ffffff",
+      "bg": "#263d67",
+      "cr": 10.79
+     },
+     {
+      "t": "Next level",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffed93",
+      "cr": 13.17
+     },
+     {
+      "t": "Retry",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffcc2a",
+      "cr": 10.31
+     },
+     {
+      "t": "Back to main menu",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#ffffff",
+      "bg": "#c0241b",
+      "cr": 5.98
+     }
+    ],
+    "original/fail": [
+     {
+      "t": "THE CONVOY CRASHED!",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#ff3b30",
+      "bg": "#0b1e5b",
+      "cr": 4.38
+     },
+     {
+      "t": "Stopped by obstacle 1 of 5: Roadbloc",
+      "tag": "b",
+      "fs": 19,
+      "fg": "#ffd31a",
+      "bg": "#102e67",
+      "cr": 9.07
+     },
+     {
+      "t": "What would have helped — boost: you ",
+      "tag": "p.why",
+      "fs": 19,
+      "fg": "#ffffff",
+      "bg": "#0f295b",
+      "cr": 14.11
+     },
+     {
+      "t": "Score",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#ffffff",
+      "bg": "#2b4377",
+      "cr": 9.67
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#ffffff",
+      "bg": "#263b63",
+      "cr": 11.12
+     },
+     {
+      "t": "Retry",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#0b1e5b",
+      "bg": "#ffed93",
+      "cr": 13.17
+     },
+     {
+      "t": "Back to main menu",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#ffffff",
+      "bg": "#c0241b",
+      "cr": 5.98
+     }
+    ],
+    "paper/menu": [
+     {
+      "t": "RAIL",
+      "tag": "div.logo",
+      "fs": 54,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BREAKER",
+      "tag": "div.logo",
+      "fs": 54,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "ZONE RUSH",
+      "tag": "div.sub",
+      "fs": 18,
+      "fg": "#fff4dc",
+      "bg": "#c42f22",
+      "cr": 5.09
+     },
+     {
+      "t": "Start",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffeec6",
+      "cr": 8.75
+     },
+     {
+      "t": "How to play",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffd166",
+      "cr": 6.97
+     },
+     {
+      "t": "Settings",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffd166",
+      "cr": 6.97
+     }
+    ],
+    "paper/settings": [
+     {
+      "t": "SETTINGS",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "Sound: ON",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffebbf",
+      "cr": 8.55
+     },
+     {
+      "t": "Visual style",
+      "tag": "label",
+      "fs": 18,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Reduce speed effects: OFF",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffd166",
+      "cr": 6.97
+     },
+     {
+      "t": "Attempt log",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffd166",
+      "cr": 6.97
+     },
+     {
+      "t": "Play ending scene",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffd166",
+      "cr": 6.97
+     },
+     {
+      "t": "Back",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#fff4dc",
+      "bg": "#c42f22",
+      "cr": 5.09
+     }
+    ],
+    "paper/levels": [
+     {
+      "t": "SELECT ZONE",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "1",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#c42f22",
+      "bg": "#fff5df",
+      "cr": 5.13
+     },
+     {
+      "t": "Sunny Meadow",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "–",
+      "tag": "span.medal",
+      "fs": 14,
+      "fg": "#5a3b28",
+      "bg": "#eadeca",
+      "cr": 7.56
+     },
+     {
+      "t": "NOT CLEARED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "2",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#c42f22",
+      "bg": "#fff5df",
+      "cr": 5.13
+     },
+     {
+      "t": "Coral Coast",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "3",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#c42f22",
+      "bg": "#fff5df",
+      "cr": 5.13
+     },
+     {
+      "t": "Neon Speedway",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "4",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "Crystal Caverns",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "5",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "Cloud Citadel",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "6",
+      "tag": "div.n",
+      "fs": 26,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "Scrap Foundry",
+      "tag": "div.z",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "🔒 LOCKED",
+      "tag": "div.b",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "Back",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#fff4dc",
+      "bg": "#c42f22",
+      "cr": 5.09
+     }
+    ],
+    "paper/how": [
+     {
+      "t": "HOW TO PLAY",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "The",
+      "tag": "p",
+      "fs": 17,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Critter Express",
+      "tag": "b",
+      "fs": 17,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "never stops. Smash every obstacle on",
+      "tag": "p",
+      "fs": 17,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "before the train reaches it",
+      "tag": "b",
+      "fs": 17,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "— one left standing and the run is o",
+      "tag": "p",
+      "fs": 17,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Move",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "—",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "W",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "A",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "S",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "D",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "/ arrows (also reverse)",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "Aim hammer",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "— mouse",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "Swing hammer",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "—",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "LEFT CLICK",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "Spin-dash boost",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "— hold",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "SPACE",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "Power charge",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "—",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "E",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "Pause / back",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "—",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "Roadblock",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "— ram it at speed.",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "Steel Barrier",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "— hammer only. Ramming it adds",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "strain",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": ".",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "Stacked Blockade",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "— one hit per layer; leaves slow rub",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "Rings",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "refill boost ·",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "Wrench",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "clears strain ·",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "Gem",
+      "tag": "b",
+      "fs": 13,
+      "fg": "#c42f22",
+      "bg": "#fff4de",
+      "cr": 5.1
+     },
+     {
+      "t": "= power charge.",
+      "tag": "div",
+      "fs": 13,
+      "fg": "#3b2a1e",
+      "bg": "#fff4de",
+      "cr": 12.53
+     },
+     {
+      "t": "Chain smashes quickly for a bigger s",
+      "tag": "p",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Back",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffdc8a",
+      "cr": 7.58
+     }
+    ],
+    "paper/log": [
+     {
+      "t": "ATTEMPT LOG",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "Zone",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5e0",
+      "cr": 12.62
+     },
+     {
+      "t": "Tries",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5e0",
+      "cr": 12.62
+     },
+     {
+      "t": "Win / Loss",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5e0",
+      "cr": 12.62
+     },
+     {
+      "t": "Stopped most by",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5e0",
+      "cr": 12.62
+     },
+     {
+      "t": "Tightest margin",
+      "tag": "th",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5e0",
+      "cr": 12.62
+     },
+     {
+      "t": "1. Sunny Meadow",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "2. Coral Coast",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "3. Neon Speedway",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "4. Crystal Caverns",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "5. Cloud Citadel",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "6. Scrap Foundry",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "no attempts yet",
+      "tag": "td",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Copy as text",
+      "tag": "button.btn",
+      "fs": 16,
+      "fg": "#5a3b28",
+      "bg": "#ffebbd",
+      "cr": 8.55
+     },
+     {
+      "t": "Reset log",
+      "tag": "button.btn",
+      "fs": 16,
+      "fg": "#5a3b28",
+      "bg": "#ffd166",
+      "cr": 6.97
+     },
+     {
+      "t": "Back",
+      "tag": "button.btn",
+      "fs": 16,
+      "fg": "#fff4dc",
+      "bg": "#c42f22",
+      "cr": 5.09
+     }
+    ],
+    "paper/z1_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 8",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 1",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "SUNNY MEADOW",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STEP 1 — Drive to the glowing marker",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#fad321",
+      "cr": 6.89
+     },
+     {
+      "t": "W",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "A",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "S",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "D",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "or the arrow keys",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#fad321",
+      "cr": 6.89
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Roadblock ahead: hit it at speed to ",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e0dbc3",
+      "cr": 9.82
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#f7f1d6",
+      "cr": 12.05
+     }
+    ],
+    "paper/z1_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 7",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 1",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "SUNNY MEADOW",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STEP 1 — Drive to the glowing marker",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#fad321",
+      "cr": 6.89
+     },
+     {
+      "t": "W",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "A",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "S",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "D",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "or the arrow keys",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#fad321",
+      "cr": 6.89
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Roadblock ahead: hit it at speed to ",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#d3d2b8",
+      "cr": 8.91
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#f5f1d5",
+      "cr": 12
+     }
+    ],
+    "paper/pause": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 7",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 1",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "SUNNY MEADOW",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "A",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8dcc8",
+      "cr": 10.09
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#5a3b28",
+      "cr": 1.36
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#d4d5ba",
+      "cr": 9.13
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#f5f1d5",
+      "cr": 12
+     },
+     {
+      "t": "PAUSED",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "Resume",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffecc2",
+      "cr": 8.62
+     },
+     {
+      "t": "Sound: ON",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffd166",
+      "cr": 6.97
+     },
+     {
+      "t": "Restart level",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffd166",
+      "cr": 6.97
+     },
+     {
+      "t": "Back to main menu",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#fff4dc",
+      "bg": "#c42f22",
+      "cr": 5.09
+     }
+    ],
+    "paper/z2_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 4",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 2",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CORAL COAST",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 7",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#ffd421",
+      "cr": 7.03
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e9dbc2",
+      "cr": 10.01
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff2d6",
+      "cr": 12.32
+     }
+    ],
+    "paper/z2_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 3",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 2",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CORAL COAST",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 7",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#ffd320",
+      "cr": 6.98
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#eadcc4",
+      "cr": 10.11
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fef1d4",
+      "cr": 12.21
+     }
+    ],
+    "paper/z3_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 3",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 3",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NEON SPEEDWAY",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 9",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#facf21",
+      "cr": 6.7
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e0d5c5",
+      "cr": 9.44
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#f5ead6",
+      "cr": 11.47
+     }
+    ],
+    "paper/z3_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 2",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 3",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NEON SPEEDWAY",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 9",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#fad022",
+      "cr": 6.75
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e0d4c4",
+      "cr": 9.37
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#f5ebd7",
+      "cr": 11.55
+     }
+    ],
+    "paper/z4_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 2",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 4",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CRYSTAL CAVERNS",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 11",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#fad122",
+      "cr": 6.8
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e1d8c6",
+      "cr": 9.66
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#f6edd7",
+      "cr": 11.73
+     }
+    ],
+    "paper/z4_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 1",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 4",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CRYSTAL CAVERNS",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 11",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#fbd123",
+      "cr": 6.81
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e1d7c5",
+      "cr": 9.59
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#f6eed8",
+      "cr": 11.81
+     }
+    ],
+    "paper/z5_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 1",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CLOUD CITADEL",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 13",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#ffd526",
+      "cr": 7.08
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e8ddcc",
+      "cr": 10.19
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5de",
+      "cr": 12.61
+     }
+    ],
+    "paper/z5_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "30 m  ·  4.7 s",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 5",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CLOUD CITADEL",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 13",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "GO!",
+      "tag": "div",
+      "fs": 72,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Race ahead! Hold SPACE for a boost —",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#eadfcc",
+      "cr": 10.37
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fdf3de",
+      "cr": 12.4
+     }
+    ],
+    "paper/z6_grace": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DEPARTS IN 2",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 6",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "SCRAP FOUNDRY",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 15",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Smash every obstacle before the Crit",
+      "tag": "div",
+      "fs": 15,
+      "fg": "#5a3b28",
+      "bg": "#fbd020",
+      "cr": 6.76
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e1d5c1",
+      "cr": 9.43
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#f7ecd4",
+      "cr": 11.66
+     }
+    ],
+    "paper/z6_run": [
+     {
+      "t": "CLEARANCE SCORE",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 42,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BEST 0",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "CONVOY DISTANCE TO NEXT OBSTACLE",
+      "tag": "div",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "34 m  ·  5.9 s",
+      "tag": "div",
+      "fs": 22,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ZONE 6",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "SCRAP FOUNDRY",
+      "tag": "span",
+      "fs": 20,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "OBSTACLES LEFT: 15",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "GO!",
+      "tag": "div",
+      "fs": 72,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "BOOST (SPACE)",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "60",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "STRAIN",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "NO CHARGE",
+      "tag": "span",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "ESC",
+      "tag": "kbd",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#e2d6c2",
+      "cr": 9.53
+     },
+     {
+      "t": "PAUSE",
+      "tag": "div.box",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#f6ebd3",
+      "cr": 11.55
+     }
+    ],
+    "paper/result": [
+     {
+      "t": "ZONE 1 CLEAR!",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "★",
+      "tag": "span.medal",
+      "fs": 28,
+      "fg": "#3b2a1e",
+      "bg": "#5a3b28",
+      "cr": 1.36
+     },
+     {
+      "t": "BRONZE",
+      "tag": "span.mn",
+      "fs": 26,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "Clearance score",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "SMASHES",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "0",
+      "tag": "div",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "LONGEST CHAIN",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "x0",
+      "tag": "div",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "RINGS",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "0 → 0",
+      "tag": "div",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "BOOST BREAKS",
+      "tag": "small",
+      "fs": 12,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "0 → 0",
+      "tag": "div",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "Next medal: SILVER at 1,020 pts — 1,",
+      "tag": "div.next",
+      "fs": 14,
+      "fg": "#5a3b28",
+      "bg": "#bff3ff",
+      "cr": 8.36
+     },
+     {
+      "t": "Best score",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "★",
+      "tag": "span.medal",
+      "fs": 14,
+      "fg": "#3b2a1e",
+      "bg": "#f2d0ad",
+      "cr": 9.38
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "Next level",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffdd8e",
+      "cr": 7.64
+     },
+     {
+      "t": "Retry",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffd166",
+      "cr": 6.97
+     },
+     {
+      "t": "Back to main menu",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#fff4dc",
+      "bg": "#c42f22",
+      "cr": 5.09
+     }
+    ],
+    "paper/fail": [
+     {
+      "t": "THE CONVOY CRASHED!",
+      "tag": "h2",
+      "fs": 30,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "Stopped by obstacle 1 of 5: Roadbloc",
+      "tag": "b",
+      "fs": 19,
+      "fg": "#c42f22",
+      "bg": "#fff4dc",
+      "cr": 5.09
+     },
+     {
+      "t": "What would have helped — boost: you ",
+      "tag": "p.why",
+      "fs": 19,
+      "fg": "#3b2a1e",
+      "bg": "#fff4dc",
+      "cr": 12.52
+     },
+     {
+      "t": "Score",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "0",
+      "tag": "span",
+      "fs": 16,
+      "fg": "#3b2a1e",
+      "bg": "#fff5df",
+      "cr": 12.62
+     },
+     {
+      "t": "Retry",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#5a3b28",
+      "bg": "#ffdd8e",
+      "cr": 7.64
+     },
+     {
+      "t": "Back to main menu",
+      "tag": "button.btn",
+      "fs": 17,
+      "fg": "#fff4dc",
+      "bg": "#c42f22",
+      "cr": 5.09
+     }
+    ]
+   }
+  },
+  "E": {
+   "zoneIdentity": [
+    {
+     "zone": "Sunny Meadow",
+     "same": true
+    },
+    {
+     "zone": "Coral Coast",
+     "same": true
+    },
+    {
+     "zone": "Neon Speedway",
+     "same": true
+    },
+    {
+     "zone": "Crystal Caverns",
+     "same": true
+    },
+    {
+     "zone": "Cloud Citadel",
+     "same": true
+    },
+    {
+     "zone": "Scrap Foundry",
+     "same": true
+    }
+   ],
+   "allSame": true
+  },
+  "C": {
+   "options": [
+    [
+     "original",
+     "Original"
+    ],
+    [
+     "paper",
+     "Paper diorama"
+    ]
+   ],
+   "settings_original_to_paper_to_original": {
+    "control_no_switch_vs_F0": {
+     "px": 1054,
+     "maxDelta": 52,
+     "bbox": [
+      1,
+      0,
+      799,
+      447
+     ],
+     "tol": 36,
+     "ok": false,
+     "pct": 0.29
+    },
+    "F1_vs_control_same_renders": {
+     "px": 2,
+     "maxDelta": 3,
+     "bbox": [
+      184,
+      57,
+      189,
+      57
+     ],
+     "tol": 36,
+     "ok": true,
+     "pct": 0
+    },
+    "F1_vs_F0": {
+     "px": 1056,
+     "maxDelta": 52,
+     "bbox": [
+      1,
+      0,
+      799,
+      447
+     ],
+     "tol": 36,
+     "ok": false,
+     "pct": 0.29
+    },
+    "P_vs_F0": {
+     "px": 323169,
+     "maxDelta": 247,
+     "bbox": [
+      0,
+      0,
+      799,
+      449
+     ],
+     "tol": 36,
+     "ok": false,
+     "pct": 89.77
+    },
+    "afterPaper": {
+     "id": "paper",
+     "accent": "#C42F22",
+     "stored": "{\"style\":\"paper\",\"reduceFx\":false}"
+    },
+    "afterBack": {
+     "id": "original",
+     "accent": "#ffd31a",
+     "stored": "{\"style\":\"original\",\"reduceFx\":false}"
+    }
+   },
+   "reload_paper": {
+    "state": {
+     "id": "paper",
+     "accent": "#C42F22",
+     "select": "paper"
+    },
+    "frame_vs_paper_before_reload": {
+     "px": 0,
+     "maxDelta": 0,
+     "bbox": null,
+     "tol": 36,
+     "ok": true,
+     "pct": 0
+    }
+   },
+   "reload_original": {
+    "state": {
+     "id": "original",
+     "accent": "#ffd31a",
+     "select": "original"
+    },
+    "frame_vs_original": {
+     "px": 0,
+     "maxDelta": 0,
+     "bbox": null,
+     "tol": 36,
+     "ok": true,
+     "pct": 0
+    }
+   },
+   "play_original_to_paper_to_original": {
+    "F1_vs_F0": {
+     "px": 2,
+     "maxDelta": 4,
+     "bbox": [
+      14,
+      19,
+      14,
+      349
+     ],
+     "tol": 36,
+     "ok": true,
+     "pct": 0
+    },
+    "P_vs_F0": {
+     "px": 316353,
+     "maxDelta": 248,
+     "bbox": [
+      0,
+      0,
+      799,
+      449
+     ],
+     "tol": 36,
+     "ok": false,
+     "pct": 87.88
+    }
+   },
+   "pageErrors": []
+  }
+ },
+ "pageErrors": {
+  "original": [],
+  "paper": []
+ }
+}

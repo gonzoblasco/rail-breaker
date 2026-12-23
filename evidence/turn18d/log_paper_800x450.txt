@@ -1,0 +1,56 @@
+session original
+session paper
+
+C: {"settings_literal":{"px":1056,"maxDelta":52,"bbox":[1,0,799,447],"tol":36,"ok":false,"pct":0.29},"control_no_switch":{"px":1054,"maxDelta":52,"bbox":[1,0,799,447],"tol":36,"ok":false,"pct":0.29},"F1_vs_control":{"px":2,"maxDelta":3,"bbox":[184,57,189,57],"tol":36,"ok":true,"pct":0},"differs":"89.77%","reloadPaper":{"state":{"id":"paper","accent":"#C42F22","select":"paper"},"frame_vs_paper_before_reload":{"px":0,"maxDelta":0,"bbox":null,"tol":36,"ok":true,"pct":0}},"reloadOriginal":{"state":{"id":"original","accent":"#ffd31a","select":"original"},"frame_vs_original":{"px":0,"maxDelta":0,"bbox":null,"tol":36,"ok":true,"pct":0}},"play":{"F1_vs_F0":{"px":2,"maxDelta":4,"bbox":[14,19,14,349],"tol":36,"ok":true,"pct":0},"P_vs_F0":{"px":316353,"maxDelta":248,"bbox":[0,0,799,449],"tol":36,"ok":false,"pct":87.88}}}
+E: all zone() identical on repeated calls: true
+D outline vs floor (paper):
+  zone 1 Sunny Meadow: outline #5A3B28 px-in-frame 7811  ground #a8d8a0(6.21) #fff4dc(9.19)  min 6.21
+  zone 2 Coral Coast: outline #5A3B28 px-in-frame 7024  ground #f9e2a2(7.86) #f0d38d(6.89)  min 6.89
+  zone 3 Neon Speedway: outline #5A3B28 px-in-frame 6563  ground #9590a1(3.24) #9b95ae(3.49)  min 3.24
+  zone 4 Crystal Caverns: outline #5A3B28 px-in-frame 6801  ground #a5b4b7(4.69) #a0abad(4.27)  min 4.27
+  zone 5 Cloud Citadel: outline #5A3B28 px-in-frame 5813  ground #f7f7f6(9.37) #e3eaf6(8.31)  min 8.31
+  zone 6 Scrap Foundry: outline #5A3B28 px-in-frame 5482  ground #aea091(3.94) #a59889(3.56)  min 3.56
+D text contrast (original), elements below 4.5:
+  menu: 6 texts, min 4.57
+  settings: 7 texts, min 4.98
+  levels: 21 texts, min 1.5  LOW: "–" #666677 on #313549 = 2.15; "5" #ffd31a on #ceae26 = 1.5
+  how: 43 texts, min 7.01
+  log: 21 texts, min 5.98
+  z1_grace: 22 texts, min 8.38
+  z1_run: 22 texts, min 8.94
+  pause: 21 texts, min 4.98
+  z2_grace: 16 texts, min 8.1
+  z2_run: 16 texts, min 7.66
+  z3_grace: 16 texts, min 9.85
+  z3_run: 16 texts, min 9.77
+  z4_grace: 16 texts, min 10.09
+  z4_run: 16 texts, min 9.97
+  z5_grace: 16 texts, min 7.35
+  z5_run: 17 texts, min 7.03
+  z6_grace: 16 texts, min 10.07
+  z6_run: 16 texts, min 10.8
+  result: 20 texts, min 5.72
+  fail: 7 texts, min 4.38  LOW: "THE CONVOY CRASHED!" #ff3b30 on #0b1e5b = 4.38
+D text contrast (paper), elements below 4.5:
+  menu: 6 texts, min 5.09
+  settings: 7 texts, min 5.09
+  levels: 21 texts, min 5.09
+  how: 43 texts, min 5.09
+  log: 21 texts, min 5.09
+  z1_grace: 22 texts, min 5.09
+  z1_run: 22 texts, min 5.09
+  pause: 21 texts, min 1.36  LOW: "60" #3b2a1e on #5a3b28 = 1.36
+  z2_grace: 16 texts, min 5.09
+  z2_run: 16 texts, min 5.09
+  z3_grace: 16 texts, min 5.09
+  z3_run: 16 texts, min 5.09
+  z4_grace: 16 texts, min 5.09
+  z4_run: 16 texts, min 5.09
+  z5_grace: 16 texts, min 5.09
+  z5_run: 17 texts, min 5.09
+  z6_grace: 16 texts, min 5.09
+  z6_run: 16 texts, min 5.09
+  result: 20 texts, min 1.36  LOW: "★" #3b2a1e on #5a3b28 = 1.36
+  fail: 7 texts, min 5.09
+page errors: {"original":[],"paper":[]}
+EXIT 0

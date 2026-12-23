@@ -23,6 +23,7 @@ const original = {
   decor: { stem: '#2d9d3b', leaf2: '#2dbd4e', lampPost: '#3a3a7a', lampAlt: '#b58cff', cloud: '#ffffff', gear: '#4a4a52', gearHub: '#8a8076' },
   obstacle: {
     stripeA: '#0b1e5b', stripeB: '#ffffff',
+    liftContrast: true,                               // obsPalette(): replace an L/R colour under 3:1 against the floor (the stripe cue is drawn either way)
     L: { base: '#ff8a00', bar: '#ffffff', post: '#333', beacon: '#ff3b30' },
     R: { base: '#8a96ad', plinth: '#4c566a', bolt: '#c9d1e6', spike: '#e6ecff', light: '#b44bff' },
     S: { band: '#2a2a44' },                           // the three S layer colours are OCOL.S in src/sim
@@ -98,7 +99,7 @@ const paper: Theme = {
   ...original,
   id: 'paper', label: 'Paper diorama',
   zone: paperZone,
-  obstacle: { ...original.obstacle, stripeA: '#5A3B28', L: { ...original.obstacle.L, base: '#FFD166' }, R: { ...original.obstacle.R, base: '#E8DCC8' } },
+  obstacle: { ...original.obstacle, liftContrast: false, stripeA: '#5A3B28', L: { ...original.obstacle.L, base: '#FFD166' }, R: { ...original.obstacle.R, base: '#E8DCC8' } },
   hero: { ...original.hero, body: '#F28B30' },
   train: {
     ...original.train,
@@ -118,8 +119,9 @@ const paper: Theme = {
     // turn 19 (readability, every text >= 4.5:1): dark letters on light surfaces, cream letters on darker reds
     '--kbd-bg': '#E8DCC8', '--kbd-fg': '#3B2A1E', '--kbd-edge': '#5A3B28',
     '--focus-top': PAPER_CREAM, '--title-stroke': PAPER_CREAM,
-    '--on-red': PAPER_CREAM, '--red-sub': '#C42F22', '--red-dark': '#8F1F16', '--danger': '#C42F22', '--new-text': PAPER_CREAM,
-    '--medal-ink': '#3B2A1E', '--medal-bronze-b': '#D9924F', '--medal-none': '#E8DCC8', '--medal-none-edge': '#5A3B28',
+    '--on-red': PAPER_CREAM, '--red-sub': '#C42F22', '--red-dark': '#C42F22',
+    '--btn-hi': '#FFD166', '--btn-lo': '#FFD166', '--danger': '#C42F22', '--new-text': PAPER_CREAM,
+    '--medal-ink': '#3B2A1E', '--medal-bronze-b': '#E8DCC8', '--medal-none': '#E8DCC8', '--medal-none-edge': '#5A3B28',
   },
 };
 

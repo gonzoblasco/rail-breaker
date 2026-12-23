@@ -55,7 +55,7 @@ export function _hsl2h(h,s,l){const f=n=>{const k=(n+h*12)%12,a=s*Math.min(l,1-l
 export function liftColor(c,Z){const[h,s,l]=_h2hsl(c);for(let d=.02;d<=1;d+=.02)for(const l2 of[l-d,l+d]){if(l2<0||l2>1)continue;const n=_hsl2h(h,s,l2);if(Math.min(crH(n,Z.g1),crH(n,Z.g2))>=3.05)return n;}return c;}
 export const OBSC={};onThemeChange(()=>{for(const k in OBSC)delete OBSC[k];});
 export function obsPalette(zi,type){const k=zi+type;if(OBSC[k])return OBSC[k];const Z=TH.zone(ZONES[zi]);let fixed=false;
- const cols=(type==='S'?OCOL.S:[type==='L'?TH.obstacle.L.base:TH.obstacle.R.base]).map(c=>{if(Math.min(crH(c,Z.g1),crH(c,Z.g2))>=3)return c;fixed=true;return liftColor(c,Z);});return OBSC[k]={cols,fixed};}
+ const cols=(type==='S'?OCOL.S:[type==='L'?TH.obstacle.L.base:TH.obstacle.R.base]).map(c=>{if(Math.min(crH(c,Z.g1),crH(c,Z.g2))>=3)return c;fixed=true;return type==='S'||TH.obstacle.liftContrast?liftColor(c,Z):c;});return OBSC[k]={cols,fixed};}
 export function stripeBars(x,y,z,ry,len,dep,n){const c=Math.cos(ry),s=Math.sin(ry);for(let i=0;i<n;i++){const t=(i-(n-1)/2)*(len/n);D('box',x+c*t,y,z-s*t,len/n*.8,.1,dep,i%2?TH.obstacle.stripeA:TH.obstacle.stripeB,{ry,ol:false});}}
 export function drawObstacle(o,x,z,wob){
  const T=gs.now/1000,sh=o.hit>0?Math.sin(o.hit*60)*.25:0;x+=sh;
