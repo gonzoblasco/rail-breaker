@@ -1,6 +1,6 @@
 # HANDOFF · Rail Breaker: Zone Rush
 
-Última actualización: 23/12/2026 21:45 (Argentina).
+Última actualización: 28/12/2026 12:15 (Argentina). **Proyecto cerrado por Gonzalo (se va a borrar):** los pendientes quedan congelados, solo para retomarlo desde una copia.
 
 Una sola fuente de verdad para quien retome el proyecto. La historia vive en CHANGELOG.md (no se lee entera) y lo estable en MEMORY.md.
 
@@ -40,6 +40,6 @@ Una sola fuente de verdad para quien retome el proyecto. La historia vive en CHA
 
 | Fecha | Sesión |
 |---|---|
+| 28/12/2026 | Cierre del proyecto: guardado final y copia completa (ver `sesiones/2026-12-28-cierre.md`). |
 | 23/12/2026 (noche) | Paper diorama publicado en `main`; parpadeo arreglado y publicado. |
 | 23/12/2026 | Turnos 18c, 18, 19 y 18d; push de `3e04cf8`; respaldo de Paper en rama aparte. |
-| 22/12/2026 | Turnos 18a y 18b: `main` sincronizada con GitHub; `test:gates` pasa a ser el runner del turno 13. |

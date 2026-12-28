@@ -4,6 +4,7 @@ Solo se agrega; lo más nuevo arriba. Formato: fecha · tipo · entrada con su p
 
 | Fecha | Tipo | Entrada |
 |---|---|---|
+| 28/12/2026 | Decisión | Gonzalo cierra el proyecto porque se va a borrar; guardado final y copia completa del repo. Registro: [sesiones/2026-12-28-cierre.md](sesiones/2026-12-28-cierre.md). |
 | 23/12/2026 | Hecho | Guardado de sesión: HANDOFF fusionado y MEMORY actualizado. Queda sin verificar en la máquina de Gonzalo el arreglo del parpadeo. |
 | 23/12/2026 | Arreglo | Parpadeo en la base de los objetos en `paper` (visto por Gonzalo en video): contorno .20 → .16, porque a .20 quedaba a la altura exacta del piso. `test:gates` 29/29 sobre `cba917c`; publicado con su OK. |
 | 23/12/2026 | Hecho | Paper diorama (turnos 18, 19, 18d) pasa a `main` y se publica en GitHub Pages con OK de Gonzalo, después de `test:gates` 29/29 sobre `597d891`. |
